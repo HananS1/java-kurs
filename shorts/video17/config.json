@@ -5,8 +5,8 @@
  "out": "video17_plattform.mp4",
  "caption_mode": "chunk",
  "font": "MontserratXB",
- "font_size": 78,
- "caption_y": 1560,
+ "font_size": 92,
+ "caption_y": 1255,
  "max_words": 2,
  "actions": [
   {

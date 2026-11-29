@@ -205,3 +205,5 @@ Analysiert aus dem Referenzvideo „Das Letzte schockiert alle Deutschen“ (24,
 ## QUELLE: ORIGINAL SUCHEN (Nutzer-Wunsch)
 - Bei Videos mit eingebrannten Untertiteln immer zuerst das Original suchen (vidIQ-Analyse nennt oft Show/Ort/Creator) und in bester Qualität laden.
 - Einschränkung: YouTube/TikTok/Instagram sind in der Cloud-Umgebung gesperrt (Proxy 403) → Download hier nicht möglich. Dann: Quelle benennen, Nutzer kann sie selbst laden; sonst mit dem gelieferten Video arbeiten (Untertitel mit detext_center.py, fremde Pfeile per Inpainting entfernen).
+- **Original nicht ladbar → dem Nutzer sofort Link oder genauen Suchbegriff (Show, Creator, Plattform) schicken**, er lädt es herunter. Erst danach mit dem gelieferten Video weitermachen.
+- **Unsere Untertitel genau auf die Stelle der entfernten Original-Untertitel legen** (caption_y = Mitte des alten Untertitel-Bands, font_size so, dass die Schrift die Unschärfe abdeckt) → man sieht den weggerechneten Bereich nicht.
