@@ -89,3 +89,4 @@
 | 15 Brücke | (Selbst-Check) Quell-Short endet mit dem ERSTEN Bild (Loop-Trick) → Ende sprang zurück | Bild | Letzte 0,3 s jeder Quelle prüfen; Ende vorher abschneiden + Standbild (tpad clone) |
 | 16 Rückwärts | detext.py hielt weißes Hemd neben schwarzem Anzug für Schrift → weiße Flecken | Bild | Neues tools/detext_center.py für mittige Wort-Untertitel (nur Block um Bildmitte, symmetrisch); Namen/Preise einer realen Person nicht ungeprüft übernehmen |
 | 17 Plattform | Satzreihenfolge passte nicht zur Szene (Abrutschen kam vor „Stifte verschwinden“) | Story | Ereignis-Zeiten zuerst messen, dann Sätze in passender Reihenfolge/Zeit setzen; leere Wartezeiten im Clip rausschneiden statt Sprechpause |
+| 17 Plattform v4 | 2. Pfeil kam 0,25 s später mit eigenem Sound → wirkte komisch | Overlay | Gleichzeitig + ein Sound; beim Selbst-Check auch TIMING der Overlays als Zuschauer prüfen, nicht nur Position |

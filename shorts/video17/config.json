@@ -661,11 +661,6 @@
    "time": 19.3,
    "sound": "crowd_ooh",
    "gain": 0.7
-  },
-  {
-   "time": 0.35,
-   "sound": "bloop",
-   "gain": 1.0
   }
  ],
  "overlays": [
@@ -711,7 +706,7 @@
   },
   {
    "style": "arrow_red",
-   "start": 0.35,
+   "start": 0.1,
    "end": 1.6,
    "x": 475,
    "y": 690,
@@ -719,7 +714,7 @@
    "size": 200,
    "keys": [
     [
-     0.35,
+     0.1,
      475,
      690,
      1.0
