@@ -1,0 +1,1021 @@
+{
+ "clip": "clip_fx.mp4",
+ "clip_audio": 0.0,
+ "voice": "voice.wav",
+ "out": "video18_putzerfisch.mp4",
+ "caption_mode": "chunk",
+ "font": "MontserratXB",
+ "font_size": 92,
+ "caption_y": 1218,
+ "max_words": 2,
+ "actions": [
+  {
+   "start": 21.45,
+   "end": 23.4,
+   "text": "Zahnarzt des Meeres",
+   "y": 330
+  }
+ ],
+ "sfx_lib": "/home/user/java-kurs/shorts/sfx_lib",
+ "sfx_gain": 0.65,
+ "captions": [
+  {
+   "text": "Diesen kleinen Fisch greift im Meer fast niemand an.",
+   "start": 0.018,
+   "end": 2.688,
+   "words": [
+    [
+     "Diesen",
+     0.018,
+     0.395
+    ],
+    [
+     "kleinen",
+     0.438,
+     0.835
+    ],
+    [
+     "Fisch",
+     0.879,
+     1.107
+    ],
+    [
+     "greift",
+     1.132,
+     1.38
+    ],
+    [
+     "im",
+     1.407,
+     1.576
+    ],
+    [
+     "Meer",
+     1.595,
+     1.804
+    ],
+    [
+     "fast",
+     1.826,
+     2.035
+    ],
+    [
+     "niemand",
+     2.058,
+     2.455
+    ],
+    [
+     "an.",
+     2.499,
+     2.688
+    ]
+   ],
+   "highlight": [
+    "Fisch",
+    "Haie!",
+    "Mund.",
+    "harmlos",
+    "Biss",
+    "ruhig",
+    "Putzerlippfisch.",
+    "Mäuler",
+    "gefressen",
+    "Zahnarzt",
+    "Parasiten",
+    "Haie",
+    "Taucher",
+    "selbst."
+   ]
+  },
+  {
+   "text": "Nicht mal Haie!",
+   "start": 2.976,
+   "end": 3.818,
+   "words": [
+    [
+     "Nicht",
+     2.976,
+     3.254
+    ],
+    [
+     "mal",
+     3.285,
+     3.515
+    ],
+    [
+     "Haie!",
+     3.541,
+     3.818
+    ]
+   ],
+   "highlight": [
+    "Fisch",
+    "Haie!",
+    "Mund.",
+    "harmlos",
+    "Biss",
+    "ruhig",
+    "Putzerlippfisch.",
+    "Mäuler",
+    "gefressen",
+    "Zahnarzt",
+    "Parasiten",
+    "Haie",
+    "Taucher",
+    "selbst."
+   ]
+  },
+  {
+   "text": "Und Taucher lassen ihn sogar freiwillig in ihren Mund.",
+   "start": 4.086,
+   "end": 6.467,
+   "words": [
+    [
+     "Und",
+     4.086,
+     4.229
+    ],
+    [
+     "Taucher",
+     4.245,
+     4.546
+    ],
+    [
+     "lassen",
+     4.579,
+     4.865
+    ],
+    [
+     "ihn",
+     4.897,
+     5.04
+    ],
+    [
+     "sogar",
+     5.056,
+     5.327
+    ],
+    [
+     "freiwillig",
+     5.357,
+     5.802
+    ],
+    [
+     "in",
+     5.851,
+     5.979
+    ],
+    [
+     "ihren",
+     5.994,
+     6.265
+    ],
+    [
+     "Mund.",
+     6.295,
+     6.467
+    ]
+   ],
+   "highlight": [
+    "Fisch",
+    "Haie!",
+    "Mund.",
+    "harmlos",
+    "Biss",
+    "ruhig",
+    "Putzerlippfisch.",
+    "Mäuler",
+    "gefressen",
+    "Zahnarzt",
+    "Parasiten",
+    "Haie",
+    "Taucher",
+    "selbst."
+   ]
+  },
+  {
+   "text": "Dabei sieht er völlig harmlos aus.",
+   "start": 6.736,
+   "end": 8.371,
+   "words": [
+    [
+     "Dabei",
+     6.736,
+     7.043
+    ],
+    [
+     "sieht",
+     7.077,
+     7.273
+    ],
+    [
+     "er",
+     7.294,
+     7.439
+    ],
+    [
+     "völlig",
+     7.455,
+     7.779
+    ],
+    [
+     "harmlos",
+     7.815,
+     8.155
+    ],
+    [
+     "aus.",
+     8.193,
+     8.371
+    ]
+   ],
+   "highlight": [
+    "Fisch",
+    "Haie!",
+    "Mund.",
+    "harmlos",
+    "Biss",
+    "ruhig",
+    "Putzerlippfisch.",
+    "Mäuler",
+    "gefressen",
+    "Zahnarzt",
+    "Parasiten",
+    "Haie",
+    "Taucher",
+    "selbst."
+   ]
+  },
+  {
+   "text": "Ein Hai könnte ihn mit einem einzigen Biss verschlucken.",
+   "start": 8.636,
+   "end": 11.072,
+   "words": [
+    [
+     "Ein",
+     8.636,
+     8.783
+    ],
+    [
+     "Hai",
+     8.799,
+     8.945
+    ],
+    [
+     "könnte",
+     8.962,
+     9.255
+    ],
+    [
+     "ihn",
+     9.287,
+     9.434
+    ],
+    [
+     "mit",
+     9.45,
+     9.596
+    ],
+    [
+     "einem",
+     9.613,
+     9.89
+    ],
+    [
+     "einzigen",
+     9.921,
+     10.345
+    ],
+    [
+     "Biss",
+     10.393,
+     10.554
+    ],
+    [
+     "verschlucken.",
+     10.572,
+     11.072
+    ]
+   ],
+   "highlight": [
+    "Fisch",
+    "Haie!",
+    "Mund.",
+    "harmlos",
+    "Biss",
+    "ruhig",
+    "Putzerlippfisch.",
+    "Mäuler",
+    "gefressen",
+    "Zahnarzt",
+    "Parasiten",
+    "Haie",
+    "Taucher",
+    "selbst."
+   ]
+  },
+  {
+   "text": "Doch wenn ein Hai ihn sieht, bleibt er ganz ruhig und lässt ihn einfach machen.",
+   "start": 11.376,
+   "end": 14.936,
+   "words": [
+    [
+     "Doch",
+     11.376,
+     11.563
+    ],
+    [
+     "wenn",
+     11.584,
+     11.771
+    ],
+    [
+     "ein",
+     11.792,
+     11.961
+    ],
+    [
+     "Hai",
+     11.98,
+     12.149
+    ],
+    [
+     "ihn",
+     12.167,
+     12.337
+    ],
+    [
+     "sieht,",
+     12.355,
+     12.577
+    ],
+    [
+     "bleibt",
+     12.603,
+     12.825
+    ],
+    [
+     "er",
+     12.849,
+     13.001
+    ],
+    [
+     "ganz",
+     13.017,
+     13.205
+    ],
+    [
+     "ruhig",
+     13.225,
+     13.546
+    ],
+    [
+     "und",
+     13.582,
+     13.751
+    ],
+    [
+     "lässt",
+     13.77,
+     13.975
+    ],
+    [
+     "ihn",
+     13.997,
+     14.166
+    ],
+    [
+     "einfach",
+     14.185,
+     14.541
+    ],
+    [
+     "machen.",
+     14.581,
+     14.936
+    ]
+   ],
+   "highlight": [
+    "Fisch",
+    "Haie!",
+    "Mund.",
+    "harmlos",
+    "Biss",
+    "ruhig",
+    "Putzerlippfisch.",
+    "Mäuler",
+    "gefressen",
+    "Zahnarzt",
+    "Parasiten",
+    "Haie",
+    "Taucher",
+    "selbst."
+   ]
+  },
+  {
+   "text": "Denn das ist der Putzerlippfisch.",
+   "start": 15.216,
+   "end": 16.957,
+   "words": [
+    [
+     "Denn",
+     15.216,
+     15.431
+    ],
+    [
+     "das",
+     15.455,
+     15.648
+    ],
+    [
+     "ist",
+     15.67,
+     15.864
+    ],
+    [
+     "der",
+     15.885,
+     16.079
+    ],
+    [
+     "Putzerlippfisch.",
+     16.101,
+     16.957
+    ]
+   ],
+   "highlight": [
+    "Fisch",
+    "Haie!",
+    "Mund.",
+    "harmlos",
+    "Biss",
+    "ruhig",
+    "Putzerlippfisch.",
+    "Mäuler",
+    "gefressen",
+    "Zahnarzt",
+    "Parasiten",
+    "Haie",
+    "Taucher",
+    "selbst."
+   ]
+  },
+  {
+   "text": "Er schwimmt direkt in die Mäuler riesiger Fische...",
+   "start": 17.296,
+   "end": 19.548,
+   "words": [
+    [
+     "Er",
+     17.296,
+     17.433
+    ],
+    [
+     "schwimmt",
+     17.448,
+     17.68
+    ],
+    [
+     "direkt",
+     17.705,
+     18.011
+    ],
+    [
+     "in",
+     18.045,
+     18.181
+    ],
+    [
+     "die",
+     18.196,
+     18.349
+    ],
+    [
+     "Mäuler",
+     18.365,
+     18.671
+    ],
+    [
+     "riesiger",
+     18.705,
+     19.146
+    ],
+    [
+     "Fische...",
+     19.195,
+     19.548
+    ]
+   ],
+   "highlight": [
+    "Fisch",
+    "Haie!",
+    "Mund.",
+    "harmlos",
+    "Biss",
+    "ruhig",
+    "Putzerlippfisch.",
+    "Mäuler",
+    "gefressen",
+    "Zahnarzt",
+    "Parasiten",
+    "Haie",
+    "Taucher",
+    "selbst."
+   ]
+  },
+  {
+   "text": "aber nicht, um gefressen zu werden.",
+   "start": 19.836,
+   "end": 21.171,
+   "words": [
+    [
+     "aber",
+     19.836,
+     20.056
+    ],
+    [
+     "nicht,",
+     20.081,
+     20.242
+    ],
+    [
+     "um",
+     20.26,
+     20.37
+    ],
+    [
+     "gefressen",
+     20.382,
+     20.75
+    ],
+    [
+     "zu",
+     20.791,
+     20.901
+    ],
+    [
+     "werden.",
+     20.913,
+     21.171
+    ]
+   ],
+   "highlight": [
+    "Fisch",
+    "Haie!",
+    "Mund.",
+    "harmlos",
+    "Biss",
+    "ruhig",
+    "Putzerlippfisch.",
+    "Mäuler",
+    "gefressen",
+    "Zahnarzt",
+    "Parasiten",
+    "Haie",
+    "Taucher",
+    "selbst."
+   ]
+  },
+  {
+   "text": "Er ist der Zahnarzt des Meeres!",
+   "start": 21.446,
+   "end": 23.165,
+   "words": [
+    [
+     "Er",
+     21.446,
+     21.62
+    ],
+    [
+     "ist",
+     21.639,
+     21.833
+    ],
+    [
+     "der",
+     21.854,
+     22.047
+    ],
+    [
+     "Zahnarzt",
+     22.069,
+     22.495
+    ],
+    [
+     "des",
+     22.543,
+     22.736
+    ],
+    [
+     "Meeres!",
+     22.758,
+     23.165
+    ]
+   ],
+   "highlight": [
+    "Fisch",
+    "Haie!",
+    "Mund.",
+    "harmlos",
+    "Biss",
+    "ruhig",
+    "Putzerlippfisch.",
+    "Mäuler",
+    "gefressen",
+    "Zahnarzt",
+    "Parasiten",
+    "Haie",
+    "Taucher",
+    "selbst."
+   ]
+  },
+  {
+   "text": "Er frisst Parasiten und Essensreste, die große Fische selbst nicht loswerden.",
+   "start": 23.456,
+   "end": 27.309,
+   "words": [
+    [
+     "Er",
+     23.456,
+     23.604
+    ],
+    [
+     "frisst",
+     23.62,
+     23.835
+    ],
+    [
+     "Parasiten",
+     23.859,
+     24.465
+    ],
+    [
+     "und",
+     24.533,
+     24.697
+    ],
+    [
+     "Essensreste,",
+     24.715,
+     25.373
+    ],
+    [
+     "die",
+     25.445,
+     25.61
+    ],
+    [
+     "große",
+     25.628,
+     25.94
+    ],
+    [
+     "Fische",
+     25.975,
+     26.303
+    ],
+    [
+     "selbst",
+     26.339,
+     26.555
+    ],
+    [
+     "nicht",
+     26.578,
+     26.777
+    ],
+    [
+     "loswerden.",
+     26.799,
+     27.309
+    ]
+   ],
+   "highlight": [
+    "Fisch",
+    "Haie!",
+    "Mund.",
+    "harmlos",
+    "Biss",
+    "ruhig",
+    "Putzerlippfisch.",
+    "Mäuler",
+    "gefressen",
+    "Zahnarzt",
+    "Parasiten",
+    "Haie",
+    "Taucher",
+    "selbst."
+   ]
+  },
+  {
+   "text": "Muränen, Zackenbarsche und sogar Haie reißen dafür freiwillig das Maul auf.",
+   "start": 27.606,
+   "end": 31.785,
+   "words": [
+    [
+     "Muränen,",
+     27.606,
+     28.123
+    ],
+    [
+     "Zackenbarsche",
+     28.18,
+     28.912
+    ],
+    [
+     "und",
+     28.993,
+     29.171
+    ],
+    [
+     "sogar",
+     29.191,
+     29.529
+    ],
+    [
+     "Haie",
+     29.566,
+     29.763
+    ],
+    [
+     "reißen",
+     29.785,
+     30.142
+    ],
+    [
+     "dafür",
+     30.181,
+     30.519
+    ],
+    [
+     "freiwillig",
+     30.556,
+     31.11
+    ],
+    [
+     "das",
+     31.171,
+     31.349
+    ],
+    [
+     "Maul",
+     31.369,
+     31.566
+    ],
+    [
+     "auf.",
+     31.588,
+     31.785
+    ]
+   ],
+   "highlight": [
+    "Fisch",
+    "Haie!",
+    "Mund.",
+    "harmlos",
+    "Biss",
+    "ruhig",
+    "Putzerlippfisch.",
+    "Mäuler",
+    "gefressen",
+    "Zahnarzt",
+    "Parasiten",
+    "Haie",
+    "Taucher",
+    "selbst."
+   ]
+  },
+  {
+   "text": "Und manche Taucher machen einfach mit.",
+   "start": 32.056,
+   "end": 33.747,
+   "words": [
+    [
+     "Und",
+     32.056,
+     32.205
+    ],
+    [
+     "manche",
+     32.222,
+     32.521
+    ],
+    [
+     "Taucher",
+     32.554,
+     32.867
+    ],
+    [
+     "machen",
+     32.903,
+     33.201
+    ],
+    [
+     "einfach",
+     33.234,
+     33.547
+    ],
+    [
+     "mit.",
+     33.583,
+     33.747
+    ]
+   ],
+   "highlight": [
+    "Fisch",
+    "Haie!",
+    "Mund.",
+    "harmlos",
+    "Biss",
+    "ruhig",
+    "Putzerlippfisch.",
+    "Mäuler",
+    "gefressen",
+    "Zahnarzt",
+    "Parasiten",
+    "Haie",
+    "Taucher",
+    "selbst."
+   ]
+  },
+  {
+   "text": "Zähneputzen musst du aber trotzdem noch selbst.",
+   "start": 34.006,
+   "end": 36.235,
+   "words": [
+    [
+     "Zähneputzen",
+     34.006,
+     34.638
+    ],
+    [
+     "musst",
+     34.708,
+     34.904
+    ],
+    [
+     "du",
+     34.925,
+     35.071
+    ],
+    [
+     "aber",
+     35.087,
+     35.377
+    ],
+    [
+     "trotzdem",
+     35.41,
+     35.768
+    ],
+    [
+     "noch",
+     35.807,
+     35.986
+    ],
+    [
+     "selbst.",
+     36.006,
+     36.235
+    ]
+   ],
+   "highlight": [
+    "Fisch",
+    "Haie!",
+    "Mund.",
+    "harmlos",
+    "Biss",
+    "ruhig",
+    "Putzerlippfisch.",
+    "Mäuler",
+    "gefressen",
+    "Zahnarzt",
+    "Parasiten",
+    "Haie",
+    "Taucher",
+    "selbst."
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "time": 0.1,
+   "sound": "iphone_ping",
+   "gain": 1.3
+  },
+  {
+   "time": 2.94,
+   "sound": "violin_sting",
+   "gain": 0.6
+  },
+  {
+   "time": 2.95,
+   "sound": "bloop",
+   "gain": 0.9
+  },
+  {
+   "time": 6.7,
+   "sound": "swish_soft",
+   "gain": 0.4
+  },
+  {
+   "time": 11.34,
+   "sound": "whoosh_fast",
+   "gain": 0.4
+  },
+  {
+   "time": 15.18,
+   "sound": "sparkle",
+   "gain": 0.8
+  },
+  {
+   "time": 17.26,
+   "sound": "swipe",
+   "gain": 0.4
+  },
+  {
+   "time": 21.41,
+   "sound": "ding_bright",
+   "gain": 0.8
+  },
+  {
+   "time": 21.45,
+   "sound": "text_pop",
+   "gain": 0.8
+  },
+  {
+   "time": 23.42,
+   "sound": "swoosh_air",
+   "gain": 0.4
+  },
+  {
+   "time": 27.57,
+   "sound": "swish_soft",
+   "gain": 0.4
+  },
+  {
+   "time": 32.02,
+   "sound": "whoosh_fast",
+   "gain": 0.4
+  },
+  {
+   "time": 33.97,
+   "sound": "blub",
+   "gain": 0.9
+  },
+  {
+   "time": 35.52,
+   "sound": "zip",
+   "gain": 0.4
+  }
+ ],
+ "overlays": [
+  {
+   "style": "arrow_red",
+   "start": 0.1,
+   "end": 1.5,
+   "x": 840,
+   "y": 640,
+   "angle": 180,
+   "size": 190
+  },
+  {
+   "style": "emoji",
+   "char": "🦈",
+   "start": 2.95,
+   "end": 4.05,
+   "x": 880,
+   "y": 330,
+   "size": 190
+  },
+  {
+   "style": "emoji",
+   "char": "🦷",
+   "start": 21.45,
+   "end": 23.4,
+   "x": 960,
+   "y": 600,
+   "size": 170
+  },
+  {
+   "style": "emoji",
+   "char": "🪥",
+   "start": 33.97,
+   "end": 36.77,
+   "x": 880,
+   "y": 330,
+   "size": 180
+  }
+ ],
+ "zooms": [],
+ "tail": 0.397,
+ "music": {
+  "path": "music.mp3",
+  "start": 2.38,
+  "gain_db": -28,
+  "fade_in": 0.05,
+  "fade_out": 0.8,
+  "duck_threshold": 0.02,
+  "duck_ratio": 3
+ }
+}

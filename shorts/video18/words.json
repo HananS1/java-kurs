@@ -1,0 +1,670 @@
+{
+ "words": [
+  {
+   "text": "Diesen",
+   "type": "word",
+   "start": 0.02,
+   "end": 0.435
+  },
+  {
+   "text": "kleinen",
+   "type": "word",
+   "start": 0.482,
+   "end": 0.918
+  },
+  {
+   "text": "Fisch",
+   "type": "word",
+   "start": 0.967,
+   "end": 1.218
+  },
+  {
+   "text": "greift",
+   "type": "word",
+   "start": 1.245,
+   "end": 1.518
+  },
+  {
+   "text": "im",
+   "type": "word",
+   "start": 1.548,
+   "end": 1.734
+  },
+  {
+   "text": "Meer",
+   "type": "word",
+   "start": 1.755,
+   "end": 1.984
+  },
+  {
+   "text": "fast",
+   "type": "word",
+   "start": 2.009,
+   "end": 2.238
+  },
+  {
+   "text": "niemand",
+   "type": "word",
+   "start": 2.264,
+   "end": 2.701
+  },
+  {
+   "text": "an.",
+   "type": "word",
+   "start": 2.749,
+   "end": 2.957
+  },
+  {
+   "text": "Nicht",
+   "type": "word",
+   "start": 3.34,
+   "end": 3.645
+  },
+  {
+   "text": "mal",
+   "type": "word",
+   "start": 3.679,
+   "end": 3.932
+  },
+  {
+   "text": "Haie!",
+   "type": "word",
+   "start": 3.961,
+   "end": 4.266
+  },
+  {
+   "text": "Und",
+   "type": "word",
+   "start": 4.84,
+   "end": 4.997
+  },
+  {
+   "text": "Taucher",
+   "type": "word",
+   "start": 5.015,
+   "end": 5.346
+  },
+  {
+   "text": "lassen",
+   "type": "word",
+   "start": 5.382,
+   "end": 5.697
+  },
+  {
+   "text": "ihn",
+   "type": "word",
+   "start": 5.732,
+   "end": 5.889
+  },
+  {
+   "text": "sogar",
+   "type": "word",
+   "start": 5.907,
+   "end": 6.205
+  },
+  {
+   "text": "freiwillig",
+   "type": "word",
+   "start": 6.238,
+   "end": 6.727
+  },
+  {
+   "text": "in",
+   "type": "word",
+   "start": 6.781,
+   "end": 6.922
+  },
+  {
+   "text": "ihren",
+   "type": "word",
+   "start": 6.938,
+   "end": 7.236
+  },
+  {
+   "text": "Mund.",
+   "type": "word",
+   "start": 7.269,
+   "end": 7.459
+  },
+  {
+   "text": "Dabei",
+   "type": "word",
+   "start": 8.02,
+   "end": 8.357
+  },
+  {
+   "text": "sieht",
+   "type": "word",
+   "start": 8.395,
+   "end": 8.61
+  },
+  {
+   "text": "er",
+   "type": "word",
+   "start": 8.633,
+   "end": 8.793
+  },
+  {
+   "text": "völlig",
+   "type": "word",
+   "start": 8.811,
+   "end": 9.167
+  },
+  {
+   "text": "harmlos",
+   "type": "word",
+   "start": 9.206,
+   "end": 9.58
+  },
+  {
+   "text": "aus.",
+   "type": "word",
+   "start": 9.622,
+   "end": 9.818
+  },
+  {
+   "text": "Ein",
+   "type": "word",
+   "start": 10.32,
+   "end": 10.481
+  },
+  {
+   "text": "Hai",
+   "type": "word",
+   "start": 10.499,
+   "end": 10.66
+  },
+  {
+   "text": "könnte",
+   "type": "word",
+   "start": 10.678,
+   "end": 11.0
+  },
+  {
+   "text": "ihn",
+   "type": "word",
+   "start": 11.036,
+   "end": 11.197
+  },
+  {
+   "text": "mit",
+   "type": "word",
+   "start": 11.215,
+   "end": 11.376
+  },
+  {
+   "text": "einem",
+   "type": "word",
+   "start": 11.394,
+   "end": 11.699
+  },
+  {
+   "text": "einzigen",
+   "type": "word",
+   "start": 11.733,
+   "end": 12.2
+  },
+  {
+   "text": "Biss",
+   "type": "word",
+   "start": 12.252,
+   "end": 12.429
+  },
+  {
+   "text": "verschlucken.",
+   "type": "word",
+   "start": 12.449,
+   "end": 12.999
+  },
+  {
+   "text": "Doch",
+   "type": "word",
+   "start": 13.54,
+   "end": 13.745
+  },
+  {
+   "text": "wenn",
+   "type": "word",
+   "start": 13.768,
+   "end": 13.974
+  },
+  {
+   "text": "ein",
+   "type": "word",
+   "start": 13.997,
+   "end": 14.183
+  },
+  {
+   "text": "Hai",
+   "type": "word",
+   "start": 14.204,
+   "end": 14.39
+  },
+  {
+   "text": "ihn",
+   "type": "word",
+   "start": 14.41,
+   "end": 14.597
+  },
+  {
+   "text": "sieht,",
+   "type": "word",
+   "start": 14.617,
+   "end": 14.861
+  },
+  {
+   "text": "bleibt",
+   "type": "word",
+   "start": 14.889,
+   "end": 15.133
+  },
+  {
+   "text": "er",
+   "type": "word",
+   "start": 15.16,
+   "end": 15.327
+  },
+  {
+   "text": "ganz",
+   "type": "word",
+   "start": 15.345,
+   "end": 15.551
+  },
+  {
+   "text": "ruhig",
+   "type": "word",
+   "start": 15.574,
+   "end": 15.927
+  },
+  {
+   "text": "und",
+   "type": "word",
+   "start": 15.966,
+   "end": 16.152
+  },
+  {
+   "text": "lässt",
+   "type": "word",
+   "start": 16.173,
+   "end": 16.398
+  },
+  {
+   "text": "ihn",
+   "type": "word",
+   "start": 16.423,
+   "end": 16.609
+  },
+  {
+   "text": "einfach",
+   "type": "word",
+   "start": 16.63,
+   "end": 17.021
+  },
+  {
+   "text": "machen.",
+   "type": "word",
+   "start": 17.065,
+   "end": 17.456
+  },
+  {
+   "text": "Denn",
+   "type": "word",
+   "start": 18.02,
+   "end": 18.256
+  },
+  {
+   "text": "das",
+   "type": "word",
+   "start": 18.282,
+   "end": 18.495
+  },
+  {
+   "text": "ist",
+   "type": "word",
+   "start": 18.519,
+   "end": 18.732
+  },
+  {
+   "text": "der",
+   "type": "word",
+   "start": 18.756,
+   "end": 18.969
+  },
+  {
+   "text": "Putzerlippfisch.",
+   "type": "word",
+   "start": 18.993,
+   "end": 19.935
+  },
+  {
+   "text": "Er",
+   "type": "word",
+   "start": 20.5,
+   "end": 20.65
+  },
+  {
+   "text": "schwimmt",
+   "type": "word",
+   "start": 20.667,
+   "end": 20.922
+  },
+  {
+   "text": "direkt",
+   "type": "word",
+   "start": 20.95,
+   "end": 21.286
+  },
+  {
+   "text": "in",
+   "type": "word",
+   "start": 21.323,
+   "end": 21.473
+  },
+  {
+   "text": "die",
+   "type": "word",
+   "start": 21.49,
+   "end": 21.658
+  },
+  {
+   "text": "Mäuler",
+   "type": "word",
+   "start": 21.676,
+   "end": 22.012
+  },
+  {
+   "text": "riesiger",
+   "type": "word",
+   "start": 22.049,
+   "end": 22.535
+  },
+  {
+   "text": "Fische...",
+   "type": "word",
+   "start": 22.589,
+   "end": 22.977
+  },
+  {
+   "text": "aber",
+   "type": "word",
+   "start": 23.5,
+   "end": 23.742
+  },
+  {
+   "text": "nicht,",
+   "type": "word",
+   "start": 23.769,
+   "end": 23.946
+  },
+  {
+   "text": "um",
+   "type": "word",
+   "start": 23.966,
+   "end": 24.087
+  },
+  {
+   "text": "gefressen",
+   "type": "word",
+   "start": 24.1,
+   "end": 24.505
+  },
+  {
+   "text": "zu",
+   "type": "word",
+   "start": 24.55,
+   "end": 24.671
+  },
+  {
+   "text": "werden.",
+   "type": "word",
+   "start": 24.684,
+   "end": 24.968
+  },
+  {
+   "text": "Er",
+   "type": "word",
+   "start": 25.52,
+   "end": 25.711
+  },
+  {
+   "text": "ist",
+   "type": "word",
+   "start": 25.732,
+   "end": 25.945
+  },
+  {
+   "text": "der",
+   "type": "word",
+   "start": 25.968,
+   "end": 26.181
+  },
+  {
+   "text": "Zahnarzt",
+   "type": "word",
+   "start": 26.205,
+   "end": 26.674
+  },
+  {
+   "text": "des",
+   "type": "word",
+   "start": 26.726,
+   "end": 26.939
+  },
+  {
+   "text": "Meeres!",
+   "type": "word",
+   "start": 26.963,
+   "end": 27.41
+  },
+  {
+   "text": "Er",
+   "type": "word",
+   "start": 27.84,
+   "end": 28.002
+  },
+  {
+   "text": "frisst",
+   "type": "word",
+   "start": 28.02,
+   "end": 28.257
+  },
+  {
+   "text": "Parasiten",
+   "type": "word",
+   "start": 28.283,
+   "end": 28.95
+  },
+  {
+   "text": "und",
+   "type": "word",
+   "start": 29.024,
+   "end": 29.205
+  },
+  {
+   "text": "Essensreste,",
+   "type": "word",
+   "start": 29.225,
+   "end": 29.948
+  },
+  {
+   "text": "die",
+   "type": "word",
+   "start": 30.028,
+   "end": 30.209
+  },
+  {
+   "text": "große",
+   "type": "word",
+   "start": 30.229,
+   "end": 30.572
+  },
+  {
+   "text": "Fische",
+   "type": "word",
+   "start": 30.61,
+   "end": 30.971
+  },
+  {
+   "text": "selbst",
+   "type": "word",
+   "start": 31.011,
+   "end": 31.248
+  },
+  {
+   "text": "nicht",
+   "type": "word",
+   "start": 31.274,
+   "end": 31.493
+  },
+  {
+   "text": "loswerden.",
+   "type": "word",
+   "start": 31.517,
+   "end": 32.078
+  },
+  {
+   "text": "Muränen,",
+   "type": "word",
+   "start": 32.56,
+   "end": 33.128
+  },
+  {
+   "text": "Zackenbarsche",
+   "type": "word",
+   "start": 33.191,
+   "end": 33.996
+  },
+  {
+   "text": "und",
+   "type": "word",
+   "start": 34.085,
+   "end": 34.281
+  },
+  {
+   "text": "sogar",
+   "type": "word",
+   "start": 34.303,
+   "end": 34.675
+  },
+  {
+   "text": "Haie",
+   "type": "word",
+   "start": 34.716,
+   "end": 34.932
+  },
+  {
+   "text": "reißen",
+   "type": "word",
+   "start": 34.956,
+   "end": 35.349
+  },
+  {
+   "text": "dafür",
+   "type": "word",
+   "start": 35.392,
+   "end": 35.764
+  },
+  {
+   "text": "freiwillig",
+   "type": "word",
+   "start": 35.805,
+   "end": 36.414
+  },
+  {
+   "text": "das",
+   "type": "word",
+   "start": 36.481,
+   "end": 36.677
+  },
+  {
+   "text": "Maul",
+   "type": "word",
+   "start": 36.699,
+   "end": 36.916
+  },
+  {
+   "text": "auf.",
+   "type": "word",
+   "start": 36.94,
+   "end": 37.156
+  },
+  {
+   "text": "Und",
+   "type": "word",
+   "start": 37.6,
+   "end": 37.764
+  },
+  {
+   "text": "manche",
+   "type": "word",
+   "start": 37.782,
+   "end": 38.111
+  },
+  {
+   "text": "Taucher",
+   "type": "word",
+   "start": 38.147,
+   "end": 38.492
+  },
+  {
+   "text": "machen",
+   "type": "word",
+   "start": 38.531,
+   "end": 38.859
+  },
+  {
+   "text": "einfach",
+   "type": "word",
+   "start": 38.895,
+   "end": 39.24
+  },
+  {
+   "text": "mit.",
+   "type": "word",
+   "start": 39.279,
+   "end": 39.46
+  },
+  {
+   "text": "Zähneputzen",
+   "type": "word",
+   "start": 39.98,
+   "end": 40.675
+  },
+  {
+   "text": "musst",
+   "type": "word",
+   "start": 40.752,
+   "end": 40.967
+  },
+  {
+   "text": "du",
+   "type": "word",
+   "start": 40.991,
+   "end": 41.151
+  },
+  {
+   "text": "aber",
+   "type": "word",
+   "start": 41.169,
+   "end": 41.488
+  },
+  {
+   "text": "trotzdem",
+   "type": "word",
+   "start": 41.524,
+   "end": 41.918
+  },
+  {
+   "text": "noch",
+   "type": "word",
+   "start": 41.961,
+   "end": 42.158
+  },
+  {
+   "text": "selbst.",
+   "type": "word",
+   "start": 42.18,
+   "end": 42.432
+  }
+ ]
+}
