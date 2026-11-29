@@ -1,0 +1,737 @@
+{
+ "clip": "clip_fx.mp4",
+ "clip_audio": 0.0,
+ "voice": "voice.wav",
+ "out": "video17_plattform.mp4",
+ "caption_mode": "chunk",
+ "font": "MontserratXB",
+ "font_size": 78,
+ "caption_y": 1560,
+ "max_words": 2,
+ "actions": [
+  {
+   "start": 11.4,
+   "end": 12.4,
+   "text": "Abgerutscht",
+   "y": 330
+  }
+ ],
+ "sfx_lib": "/home/user/java-kurs/shorts/sfx_lib",
+ "sfx_gain": 0.65,
+ "captions": [
+  {
+   "text": "Diese zwei Männer stehen auf einer riesigen Plattform, die sich die ganze Zeit dreht...",
+   "start": 0.033,
+   "end": 3.941,
+   "words": [
+    [
+     "Diese",
+     0.033,
+     0.328
+    ],
+    [
+     "zwei",
+     0.36,
+     0.531
+    ],
+    [
+     "Männer",
+     0.55,
+     0.86
+    ],
+    [
+     "stehen",
+     0.895,
+     1.205
+    ],
+    [
+     "auf",
+     1.239,
+     1.394
+    ],
+    [
+     "einer",
+     1.412,
+     1.706
+    ],
+    [
+     "riesigen",
+     1.738,
+     2.188
+    ],
+    [
+     "Plattform,",
+     2.238,
+     2.612
+    ],
+    [
+     "die",
+     2.653,
+     2.808
+    ],
+    [
+     "sich",
+     2.826,
+     2.997
+    ],
+    [
+     "die",
+     3.016,
+     3.171
+    ],
+    [
+     "ganze",
+     3.188,
+     3.483
+    ],
+    [
+     "Zeit",
+     3.515,
+     3.686
+    ],
+    [
+     "dreht...",
+     3.705,
+     3.941
+    ]
+   ],
+   "highlight": [
+    "riesigen",
+    "Plattform,",
+    "dreht...",
+    "Stiften",
+    "senkrecht",
+    "schnell",
+    "klettern...",
+    "langsam",
+    "rutscht",
+    "verschwinden",
+    "Wand!",
+    "Weg",
+    "Loslassen.",
+    "Meter",
+    "Landefläche."
+   ]
+  },
+  {
+   "text": "und halten sich nur an kleinen Stiften fest.",
+   "start": 4.083,
+   "end": 6.26,
+   "words": [
+    [
+     "und",
+     4.083,
+     4.257
+    ],
+    [
+     "halten",
+     4.276,
+     4.623
+    ],
+    [
+     "sich",
+     4.662,
+     4.853
+    ],
+    [
+     "nur",
+     4.874,
+     5.047
+    ],
+    [
+     "an",
+     5.067,
+     5.223
+    ],
+    [
+     "kleinen",
+     5.24,
+     5.605
+    ],
+    [
+     "Stiften",
+     5.645,
+     6.01
+    ],
+    [
+     "fest.",
+     6.051,
+     6.26
+    ]
+   ],
+   "highlight": [
+    "riesigen",
+    "Plattform,",
+    "dreht...",
+    "Stiften",
+    "senkrecht",
+    "schnell",
+    "klettern...",
+    "langsam",
+    "rutscht",
+    "verschwinden",
+    "Wand!",
+    "Weg",
+    "Loslassen.",
+    "Meter",
+    "Landefläche."
+   ]
+  },
+  {
+   "text": "Dann bleibt die Plattform fast senkrecht stehen.",
+   "start": 6.333,
+   "end": 8.377,
+   "words": [
+    [
+     "Dann",
+     6.333,
+     6.517
+    ],
+    [
+     "bleibt",
+     6.537,
+     6.757
+    ],
+    [
+     "die",
+     6.781,
+     6.947
+    ],
+    [
+     "Plattform",
+     6.966,
+     7.352
+    ],
+    [
+     "fast",
+     7.394,
+     7.578
+    ],
+    [
+     "senkrecht",
+     7.598,
+     7.984
+    ],
+    [
+     "stehen.",
+     8.027,
+     8.377
+    ]
+   ],
+   "highlight": [
+    "riesigen",
+    "Plattform,",
+    "dreht...",
+    "Stiften",
+    "senkrecht",
+    "schnell",
+    "klettern...",
+    "langsam",
+    "rutscht",
+    "verschwinden",
+    "Wand!",
+    "Weg",
+    "Loslassen.",
+    "Meter",
+    "Landefläche."
+   ]
+  },
+  {
+   "text": "Jetzt müssen sie so schnell wie möglich nach oben klettern...",
+   "start": 8.483,
+   "end": 10.794,
+   "words": [
+    [
+     "Jetzt",
+     8.483,
+     8.653
+    ],
+    [
+     "müssen",
+     8.672,
+     8.953
+    ],
+    [
+     "sie",
+     8.985,
+     9.125
+    ],
+    [
+     "so",
+     9.141,
+     9.267
+    ],
+    [
+     "schnell",
+     9.281,
+     9.48
+    ],
+    [
+     "wie",
+     9.502,
+     9.642
+    ],
+    [
+     "möglich",
+     9.658,
+     9.954
+    ],
+    [
+     "nach",
+     9.987,
+     10.142
+    ],
+    [
+     "oben",
+     10.16,
+     10.412
+    ],
+    [
+     "klettern...",
+     10.44,
+     10.794
+    ]
+   ],
+   "highlight": [
+    "riesigen",
+    "Plattform,",
+    "dreht...",
+    "Stiften",
+    "senkrecht",
+    "schnell",
+    "klettern...",
+    "langsam",
+    "rutscht",
+    "verschwinden",
+    "Wand!",
+    "Weg",
+    "Loslassen.",
+    "Meter",
+    "Landefläche."
+   ]
+  },
+  {
+   "text": "Wer zu langsam ist, rutscht ab.",
+   "start": 10.883,
+   "end": 12.397,
+   "words": [
+    [
+     "Wer",
+     10.883,
+     11.067
+    ],
+    [
+     "zu",
+     11.088,
+     11.252
+    ],
+    [
+     "langsam",
+     11.27,
+     11.657
+    ],
+    [
+     "ist,",
+     11.699,
+     11.902
+    ],
+    [
+     "rutscht",
+     11.924,
+     12.184
+    ],
+    [
+     "ab.",
+     12.213,
+     12.397
+    ]
+   ],
+   "highlight": [
+    "riesigen",
+    "Plattform,",
+    "dreht...",
+    "Stiften",
+    "senkrecht",
+    "schnell",
+    "klettern...",
+    "langsam",
+    "rutscht",
+    "verschwinden",
+    "Wand!",
+    "Weg",
+    "Loslassen.",
+    "Meter",
+    "Landefläche."
+   ]
+  },
+  {
+   "text": "denn die Stifte verschwinden einer nach dem anderen in der Wand!",
+   "start": 12.483,
+   "end": 15.214,
+   "words": [
+    [
+     "denn",
+     12.483,
+     12.641
+    ],
+    [
+     "die",
+     12.658,
+     12.802
+    ],
+    [
+     "Stifte",
+     12.817,
+     13.103
+    ],
+    [
+     "verschwinden",
+     13.135,
+     13.608
+    ],
+    [
+     "einer",
+     13.661,
+     13.932
+    ],
+    [
+     "nach",
+     13.962,
+     14.12
+    ],
+    [
+     "dem",
+     14.137,
+     14.281
+    ],
+    [
+     "anderen",
+     14.297,
+     14.696
+    ],
+    [
+     "in",
+     14.74,
+     14.868
+    ],
+    [
+     "der",
+     14.882,
+     15.026
+    ],
+    [
+     "Wand!",
+     15.042,
+     15.214
+    ]
+   ],
+   "highlight": [
+    "riesigen",
+    "Plattform,",
+    "dreht...",
+    "Stiften",
+    "senkrecht",
+    "schnell",
+    "klettern...",
+    "langsam",
+    "rutscht",
+    "verschwinden",
+    "Wand!",
+    "Weg",
+    "Loslassen.",
+    "Meter",
+    "Landefläche."
+   ]
+  },
+  {
+   "text": "Und oben angekommen, gibt es nur einen Weg nach unten:",
+   "start": 15.283,
+   "end": 17.85,
+   "words": [
+    [
+     "Und",
+     15.283,
+     15.432
+    ],
+    [
+     "oben",
+     15.449,
+     15.717
+    ],
+    [
+     "angekommen,",
+     15.746,
+     16.328
+    ],
+    [
+     "gibt",
+     16.392,
+     16.557
+    ],
+    [
+     "es",
+     16.575,
+     16.708
+    ],
+    [
+     "nur",
+     16.723,
+     16.872
+    ],
+    [
+     "einen",
+     16.889,
+     17.172
+    ],
+    [
+     "Weg",
+     17.203,
+     17.352
+    ],
+    [
+     "nach",
+     17.369,
+     17.533
+    ],
+    [
+     "unten:",
+     17.552,
+     17.85
+    ]
+   ],
+   "highlight": [
+    "riesigen",
+    "Plattform,",
+    "dreht...",
+    "Stiften",
+    "senkrecht",
+    "schnell",
+    "klettern...",
+    "langsam",
+    "rutscht",
+    "verschwinden",
+    "Wand!",
+    "Weg",
+    "Loslassen.",
+    "Meter",
+    "Landefläche."
+   ]
+  },
+  {
+   "text": "Loslassen.",
+   "start": 17.983,
+   "end": 18.538,
+   "words": [
+    [
+     "Loslassen.",
+     17.983,
+     18.538
+    ]
+   ],
+   "highlight": [
+    "riesigen",
+    "Plattform,",
+    "dreht...",
+    "Stiften",
+    "senkrecht",
+    "schnell",
+    "klettern...",
+    "langsam",
+    "rutscht",
+    "verschwinden",
+    "Wand!",
+    "Weg",
+    "Loslassen.",
+    "Meter",
+    "Landefläche."
+   ]
+  },
+  {
+   "text": "Mehrere Meter tief, direkt auf eine weiche Landefläche.",
+   "start": 18.633,
+   "end": 21.659,
+   "words": [
+    [
+     "Mehrere",
+     18.633,
+     19.1
+    ],
+    [
+     "Meter",
+     19.152,
+     19.469
+    ],
+    [
+     "tief,",
+     19.504,
+     19.706
+    ],
+    [
+     "direkt",
+     19.728,
+     20.063
+    ],
+    [
+     "auf",
+     20.1,
+     20.267
+    ],
+    [
+     "eine",
+     20.286,
+     20.586
+    ],
+    [
+     "weiche",
+     20.619,
+     20.953
+    ],
+    [
+     "Landefläche.",
+     20.99,
+     21.659
+    ]
+   ],
+   "highlight": [
+    "riesigen",
+    "Plattform,",
+    "dreht...",
+    "Stiften",
+    "senkrecht",
+    "schnell",
+    "klettern...",
+    "langsam",
+    "rutscht",
+    "verschwinden",
+    "Wand!",
+    "Weg",
+    "Loslassen.",
+    "Meter",
+    "Landefläche."
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "time": 0.1,
+   "sound": "iphone_ping",
+   "gain": 1.3
+  },
+  {
+   "time": 6.3,
+   "sound": "whoosh_fast",
+   "gain": 0.5
+  },
+  {
+   "time": 10.9,
+   "sound": "blub",
+   "gain": 0.9
+  },
+  {
+   "time": 11.4,
+   "sound": "slide_whistle",
+   "gain": 0.6
+  },
+  {
+   "time": 12.45,
+   "sound": "tick",
+   "gain": 0.6
+  },
+  {
+   "time": 15.25,
+   "sound": "swish_soft",
+   "gain": 0.4
+  },
+  {
+   "time": 17.6,
+   "sound": "swipe",
+   "gain": 0.5
+  },
+  {
+   "time": 18.2,
+   "sound": "whoosh_deep",
+   "gain": 0.8
+  },
+  {
+   "time": 18.95,
+   "sound": "bonk",
+   "gain": 0.8
+  },
+  {
+   "time": 19.3,
+   "sound": "crowd_ooh",
+   "gain": 0.7
+  }
+ ],
+ "overlays": [
+  {
+   "style": "arrow_red",
+   "start": 0.1,
+   "end": 1.6,
+   "x": 760,
+   "y": 420,
+   "angle": 90,
+   "size": 200,
+   "keys": [
+    [
+     0.1,
+     760,
+     420,
+     1.0
+    ],
+    [
+     0.6,
+     750,
+     430,
+     1.0
+    ],
+    [
+     1.2,
+     695,
+     500,
+     1.0
+    ],
+    [
+     1.6,
+     640,
+     500,
+     1.0
+    ]
+   ],
+   "track": [
+    760,
+    420,
+    150
+   ]
+  },
+  {
+   "style": "emoji",
+   "char": "😱",
+   "start": 10.9,
+   "end": 12.4,
+   "x": 880,
+   "y": 330,
+   "size": 190
+  },
+  {
+   "style": "emoji",
+   "char": "🪂",
+   "start": 17.95,
+   "end": 19.3,
+   "x": 880,
+   "y": 330,
+   "size": 190
+  }
+ ],
+ "zooms": [],
+ "tail": -0.003,
+ "music": {
+  "path": "music.mp3",
+  "start": 0,
+  "gain_db": -20,
+  "fade_in": 0.3,
+  "fade_out": 0.6,
+  "duck_threshold": 0.02,
+  "duck_ratio": 4
+ }
+}

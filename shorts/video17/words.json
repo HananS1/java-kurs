@@ -1,0 +1,454 @@
+{
+ "words": [
+  {
+   "text": "Diese",
+   "type": "word",
+   "start": 0.04,
+   "end": 0.393
+  },
+  {
+   "text": "zwei",
+   "type": "word",
+   "start": 0.432,
+   "end": 0.637
+  },
+  {
+   "text": "Männer",
+   "type": "word",
+   "start": 0.66,
+   "end": 1.032
+  },
+  {
+   "text": "stehen",
+   "type": "word",
+   "start": 1.074,
+   "end": 1.446
+  },
+  {
+   "text": "auf",
+   "type": "word",
+   "start": 1.487,
+   "end": 1.673
+  },
+  {
+   "text": "einer",
+   "type": "word",
+   "start": 1.694,
+   "end": 2.047
+  },
+  {
+   "text": "riesigen",
+   "type": "word",
+   "start": 2.086,
+   "end": 2.625
+  },
+  {
+   "text": "Plattform,",
+   "type": "word",
+   "start": 2.685,
+   "end": 3.134
+  },
+  {
+   "text": "die",
+   "type": "word",
+   "start": 3.184,
+   "end": 3.37
+  },
+  {
+   "text": "sich",
+   "type": "word",
+   "start": 3.391,
+   "end": 3.596
+  },
+  {
+   "text": "die",
+   "type": "word",
+   "start": 3.619,
+   "end": 3.805
+  },
+  {
+   "text": "ganze",
+   "type": "word",
+   "start": 3.826,
+   "end": 4.179
+  },
+  {
+   "text": "Zeit",
+   "type": "word",
+   "start": 4.218,
+   "end": 4.423
+  },
+  {
+   "text": "dreht...",
+   "type": "word",
+   "start": 4.446,
+   "end": 4.729
+  },
+  {
+   "text": "und",
+   "type": "word",
+   "start": 5.38,
+   "end": 5.588
+  },
+  {
+   "text": "halten",
+   "type": "word",
+   "start": 5.611,
+   "end": 6.028
+  },
+  {
+   "text": "sich",
+   "type": "word",
+   "start": 6.074,
+   "end": 6.304
+  },
+  {
+   "text": "nur",
+   "type": "word",
+   "start": 6.329,
+   "end": 6.537
+  },
+  {
+   "text": "an",
+   "type": "word",
+   "start": 6.56,
+   "end": 6.747
+  },
+  {
+   "text": "kleinen",
+   "type": "word",
+   "start": 6.768,
+   "end": 7.206
+  },
+  {
+   "text": "Stiften",
+   "type": "word",
+   "start": 7.254,
+   "end": 7.692
+  },
+  {
+   "text": "fest.",
+   "type": "word",
+   "start": 7.741,
+   "end": 7.992
+  },
+  {
+   "text": "Dann",
+   "type": "word",
+   "start": 8.64,
+   "end": 8.861
+  },
+  {
+   "text": "bleibt",
+   "type": "word",
+   "start": 8.885,
+   "end": 9.148
+  },
+  {
+   "text": "die",
+   "type": "word",
+   "start": 9.177,
+   "end": 9.377
+  },
+  {
+   "text": "Plattform",
+   "type": "word",
+   "start": 9.399,
+   "end": 9.862
+  },
+  {
+   "text": "fast",
+   "type": "word",
+   "start": 9.913,
+   "end": 10.134
+  },
+  {
+   "text": "senkrecht",
+   "type": "word",
+   "start": 10.158,
+   "end": 10.621
+  },
+  {
+   "text": "stehen.",
+   "type": "word",
+   "start": 10.672,
+   "end": 11.093
+  },
+  {
+   "text": "Jetzt",
+   "type": "word",
+   "start": 11.66,
+   "end": 11.864
+  },
+  {
+   "text": "müssen",
+   "type": "word",
+   "start": 11.886,
+   "end": 12.224
+  },
+  {
+   "text": "sie",
+   "type": "word",
+   "start": 12.262,
+   "end": 12.43
+  },
+  {
+   "text": "so",
+   "type": "word",
+   "start": 12.449,
+   "end": 12.6
+  },
+  {
+   "text": "schnell",
+   "type": "word",
+   "start": 12.617,
+   "end": 12.856
+  },
+  {
+   "text": "wie",
+   "type": "word",
+   "start": 12.882,
+   "end": 13.051
+  },
+  {
+   "text": "möglich",
+   "type": "word",
+   "start": 13.07,
+   "end": 13.425
+  },
+  {
+   "text": "nach",
+   "type": "word",
+   "start": 13.465,
+   "end": 13.651
+  },
+  {
+   "text": "oben",
+   "type": "word",
+   "start": 13.672,
+   "end": 13.974
+  },
+  {
+   "text": "klettern...",
+   "type": "word",
+   "start": 14.008,
+   "end": 14.433
+  },
+  {
+   "text": "denn",
+   "type": "word",
+   "start": 14.92,
+   "end": 15.109
+  },
+  {
+   "text": "die",
+   "type": "word",
+   "start": 15.13,
+   "end": 15.302
+  },
+  {
+   "text": "Stifte",
+   "type": "word",
+   "start": 15.321,
+   "end": 15.664
+  },
+  {
+   "text": "verschwinden",
+   "type": "word",
+   "start": 15.702,
+   "end": 16.27
+  },
+  {
+   "text": "einer",
+   "type": "word",
+   "start": 16.333,
+   "end": 16.659
+  },
+  {
+   "text": "nach",
+   "type": "word",
+   "start": 16.695,
+   "end": 16.884
+  },
+  {
+   "text": "dem",
+   "type": "word",
+   "start": 16.905,
+   "end": 17.077
+  },
+  {
+   "text": "anderen",
+   "type": "word",
+   "start": 17.096,
+   "end": 17.575
+  },
+  {
+   "text": "in",
+   "type": "word",
+   "start": 17.628,
+   "end": 17.782
+  },
+  {
+   "text": "der",
+   "type": "word",
+   "start": 17.799,
+   "end": 17.971
+  },
+  {
+   "text": "Wand!",
+   "type": "word",
+   "start": 17.99,
+   "end": 18.197
+  },
+  {
+   "text": "Wer",
+   "type": "word",
+   "start": 18.74,
+   "end": 18.96
+  },
+  {
+   "text": "zu",
+   "type": "word",
+   "start": 18.985,
+   "end": 19.182
+  },
+  {
+   "text": "langsam",
+   "type": "word",
+   "start": 19.204,
+   "end": 19.668
+  },
+  {
+   "text": "ist,",
+   "type": "word",
+   "start": 19.719,
+   "end": 19.962
+  },
+  {
+   "text": "rutscht",
+   "type": "word",
+   "start": 19.989,
+   "end": 20.301
+  },
+  {
+   "text": "ab.",
+   "type": "word",
+   "start": 20.335,
+   "end": 20.556
+  },
+  {
+   "text": "Und",
+   "type": "word",
+   "start": 21.1,
+   "end": 21.279
+  },
+  {
+   "text": "oben",
+   "type": "word",
+   "start": 21.299,
+   "end": 21.62
+  },
+  {
+   "text": "angekommen,",
+   "type": "word",
+   "start": 21.655,
+   "end": 22.353
+  },
+  {
+   "text": "gibt",
+   "type": "word",
+   "start": 22.43,
+   "end": 22.628
+  },
+  {
+   "text": "es",
+   "type": "word",
+   "start": 22.65,
+   "end": 22.81
+  },
+  {
+   "text": "nur",
+   "type": "word",
+   "start": 22.828,
+   "end": 23.007
+  },
+  {
+   "text": "einen",
+   "type": "word",
+   "start": 23.027,
+   "end": 23.366
+  },
+  {
+   "text": "Weg",
+   "type": "word",
+   "start": 23.404,
+   "end": 23.583
+  },
+  {
+   "text": "nach",
+   "type": "word",
+   "start": 23.603,
+   "end": 23.8
+  },
+  {
+   "text": "unten:",
+   "type": "word",
+   "start": 23.822,
+   "end": 24.18
+  },
+  {
+   "text": "Loslassen.",
+   "type": "word",
+   "start": 24.72,
+   "end": 25.386
+  },
+  {
+   "text": "Mehrere",
+   "type": "word",
+   "start": 25.96,
+   "end": 26.52
+  },
+  {
+   "text": "Meter",
+   "type": "word",
+   "start": 26.583,
+   "end": 26.963
+  },
+  {
+   "text": "tief,",
+   "type": "word",
+   "start": 27.005,
+   "end": 27.247
+  },
+  {
+   "text": "direkt",
+   "type": "word",
+   "start": 27.274,
+   "end": 27.676
+  },
+  {
+   "text": "auf",
+   "type": "word",
+   "start": 27.72,
+   "end": 27.921
+  },
+  {
+   "text": "eine",
+   "type": "word",
+   "start": 27.943,
+   "end": 28.303
+  },
+  {
+   "text": "weiche",
+   "type": "word",
+   "start": 28.343,
+   "end": 28.744
+  },
+  {
+   "text": "Landefläche.",
+   "type": "word",
+   "start": 28.788,
+   "end": 29.591
+  }
+ ]
+}

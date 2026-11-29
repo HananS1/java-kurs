@@ -201,3 +201,7 @@ Analysiert aus dem Referenzvideo „Das Letzte schockiert alle Deutschen“ (24,
 - **Stimme selbst nach Emotion wählen** (Tabelle oben), nicht nachfragen: Comeback/Triumph/Held → Jan; rührend/traurig ruhig → Rob/Ekrem; lustig → Christian; Spannung → Axel; Frauen-Story → Mila; Hybrid/Comedy-Konkurrenz → Laura.
 - Immer dynamisch klingen (Nutzer-Vorbild @fabianglck) – lieber Tempo 1.15–1.25 als langsam.
 - **Musik mind. 10 dB leiser als die Stimme** (Stimme allein vs. Musik allein messen). Nur am Ende ohne Stimme darf sie hoch.
+
+## QUELLE: ORIGINAL SUCHEN (Nutzer-Wunsch)
+- Bei Videos mit eingebrannten Untertiteln immer zuerst das Original suchen (vidIQ-Analyse nennt oft Show/Ort/Creator) und in bester Qualität laden.
+- Einschränkung: YouTube/TikTok/Instagram sind in der Cloud-Umgebung gesperrt (Proxy 403) → Download hier nicht möglich. Dann: Quelle benennen, Nutzer kann sie selbst laden; sonst mit dem gelieferten Video arbeiten (Untertitel mit detext_center.py, fremde Pfeile per Inpainting entfernen).
