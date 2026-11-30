@@ -1,0 +1,952 @@
+{
+ "words": [
+  {
+   "text": "Warum",
+   "type": "word",
+   "start": 0.04,
+   "end": 0.398
+  },
+  {
+   "text": "lernen",
+   "type": "word",
+   "start": 0.438,
+   "end": 0.816
+  },
+  {
+   "text": "so",
+   "type": "word",
+   "start": 0.858,
+   "end": 1.028
+  },
+  {
+   "text": "viele",
+   "type": "word",
+   "start": 1.047,
+   "end": 1.405
+  },
+  {
+   "text": "Lehrer",
+   "type": "word",
+   "start": 1.445,
+   "end": 1.823
+  },
+  {
+   "text": "in",
+   "type": "word",
+   "start": 1.865,
+   "end": 2.034
+  },
+  {
+   "text": "den",
+   "type": "word",
+   "start": 2.053,
+   "end": 2.242
+  },
+  {
+   "text": "USA,",
+   "type": "word",
+   "start": 2.263,
+   "end": 2.602
+  },
+  {
+   "text": "ihre",
+   "type": "word",
+   "start": 2.64,
+   "end": 2.979
+  },
+  {
+   "text": "Klassenzimmer-Tür",
+   "type": "word",
+   "start": 3.016,
+   "end": 4.001
+  },
+  {
+   "text": "von",
+   "type": "word",
+   "start": 4.11,
+   "end": 4.299
+  },
+  {
+   "text": "innen",
+   "type": "word",
+   "start": 4.32,
+   "end": 4.678
+  },
+  {
+   "text": "zu",
+   "type": "word",
+   "start": 4.718,
+   "end": 4.888
+  },
+  {
+   "text": "verriegeln?",
+   "type": "word",
+   "start": 4.907,
+   "end": 5.513
+  },
+  {
+   "text": "Früher",
+   "type": "word",
+   "start": 6.3,
+   "end": 6.629
+  },
+  {
+   "text": "hat",
+   "type": "word",
+   "start": 6.666,
+   "end": 6.83
+  },
+  {
+   "text": "man",
+   "type": "word",
+   "start": 6.849,
+   "end": 7.013
+  },
+  {
+   "text": "im",
+   "type": "word",
+   "start": 7.031,
+   "end": 7.179
+  },
+  {
+   "text": "Notfall",
+   "type": "word",
+   "start": 7.195,
+   "end": 7.542
+  },
+  {
+   "text": "einfach",
+   "type": "word",
+   "start": 7.58,
+   "end": 7.926
+  },
+  {
+   "text": "Stühle",
+   "type": "word",
+   "start": 7.965,
+   "end": 8.294
+  },
+  {
+   "text": "oder",
+   "type": "word",
+   "start": 8.33,
+   "end": 8.625
+  },
+  {
+   "text": "Tische",
+   "type": "word",
+   "start": 8.658,
+   "end": 8.987
+  },
+  {
+   "text": "vor",
+   "type": "word",
+   "start": 9.024,
+   "end": 9.189
+  },
+  {
+   "text": "die",
+   "type": "word",
+   "start": 9.207,
+   "end": 9.371
+  },
+  {
+   "text": "Tür",
+   "type": "word",
+   "start": 9.39,
+   "end": 9.554
+  },
+  {
+   "text": "geschoben.",
+   "type": "word",
+   "start": 9.573,
+   "end": 10.083
+  },
+  {
+   "text": "Das",
+   "type": "word",
+   "start": 10.64,
+   "end": 10.844
+  },
+  {
+   "text": "bremst",
+   "type": "word",
+   "start": 10.867,
+   "end": 11.134
+  },
+  {
+   "text": "zwar,",
+   "type": "word",
+   "start": 11.164,
+   "end": 11.41
+  },
+  {
+   "text": "aber",
+   "type": "word",
+   "start": 11.438,
+   "end": 11.804
+  },
+  {
+   "text": "die",
+   "type": "word",
+   "start": 11.844,
+   "end": 12.048
+  },
+  {
+   "text": "ganze",
+   "type": "word",
+   "start": 12.071,
+   "end": 12.458
+  },
+  {
+   "text": "Kraft",
+   "type": "word",
+   "start": 12.501,
+   "end": 12.747
+  },
+  {
+   "text": "landet",
+   "type": "word",
+   "start": 12.775,
+   "end": 13.183
+  },
+  {
+   "text": "trotzdem",
+   "type": "word",
+   "start": 13.228,
+   "end": 13.679
+  },
+  {
+   "text": "auf",
+   "type": "word",
+   "start": 13.729,
+   "end": 13.933
+  },
+  {
+   "text": "dem",
+   "type": "word",
+   "start": 13.955,
+   "end": 14.159
+  },
+  {
+   "text": "Schloss",
+   "type": "word",
+   "start": 14.182,
+   "end": 14.471
+  },
+  {
+   "text": "und",
+   "type": "word",
+   "start": 14.503,
+   "end": 14.707
+  },
+  {
+   "text": "dem",
+   "type": "word",
+   "start": 14.73,
+   "end": 14.934
+  },
+  {
+   "text": "Türrahmen.",
+   "type": "word",
+   "start": 14.956,
+   "end": 15.59
+  },
+  {
+   "text": "Deshalb",
+   "type": "word",
+   "start": 16.3,
+   "end": 16.659
+  },
+  {
+   "text": "gibt",
+   "type": "word",
+   "start": 16.699,
+   "end": 16.887
+  },
+  {
+   "text": "es",
+   "type": "word",
+   "start": 16.908,
+   "end": 17.061
+  },
+  {
+   "text": "jetzt",
+   "type": "word",
+   "start": 17.078,
+   "end": 17.284
+  },
+  {
+   "text": "in",
+   "type": "word",
+   "start": 17.306,
+   "end": 17.459
+  },
+  {
+   "text": "manchen",
+   "type": "word",
+   "start": 17.476,
+   "end": 17.835
+  },
+  {
+   "text": "Klassenzimmern",
+   "type": "word",
+   "start": 17.875,
+   "end": 18.592
+  },
+  {
+   "text": "eine",
+   "type": "word",
+   "start": 18.672,
+   "end": 18.978
+  },
+  {
+   "text": "Sperre",
+   "type": "word",
+   "start": 19.012,
+   "end": 19.353
+  },
+  {
+   "text": "im",
+   "type": "word",
+   "start": 19.391,
+   "end": 19.544
+  },
+  {
+   "text": "Boden.",
+   "type": "word",
+   "start": 19.561,
+   "end": 19.902
+  },
+  {
+   "text": "Im",
+   "type": "word",
+   "start": 20.52,
+   "end": 20.683
+  },
+  {
+   "text": "Alltag",
+   "type": "word",
+   "start": 20.701,
+   "end": 21.063
+  },
+  {
+   "text": "hängt",
+   "type": "word",
+   "start": 21.104,
+   "end": 21.322
+  },
+  {
+   "text": "der",
+   "type": "word",
+   "start": 21.347,
+   "end": 21.528
+  },
+  {
+   "text": "Metallstift",
+   "type": "word",
+   "start": 21.548,
+   "end": 22.13
+  },
+  {
+   "text": "neben",
+   "type": "word",
+   "start": 22.194,
+   "end": 22.538
+  },
+  {
+   "text": "der",
+   "type": "word",
+   "start": 22.576,
+   "end": 22.758
+  },
+  {
+   "text": "Tür.",
+   "type": "word",
+   "start": 22.778,
+   "end": 22.978
+  },
+  {
+   "text": "Im",
+   "type": "word",
+   "start": 23.5,
+   "end": 23.675
+  },
+  {
+   "text": "Notfall",
+   "type": "word",
+   "start": 23.695,
+   "end": 24.105
+  },
+  {
+   "text": "schließt",
+   "type": "word",
+   "start": 24.151,
+   "end": 24.447
+  },
+  {
+   "text": "die",
+   "type": "word",
+   "start": 24.48,
+   "end": 24.676
+  },
+  {
+   "text": "Lehrerin",
+   "type": "word",
+   "start": 24.697,
+   "end": 25.263
+  },
+  {
+   "text": "die",
+   "type": "word",
+   "start": 25.326,
+   "end": 25.521
+  },
+  {
+   "text": "Tür",
+   "type": "word",
+   "start": 25.543,
+   "end": 25.738
+  },
+  {
+   "text": "und",
+   "type": "word",
+   "start": 25.76,
+   "end": 25.955
+  },
+  {
+   "text": "steckt",
+   "type": "word",
+   "start": 25.977,
+   "end": 26.233
+  },
+  {
+   "text": "den",
+   "type": "word",
+   "start": 26.261,
+   "end": 26.457
+  },
+  {
+   "text": "Stift",
+   "type": "word",
+   "start": 26.478,
+   "end": 26.714
+  },
+  {
+   "text": "in",
+   "type": "word",
+   "start": 26.74,
+   "end": 26.915
+  },
+  {
+   "text": "ein",
+   "type": "word",
+   "start": 26.935,
+   "end": 27.13
+  },
+  {
+   "text": "Loch",
+   "type": "word",
+   "start": 27.152,
+   "end": 27.367
+  },
+  {
+   "text": "im",
+   "type": "word",
+   "start": 27.391,
+   "end": 27.567
+  },
+  {
+   "text": "Boden.",
+   "type": "word",
+   "start": 27.586,
+   "end": 27.977
+  },
+  {
+   "text": "So",
+   "type": "word",
+   "start": 28.54,
+   "end": 28.718
+  },
+  {
+   "text": "geht",
+   "type": "word",
+   "start": 28.738,
+   "end": 28.957
+  },
+  {
+   "text": "die",
+   "type": "word",
+   "start": 28.981,
+   "end": 29.18
+  },
+  {
+   "text": "Kraft",
+   "type": "word",
+   "start": 29.202,
+   "end": 29.441
+  },
+  {
+   "text": "nicht",
+   "type": "word",
+   "start": 29.468,
+   "end": 29.707
+  },
+  {
+   "text": "mehr",
+   "type": "word",
+   "start": 29.734,
+   "end": 29.953
+  },
+  {
+   "text": "nur",
+   "type": "word",
+   "start": 29.977,
+   "end": 30.176
+  },
+  {
+   "text": "aufs",
+   "type": "word",
+   "start": 30.198,
+   "end": 30.417
+  },
+  {
+   "text": "Schloss,",
+   "type": "word",
+   "start": 30.441,
+   "end": 30.742
+  },
+  {
+   "text": "sondern",
+   "type": "word",
+   "start": 30.776,
+   "end": 31.193
+  },
+  {
+   "text": "direkt",
+   "type": "word",
+   "start": 31.24,
+   "end": 31.637
+  },
+  {
+   "text": "in",
+   "type": "word",
+   "start": 31.681,
+   "end": 31.859
+  },
+  {
+   "text": "den",
+   "type": "word",
+   "start": 31.878,
+   "end": 32.077
+  },
+  {
+   "text": "Boden.",
+   "type": "word",
+   "start": 32.099,
+   "end": 32.496
+  },
+  {
+   "text": "Die",
+   "type": "word",
+   "start": 33.04,
+   "end": 33.231
+  },
+  {
+   "text": "Tür",
+   "type": "word",
+   "start": 33.252,
+   "end": 33.443
+  },
+  {
+   "text": "lässt",
+   "type": "word",
+   "start": 33.464,
+   "end": 33.694
+  },
+  {
+   "text": "sich",
+   "type": "word",
+   "start": 33.719,
+   "end": 33.93
+  },
+  {
+   "text": "kaum",
+   "type": "word",
+   "start": 33.953,
+   "end": 34.164
+  },
+  {
+   "text": "noch",
+   "type": "word",
+   "start": 34.187,
+   "end": 34.397
+  },
+  {
+   "text": "aufbrechen.",
+   "type": "word",
+   "start": 34.421,
+   "end": 35.032
+  },
+  {
+   "text": "Und",
+   "type": "word",
+   "start": 35.74,
+   "end": 35.933
+  },
+  {
+   "text": "manche",
+   "type": "word",
+   "start": 35.954,
+   "end": 36.34
+  },
+  {
+   "text": "Schulen",
+   "type": "word",
+   "start": 36.382,
+   "end": 36.788
+  },
+  {
+   "text": "gehen",
+   "type": "word",
+   "start": 36.833,
+   "end": 37.198
+  },
+  {
+   "text": "noch",
+   "type": "word",
+   "start": 37.239,
+   "end": 37.452
+  },
+  {
+   "text": "weiter:",
+   "type": "word",
+   "start": 37.475,
+   "end": 37.881
+  },
+  {
+   "text": "mit",
+   "type": "word",
+   "start": 37.926,
+   "end": 38.119
+  },
+  {
+   "text": "speziellen",
+   "type": "word",
+   "start": 38.14,
+   "end": 38.738
+  },
+  {
+   "text": "Schutz-Tischen.",
+   "type": "word",
+   "start": 38.805,
+   "end": 39.502
+  },
+  {
+   "text": "Im",
+   "type": "word",
+   "start": 40.2,
+   "end": 40.358
+  },
+  {
+   "text": "Alltag",
+   "type": "word",
+   "start": 40.376,
+   "end": 40.73
+  },
+  {
+   "text": "sind",
+   "type": "word",
+   "start": 40.769,
+   "end": 40.964
+  },
+  {
+   "text": "das",
+   "type": "word",
+   "start": 40.985,
+   "end": 41.162
+  },
+  {
+   "text": "ganz",
+   "type": "word",
+   "start": 41.182,
+   "end": 41.377
+  },
+  {
+   "text": "normale",
+   "type": "word",
+   "start": 41.398,
+   "end": 41.892
+  },
+  {
+   "text": "Tische.",
+   "type": "word",
+   "start": 41.947,
+   "end": 42.319
+  },
+  {
+   "text": "Aber",
+   "type": "word",
+   "start": 42.82,
+   "end": 43.114
+  },
+  {
+   "text": "im",
+   "type": "word",
+   "start": 43.147,
+   "end": 43.294
+  },
+  {
+   "text": "Notfall",
+   "type": "word",
+   "start": 43.31,
+   "end": 43.655
+  },
+  {
+   "text": "können",
+   "type": "word",
+   "start": 43.694,
+   "end": 44.022
+  },
+  {
+   "text": "sich",
+   "type": "word",
+   "start": 44.058,
+   "end": 44.239
+  },
+  {
+   "text": "Schüler",
+   "type": "word",
+   "start": 44.259,
+   "end": 44.605
+  },
+  {
+   "text": "hineinsetzen",
+   "type": "word",
+   "start": 44.643,
+   "end": 45.299
+  },
+  {
+   "text": "und",
+   "type": "word",
+   "start": 45.372,
+   "end": 45.536
+  },
+  {
+   "text": "die",
+   "type": "word",
+   "start": 45.554,
+   "end": 45.718
+  },
+  {
+   "text": "Klappen",
+   "type": "word",
+   "start": 45.737,
+   "end": 46.082
+  },
+  {
+   "text": "schließen.",
+   "type": "word",
+   "start": 46.12,
+   "end": 46.516
+  },
+  {
+   "text": "Die",
+   "type": "word",
+   "start": 47.04,
+   "end": 47.224
+  },
+  {
+   "text": "Wände",
+   "type": "word",
+   "start": 47.244,
+   "end": 47.593
+  },
+  {
+   "text": "sind",
+   "type": "word",
+   "start": 47.632,
+   "end": 47.835
+  },
+  {
+   "text": "mit",
+   "type": "word",
+   "start": 47.858,
+   "end": 48.041
+  },
+  {
+   "text": "Schutzmaterial",
+   "type": "word",
+   "start": 48.062,
+   "end": 48.836
+  },
+  {
+   "text": "verstärkt,",
+   "type": "word",
+   "start": 48.922,
+   "end": 49.366
+  },
+  {
+   "text": "das",
+   "type": "word",
+   "start": 49.415,
+   "end": 49.599
+  },
+  {
+   "text": "Pistolenkugeln",
+   "type": "word",
+   "start": 49.619,
+   "end": 50.52
+  },
+  {
+   "text": "aufhalten",
+   "type": "word",
+   "start": 50.62,
+   "end": 51.172
+  },
+  {
+   "text": "soll.",
+   "type": "word",
+   "start": 51.233,
+   "end": 51.455
+  },
+  {
+   "text": "Die",
+   "type": "word",
+   "start": 52.0,
+   "end": 52.193
+  },
+  {
+   "text": "Tür",
+   "type": "word",
+   "start": 52.214,
+   "end": 52.407
+  },
+  {
+   "text": "hält",
+   "type": "word",
+   "start": 52.428,
+   "end": 52.641
+  },
+  {
+   "text": "die",
+   "type": "word",
+   "start": 52.665,
+   "end": 52.858
+  },
+  {
+   "text": "Gefahr",
+   "type": "word",
+   "start": 52.879,
+   "end": 53.264
+  },
+  {
+   "text": "draußen.",
+   "type": "word",
+   "start": 53.307,
+   "end": 53.733
+  },
+  {
+   "text": "Und",
+   "type": "word",
+   "start": 54.16,
+   "end": 54.375
+  },
+  {
+   "text": "wenn",
+   "type": "word",
+   "start": 54.399,
+   "end": 54.636
+  },
+  {
+   "text": "das",
+   "type": "word",
+   "start": 54.662,
+   "end": 54.877
+  },
+  {
+   "text": "nicht",
+   "type": "word",
+   "start": 54.901,
+   "end": 55.16
+  },
+  {
+   "text": "reicht,",
+   "type": "word",
+   "start": 55.189,
+   "end": 55.493
+  },
+  {
+   "text": "schützt",
+   "type": "word",
+   "start": 55.527,
+   "end": 55.83
+  },
+  {
+   "text": "der",
+   "type": "word",
+   "start": 55.864,
+   "end": 56.079
+  },
+  {
+   "text": "Tisch,",
+   "type": "word",
+   "start": 56.103,
+   "end": 56.384
+  },
+  {
+   "text": "bis",
+   "type": "word",
+   "start": 56.416,
+   "end": 56.631
+  },
+  {
+   "text": "Hilfe",
+   "type": "word",
+   "start": 56.654,
+   "end": 57.062
+  },
+  {
+   "text": "kommt.",
+   "type": "word",
+   "start": 57.107,
+   "end": 57.389
+  },
+  {
+   "text": "Würdest",
+   "type": "word",
+   "start": 58.08,
+   "end": 58.39
+  },
+  {
+   "text": "du",
+   "type": "word",
+   "start": 58.424,
+   "end": 58.556
+  },
+  {
+   "text": "dich",
+   "type": "word",
+   "start": 58.571,
+   "end": 58.733
+  },
+  {
+   "text": "damit",
+   "type": "word",
+   "start": 58.751,
+   "end": 59.031
+  },
+  {
+   "text": "sicherer",
+   "type": "word",
+   "start": 59.062,
+   "end": 59.488
+  },
+  {
+   "text": "fühlen?",
+   "type": "word",
+   "start": 59.536,
+   "end": 59.846
+  }
+ ]
+}

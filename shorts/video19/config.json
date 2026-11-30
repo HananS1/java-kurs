@@ -1,0 +1,1290 @@
+{
+ "clip": "clip_fx.mp4",
+ "clip_audio": 0.0,
+ "voice": "voice.wav",
+ "out": "video19_schultuer.mp4",
+ "caption_mode": "chunk",
+ "font": "MontserratXB",
+ "font_size": 92,
+ "caption_y": 1495,
+ "max_words": 2,
+ "actions": [
+  {
+   "start": 27.54,
+   "end": 29.91,
+   "text": "Hält",
+   "y": 330
+  }
+ ],
+ "sfx_lib": "/home/user/java-kurs/shorts/sfx_lib",
+ "sfx_gain": 0.65,
+ "captions": [
+  {
+   "text": "Warum lernen so viele Lehrer in den USA, ihre Klassenzimmer-Tür von innen zu verriegeln?",
+   "start": 0.036,
+   "end": 4.922,
+   "words": [
+    [
+     "Warum",
+     0.036,
+     0.355
+    ],
+    [
+     "lernen",
+     0.391,
+     0.729
+    ],
+    [
+     "so",
+     0.766,
+     0.918
+    ],
+    [
+     "viele",
+     0.935,
+     1.254
+    ],
+    [
+     "Lehrer",
+     1.29,
+     1.628
+    ],
+    [
+     "in",
+     1.665,
+     1.816
+    ],
+    [
+     "den",
+     1.833,
+     2.002
+    ],
+    [
+     "USA,",
+     2.021,
+     2.323
+    ],
+    [
+     "ihre",
+     2.357,
+     2.66
+    ],
+    [
+     "Klassenzimmer-Tür",
+     2.693,
+     3.572
+    ],
+    [
+     "von",
+     3.67,
+     3.838
+    ],
+    [
+     "innen",
+     3.857,
+     4.177
+    ],
+    [
+     "zu",
+     4.212,
+     4.364
+    ],
+    [
+     "verriegeln?",
+     4.381,
+     4.922
+    ]
+   ],
+   "highlight": [
+    "USA,",
+    "verriegeln?",
+    "Stühle",
+    "Schloss",
+    "Boden.",
+    "Metallstift",
+    "Stift",
+    "Kraft",
+    "aufbrechen.",
+    "Schutz-Tischen.",
+    "normale",
+    "Klappen",
+    "Pistolenkugeln",
+    "draußen.",
+    "Tisch,",
+    "sicherer"
+   ]
+  },
+  {
+   "text": "Früher hat man im Notfall einfach Stühle oder Tische vor die Tür geschoben.",
+   "start": 5.206,
+   "end": 8.583,
+   "words": [
+    [
+     "Früher",
+     5.206,
+     5.499
+    ],
+    [
+     "hat",
+     5.533,
+     5.679
+    ],
+    [
+     "man",
+     5.696,
+     5.842
+    ],
+    [
+     "im",
+     5.858,
+     5.991
+    ],
+    [
+     "Notfall",
+     6.005,
+     6.315
+    ],
+    [
+     "einfach",
+     6.349,
+     6.658
+    ],
+    [
+     "Stühle",
+     6.692,
+     6.986
+    ],
+    [
+     "oder",
+     7.018,
+     7.282
+    ],
+    [
+     "Tische",
+     7.311,
+     7.605
+    ],
+    [
+     "vor",
+     7.638,
+     7.785
+    ],
+    [
+     "die",
+     7.801,
+     7.948
+    ],
+    [
+     "Tür",
+     7.965,
+     8.111
+    ],
+    [
+     "geschoben.",
+     8.128,
+     8.583
+    ]
+   ],
+   "highlight": [
+    "USA,",
+    "verriegeln?",
+    "Stühle",
+    "Schloss",
+    "Boden.",
+    "Metallstift",
+    "Stift",
+    "Kraft",
+    "aufbrechen.",
+    "Schutz-Tischen.",
+    "normale",
+    "Klappen",
+    "Pistolenkugeln",
+    "draußen.",
+    "Tisch,",
+    "sicherer"
+   ]
+  },
+  {
+   "text": "Das bremst zwar, aber die ganze Kraft landet trotzdem auf dem Schloss und dem Türrahmen.",
+   "start": 8.856,
+   "end": 13.275,
+   "words": [
+    [
+     "Das",
+     8.856,
+     9.038
+    ],
+    [
+     "bremst",
+     9.058,
+     9.297
+    ],
+    [
+     "zwar,",
+     9.324,
+     9.543
+    ],
+    [
+     "aber",
+     9.568,
+     9.895
+    ],
+    [
+     "die",
+     9.931,
+     10.113
+    ],
+    [
+     "ganze",
+     10.133,
+     10.479
+    ],
+    [
+     "Kraft",
+     10.517,
+     10.737
+    ],
+    [
+     "landet",
+     10.762,
+     11.126
+    ],
+    [
+     "trotzdem",
+     11.166,
+     11.569
+    ],
+    [
+     "auf",
+     11.614,
+     11.796
+    ],
+    [
+     "dem",
+     11.816,
+     11.998
+    ],
+    [
+     "Schloss",
+     12.018,
+     12.276
+    ],
+    [
+     "und",
+     12.305,
+     12.487
+    ],
+    [
+     "dem",
+     12.507,
+     12.69
+    ],
+    [
+     "Türrahmen.",
+     12.709,
+     13.275
+    ]
+   ],
+   "highlight": [
+    "USA,",
+    "verriegeln?",
+    "Stühle",
+    "Schloss",
+    "Boden.",
+    "Metallstift",
+    "Stift",
+    "Kraft",
+    "aufbrechen.",
+    "Schutz-Tischen.",
+    "normale",
+    "Klappen",
+    "Pistolenkugeln",
+    "draußen.",
+    "Tisch,",
+    "sicherer"
+   ]
+  },
+  {
+   "text": "Deshalb gibt es jetzt in manchen Klassenzimmern eine Sperre im Boden.",
+   "start": 13.566,
+   "end": 16.782,
+   "words": [
+    [
+     "Deshalb",
+     13.566,
+     13.886
+    ],
+    [
+     "gibt",
+     13.922,
+     14.09
+    ],
+    [
+     "es",
+     14.109,
+     14.245
+    ],
+    [
+     "jetzt",
+     14.26,
+     14.444
+    ],
+    [
+     "in",
+     14.464,
+     14.601
+    ],
+    [
+     "manchen",
+     14.616,
+     14.936
+    ],
+    [
+     "Klassenzimmern",
+     14.972,
+     15.612
+    ],
+    [
+     "eine",
+     15.684,
+     15.957
+    ],
+    [
+     "Sperre",
+     15.987,
+     16.292
+    ],
+    [
+     "im",
+     16.326,
+     16.462
+    ],
+    [
+     "Boden.",
+     16.477,
+     16.782
+    ]
+   ],
+   "highlight": [
+    "USA,",
+    "verriegeln?",
+    "Stühle",
+    "Schloss",
+    "Boden.",
+    "Metallstift",
+    "Stift",
+    "Kraft",
+    "aufbrechen.",
+    "Schutz-Tischen.",
+    "normale",
+    "Klappen",
+    "Pistolenkugeln",
+    "draußen.",
+    "Tisch,",
+    "sicherer"
+   ]
+  },
+  {
+   "text": "Im Alltag hängt der Metallstift neben der Tür.",
+   "start": 17.046,
+   "end": 19.24,
+   "words": [
+    [
+     "Im",
+     17.046,
+     17.191
+    ],
+    [
+     "Alltag",
+     17.207,
+     17.531
+    ],
+    [
+     "hängt",
+     17.567,
+     17.762
+    ],
+    [
+     "der",
+     17.784,
+     17.946
+    ],
+    [
+     "Metallstift",
+     17.964,
+     18.483
+    ],
+    [
+     "neben",
+     18.54,
+     18.848
+    ],
+    [
+     "der",
+     18.881,
+     19.044
+    ],
+    [
+     "Tür.",
+     19.062,
+     19.24
+    ]
+   ],
+   "highlight": [
+    "USA,",
+    "verriegeln?",
+    "Stühle",
+    "Schloss",
+    "Boden.",
+    "Metallstift",
+    "Stift",
+    "Kraft",
+    "aufbrechen.",
+    "Schutz-Tischen.",
+    "normale",
+    "Klappen",
+    "Pistolenkugeln",
+    "draußen.",
+    "Tisch,",
+    "sicherer"
+   ]
+  },
+  {
+   "text": "Im Notfall schließt die Lehrerin die Tür und steckt den Stift in ein Loch im Boden.",
+   "start": 19.486,
+   "end": 23.483,
+   "words": [
+    [
+     "Im",
+     19.486,
+     19.642
+    ],
+    [
+     "Notfall",
+     19.66,
+     20.026
+    ],
+    [
+     "schließt",
+     20.067,
+     20.331
+    ],
+    [
+     "die",
+     20.361,
+     20.536
+    ],
+    [
+     "Lehrerin",
+     20.554,
+     21.06
+    ],
+    [
+     "die",
+     21.116,
+     21.29
+    ],
+    [
+     "Tür",
+     21.31,
+     21.484
+    ],
+    [
+     "und",
+     21.504,
+     21.678
+    ],
+    [
+     "steckt",
+     21.697,
+     21.926
+    ],
+    [
+     "den",
+     21.951,
+     22.126
+    ],
+    [
+     "Stift",
+     22.145,
+     22.355
+    ],
+    [
+     "in",
+     22.379,
+     22.535
+    ],
+    [
+     "ein",
+     22.553,
+     22.727
+    ],
+    [
+     "Loch",
+     22.746,
+     22.938
+    ],
+    [
+     "im",
+     22.96,
+     23.117
+    ],
+    [
+     "Boden.",
+     23.134,
+     23.483
+    ]
+   ],
+   "highlight": [
+    "USA,",
+    "verriegeln?",
+    "Stühle",
+    "Schloss",
+    "Boden.",
+    "Metallstift",
+    "Stift",
+    "Kraft",
+    "aufbrechen.",
+    "Schutz-Tischen.",
+    "normale",
+    "Klappen",
+    "Pistolenkugeln",
+    "draußen.",
+    "Tisch,",
+    "sicherer"
+   ]
+  },
+  {
+   "text": "So geht die Kraft nicht mehr nur aufs Schloss, sondern direkt in den Boden.",
+   "start": 23.746,
+   "end": 27.278,
+   "words": [
+    [
+     "So",
+     23.746,
+     23.905
+    ],
+    [
+     "geht",
+     23.922,
+     24.118
+    ],
+    [
+     "die",
+     24.139,
+     24.317
+    ],
+    [
+     "Kraft",
+     24.337,
+     24.55
+    ],
+    [
+     "nicht",
+     24.574,
+     24.788
+    ],
+    [
+     "mehr",
+     24.812,
+     25.007
+    ],
+    [
+     "nur",
+     25.029,
+     25.206
+    ],
+    [
+     "aufs",
+     25.226,
+     25.422
+    ],
+    [
+     "Schloss,",
+     25.443,
+     25.712
+    ],
+    [
+     "sondern",
+     25.742,
+     26.114
+    ],
+    [
+     "direkt",
+     26.156,
+     26.511
+    ],
+    [
+     "in",
+     26.55,
+     26.709
+    ],
+    [
+     "den",
+     26.726,
+     26.904
+    ],
+    [
+     "Boden.",
+     26.923,
+     27.278
+    ]
+   ],
+   "highlight": [
+    "USA,",
+    "verriegeln?",
+    "Stühle",
+    "Schloss",
+    "Boden.",
+    "Metallstift",
+    "Stift",
+    "Kraft",
+    "aufbrechen.",
+    "Schutz-Tischen.",
+    "normale",
+    "Klappen",
+    "Pistolenkugeln",
+    "draußen.",
+    "Tisch,",
+    "sicherer"
+   ]
+  },
+  {
+   "text": "Die Tür lässt sich kaum noch aufbrechen.",
+   "start": 27.536,
+   "end": 29.314,
+   "words": [
+    [
+     "Die",
+     27.536,
+     27.706
+    ],
+    [
+     "Tür",
+     27.725,
+     27.896
+    ],
+    [
+     "lässt",
+     27.914,
+     28.12
+    ],
+    [
+     "sich",
+     28.142,
+     28.33
+    ],
+    [
+     "kaum",
+     28.351,
+     28.539
+    ],
+    [
+     "noch",
+     28.56,
+     28.747
+    ],
+    [
+     "aufbrechen.",
+     28.769,
+     29.314
+    ]
+   ],
+   "highlight": [
+    "USA,",
+    "verriegeln?",
+    "Stühle",
+    "Schloss",
+    "Boden.",
+    "Metallstift",
+    "Stift",
+    "Kraft",
+    "aufbrechen.",
+    "Schutz-Tischen.",
+    "normale",
+    "Klappen",
+    "Pistolenkugeln",
+    "draußen.",
+    "Tisch,",
+    "sicherer"
+   ]
+  },
+  {
+   "text": "Und manche Schulen gehen noch weiter: mit speziellen Schutz-Tischen.",
+   "start": 30.206,
+   "end": 33.565,
+   "words": [
+    [
+     "Und",
+     30.206,
+     30.378
+    ],
+    [
+     "manche",
+     30.397,
+     30.741
+    ],
+    [
+     "Schulen",
+     30.779,
+     31.141
+    ],
+    [
+     "gehen",
+     31.182,
+     31.508
+    ],
+    [
+     "noch",
+     31.544,
+     31.734
+    ],
+    [
+     "weiter:",
+     31.755,
+     32.117
+    ],
+    [
+     "mit",
+     32.157,
+     32.33
+    ],
+    [
+     "speziellen",
+     32.349,
+     32.883
+    ],
+    [
+     "Schutz-Tischen.",
+     32.942,
+     33.565
+    ]
+   ],
+   "highlight": [
+    "USA,",
+    "verriegeln?",
+    "Stühle",
+    "Schloss",
+    "Boden.",
+    "Metallstift",
+    "Stift",
+    "Kraft",
+    "aufbrechen.",
+    "Schutz-Tischen.",
+    "normale",
+    "Klappen",
+    "Pistolenkugeln",
+    "draußen.",
+    "Tisch,",
+    "sicherer"
+   ]
+  },
+  {
+   "text": "Im Alltag sind das ganz normale Tische.",
+   "start": 33.856,
+   "end": 35.748,
+   "words": [
+    [
+     "Im",
+     33.856,
+     33.997
+    ],
+    [
+     "Alltag",
+     34.013,
+     34.329
+    ],
+    [
+     "sind",
+     34.364,
+     34.538
+    ],
+    [
+     "das",
+     34.557,
+     34.715
+    ],
+    [
+     "ganz",
+     34.733,
+     34.907
+    ],
+    [
+     "normale",
+     34.925,
+     35.366
+    ],
+    [
+     "Tische.",
+     35.416,
+     35.748
+    ]
+   ],
+   "highlight": [
+    "USA,",
+    "verriegeln?",
+    "Stühle",
+    "Schloss",
+    "Boden.",
+    "Metallstift",
+    "Stift",
+    "Kraft",
+    "aufbrechen.",
+    "Schutz-Tischen.",
+    "normale",
+    "Klappen",
+    "Pistolenkugeln",
+    "draußen.",
+    "Tisch,",
+    "sicherer"
+   ]
+  },
+  {
+   "text": "Aber im Notfall können sich Schüler hineinsetzen und die Klappen schließen.",
+   "start": 36.006,
+   "end": 39.306,
+   "words": [
+    [
+     "Aber",
+     36.006,
+     36.268
+    ],
+    [
+     "im",
+     36.298,
+     36.429
+    ],
+    [
+     "Notfall",
+     36.443,
+     36.751
+    ],
+    [
+     "können",
+     36.786,
+     37.079
+    ],
+    [
+     "sich",
+     37.111,
+     37.273
+    ],
+    [
+     "Schüler",
+     37.291,
+     37.599
+    ],
+    [
+     "hineinsetzen",
+     37.633,
+     38.219
+    ],
+    [
+     "und",
+     38.284,
+     38.431
+    ],
+    [
+     "die",
+     38.447,
+     38.593
+    ],
+    [
+     "Klappen",
+     38.61,
+     38.918
+    ],
+    [
+     "schließen.",
+     38.952,
+     39.306
+    ]
+   ],
+   "highlight": [
+    "USA,",
+    "verriegeln?",
+    "Stühle",
+    "Schloss",
+    "Boden.",
+    "Metallstift",
+    "Stift",
+    "Kraft",
+    "aufbrechen.",
+    "Schutz-Tischen.",
+    "normale",
+    "Klappen",
+    "Pistolenkugeln",
+    "draußen.",
+    "Tisch,",
+    "sicherer"
+   ]
+  },
+  {
+   "text": "Die Wände sind mit Schutzmaterial verstärkt, das Pistolenkugeln aufhalten soll.",
+   "start": 39.576,
+   "end": 43.518,
+   "words": [
+    [
+     "Die",
+     39.576,
+     39.74
+    ],
+    [
+     "Wände",
+     39.758,
+     40.069
+    ],
+    [
+     "sind",
+     40.104,
+     40.286
+    ],
+    [
+     "mit",
+     40.306,
+     40.469
+    ],
+    [
+     "Schutzmaterial",
+     40.488,
+     41.179
+    ],
+    [
+     "verstärkt,",
+     41.256,
+     41.652
+    ],
+    [
+     "das",
+     41.696,
+     41.861
+    ],
+    [
+     "Pistolenkugeln",
+     41.878,
+     42.683
+    ],
+    [
+     "aufhalten",
+     42.772,
+     43.265
+    ],
+    [
+     "soll.",
+     43.319,
+     43.518
+    ]
+   ],
+   "highlight": [
+    "USA,",
+    "verriegeln?",
+    "Stühle",
+    "Schloss",
+    "Boden.",
+    "Metallstift",
+    "Stift",
+    "Kraft",
+    "aufbrechen.",
+    "Schutz-Tischen.",
+    "normale",
+    "Klappen",
+    "Pistolenkugeln",
+    "draußen.",
+    "Tisch,",
+    "sicherer"
+   ]
+  },
+  {
+   "text": "Die Tür hält die Gefahr draußen.",
+   "start": 43.766,
+   "end": 45.313,
+   "words": [
+    [
+     "Die",
+     43.766,
+     43.938
+    ],
+    [
+     "Tür",
+     43.957,
+     44.129
+    ],
+    [
+     "hält",
+     44.148,
+     44.338
+    ],
+    [
+     "die",
+     44.359,
+     44.532
+    ],
+    [
+     "Gefahr",
+     44.551,
+     44.894
+    ],
+    [
+     "draußen.",
+     44.933,
+     45.313
+    ]
+   ],
+   "highlight": [
+    "USA,",
+    "verriegeln?",
+    "Stühle",
+    "Schloss",
+    "Boden.",
+    "Metallstift",
+    "Stift",
+    "Kraft",
+    "aufbrechen.",
+    "Schutz-Tischen.",
+    "normale",
+    "Klappen",
+    "Pistolenkugeln",
+    "draußen.",
+    "Tisch,",
+    "sicherer"
+   ]
+  },
+  {
+   "text": "Und wenn das nicht reicht, schützt der Tisch, bis Hilfe kommt.",
+   "start": 45.576,
+   "end": 48.459,
+   "words": [
+    [
+     "Und",
+     45.576,
+     45.768
+    ],
+    [
+     "wenn",
+     45.789,
+     46.001
+    ],
+    [
+     "das",
+     46.024,
+     46.216
+    ],
+    [
+     "nicht",
+     46.237,
+     46.469
+    ],
+    [
+     "reicht,",
+     46.494,
+     46.766
+    ],
+    [
+     "schützt",
+     46.796,
+     47.067
+    ],
+    [
+     "der",
+     47.097,
+     47.289
+    ],
+    [
+     "Tisch,",
+     47.311,
+     47.561
+    ],
+    [
+     "bis",
+     47.59,
+     47.782
+    ],
+    [
+     "Hilfe",
+     47.803,
+     48.167
+    ],
+    [
+     "kommt.",
+     48.207,
+     48.459
+    ]
+   ],
+   "highlight": [
+    "USA,",
+    "verriegeln?",
+    "Stühle",
+    "Schloss",
+    "Boden.",
+    "Metallstift",
+    "Stift",
+    "Kraft",
+    "aufbrechen.",
+    "Schutz-Tischen.",
+    "normale",
+    "Klappen",
+    "Pistolenkugeln",
+    "draußen.",
+    "Tisch,",
+    "sicherer"
+   ]
+  },
+  {
+   "text": "Würdest du dich damit sicherer fühlen?",
+   "start": 48.716,
+   "end": 50.292,
+   "words": [
+    [
+     "Würdest",
+     48.716,
+     48.992
+    ],
+    [
+     "du",
+     49.023,
+     49.141
+    ],
+    [
+     "dich",
+     49.154,
+     49.299
+    ],
+    [
+     "damit",
+     49.315,
+     49.565
+    ],
+    [
+     "sicherer",
+     49.593,
+     49.973
+    ],
+    [
+     "fühlen?",
+     50.016,
+     50.292
+    ]
+   ],
+   "highlight": [
+    "USA,",
+    "verriegeln?",
+    "Stühle",
+    "Schloss",
+    "Boden.",
+    "Metallstift",
+    "Stift",
+    "Kraft",
+    "aufbrechen.",
+    "Schutz-Tischen.",
+    "normale",
+    "Klappen",
+    "Pistolenkugeln",
+    "draußen.",
+    "Tisch,",
+    "sicherer"
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "time": 0.1,
+   "sound": "iphone_ping",
+   "gain": 1.3
+  },
+  {
+   "time": 5.21,
+   "sound": "swish_soft",
+   "gain": 0.4
+  },
+  {
+   "time": 13.57,
+   "sound": "blub",
+   "gain": 0.9
+  },
+  {
+   "time": 19.49,
+   "sound": "swipe",
+   "gain": 0.4
+  },
+  {
+   "time": 23.75,
+   "sound": "whoosh_fast",
+   "gain": 0.4
+  },
+  {
+   "time": 27.54,
+   "sound": "zoom_hit",
+   "gain": 0.8
+  },
+  {
+   "time": 27.59,
+   "sound": "knock",
+   "gain": 0.9
+  },
+  {
+   "time": 30.21,
+   "sound": "sparkle",
+   "gain": 0.8
+  },
+  {
+   "time": 36.01,
+   "sound": "swoosh_air",
+   "gain": 0.4
+  },
+  {
+   "time": 39.58,
+   "sound": "zip",
+   "gain": 0.4
+  },
+  {
+   "time": 43.77,
+   "sound": "swish_soft",
+   "gain": 0.4
+  },
+  {
+   "time": 48.72,
+   "sound": "ding_soft",
+   "gain": 0.7
+  }
+ ],
+ "overlays": [
+  {
+   "style": "arrow_red",
+   "start": 0.1,
+   "end": 1.5,
+   "x": 330,
+   "y": 430,
+   "angle": 90,
+   "size": 200
+  },
+  {
+   "style": "emoji",
+   "char": "🔒",
+   "start": 13.57,
+   "end": 16.78,
+   "x": 180,
+   "y": 330,
+   "size": 180
+  },
+  {
+   "style": "emoji",
+   "char": "🛡️",
+   "start": 30.21,
+   "end": 33.56,
+   "x": 880,
+   "y": 330,
+   "size": 180
+  }
+ ],
+ "zooms": [],
+ "tail": 0.078,
+ "music": {
+  "path": "music.mp3",
+  "start": 0,
+  "gain_db": -15,
+  "fade_in": 0.3,
+  "fade_out": 0.8,
+  "duck_threshold": 0.02,
+  "duck_ratio": 3
+ }
+}
