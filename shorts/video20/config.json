@@ -1,0 +1,695 @@
+{
+ "clip": "clip_fx.mp4",
+ "clip_audio": 0.0,
+ "voice": "voice.wav",
+ "out": "video20_tilt.mp4",
+ "caption_mode": "chunk",
+ "font": "MontserratXB",
+ "font_size": 92,
+ "caption_y": 1082,
+ "max_words": 2,
+ "actions": [
+  {
+   "start": 1.95,
+   "end": 2.8,
+   "text": "Raus hier",
+   "y": 330
+  },
+  {
+   "start": 19.4,
+   "end": 21.85,
+   "text": "Aufgegeben",
+   "y": 330
+  }
+ ],
+ "sfx_lib": "/home/user/java-kurs/shorts/sfx_lib",
+ "sfx_gain": 0.65,
+ "captions": [
+  {
+   "text": "Dieser Typ hat es nur zwei Sekunden ausgehalten...",
+   "start": 0.016,
+   "end": 2.205,
+   "words": [
+    [
+     "Dieser",
+     0.016,
+     0.304
+    ],
+    [
+     "Typ",
+     0.336,
+     0.48
+    ],
+    [
+     "hat",
+     0.496,
+     0.64
+    ],
+    [
+     "es",
+     0.656,
+     0.785
+    ],
+    [
+     "nur",
+     0.799,
+     0.943
+    ],
+    [
+     "zwei",
+     0.959,
+     1.118
+    ],
+    [
+     "Sekunden",
+     1.136,
+     1.553
+    ],
+    [
+     "ausgehalten...",
+     1.599,
+     2.205
+    ]
+   ],
+   "highlight": [
+    "zwei",
+    "Sekunden",
+    "Chicago.",
+    "94.",
+    "Glasfenster",
+    "Griffen",
+    "harmlos,",
+    "kippen",
+    "außen,",
+    "Kante",
+    "300",
+    "senkrecht",
+    "geben",
+    "auf,"
+   ]
+  },
+  {
+   "text": "in einer der krassesten Attraktionen von Chicago.",
+   "start": 2.382,
+   "end": 4.547,
+   "words": [
+    [
+     "in",
+     2.382,
+     2.503
+    ],
+    [
+     "einer",
+     2.516,
+     2.771
+    ],
+    [
+     "der",
+     2.799,
+     2.933
+    ],
+    [
+     "krassesten",
+     2.948,
+     3.365
+    ],
+    [
+     "Attraktionen",
+     3.412,
+     3.948
+    ],
+    [
+     "von",
+     4.008,
+     4.143
+    ],
+    [
+     "Chicago.",
+     4.158,
+     4.547
+    ]
+   ],
+   "highlight": [
+    "zwei",
+    "Sekunden",
+    "Chicago.",
+    "94.",
+    "Glasfenster",
+    "Griffen",
+    "harmlos,",
+    "kippen",
+    "außen,",
+    "Kante",
+    "300",
+    "senkrecht",
+    "geben",
+    "auf,"
+   ]
+  },
+  {
+   "text": "Du stehst im 94. Stock an einer Reihe riesiger Glasfenster",
+   "start": 4.672,
+   "end": 7.871,
+   "words": [
+    [
+     "Du",
+     4.672,
+     4.835
+    ],
+    [
+     "stehst",
+     4.854,
+     5.093
+    ],
+    [
+     "im",
+     5.119,
+     5.283
+    ],
+    [
+     "94.",
+     5.301,
+     5.483
+    ],
+    [
+     "Stock",
+     5.504,
+     5.724
+    ],
+    [
+     "an",
+     5.748,
+     5.912
+    ],
+    [
+     "einer",
+     5.93,
+     6.276
+    ],
+    [
+     "Reihe",
+     6.314,
+     6.661
+    ],
+    [
+     "riesiger",
+     6.699,
+     7.227
+    ],
+    [
+     "Glasfenster",
+     7.286,
+     7.871
+    ]
+   ],
+   "highlight": [
+    "zwei",
+    "Sekunden",
+    "Chicago.",
+    "94.",
+    "Glasfenster",
+    "Griffen",
+    "harmlos,",
+    "kippen",
+    "außen,",
+    "Kante",
+    "300",
+    "senkrecht",
+    "geben",
+    "auf,"
+   ]
+  },
+  {
+   "text": "und hältst dich nur an zwei Griffen fest.",
+   "start": 8.012,
+   "end": 9.687,
+   "words": [
+    [
+     "und",
+     8.012,
+     8.169
+    ],
+    [
+     "hältst",
+     8.186,
+     8.392
+    ],
+    [
+     "dich",
+     8.415,
+     8.588
+    ],
+    [
+     "nur",
+     8.607,
+     8.764
+    ],
+    [
+     "an",
+     8.782,
+     8.922
+    ],
+    [
+     "zwei",
+     8.938,
+     9.111
+    ],
+    [
+     "Griffen",
+     9.13,
+     9.461
+    ],
+    [
+     "fest.",
+     9.498,
+     9.687
+    ]
+   ],
+   "highlight": [
+    "zwei",
+    "Sekunden",
+    "Chicago.",
+    "94.",
+    "Glasfenster",
+    "Griffen",
+    "harmlos,",
+    "kippen",
+    "außen,",
+    "Kante",
+    "300",
+    "senkrecht",
+    "geben",
+    "auf,"
+   ]
+  },
+  {
+   "text": "Klingt harmlos, oder?",
+   "start": 9.792,
+   "end": 10.626,
+   "words": [
+    [
+     "Klingt",
+     9.792,
+     9.98
+    ],
+    [
+     "harmlos,",
+     10.001,
+     10.318
+    ],
+    [
+     "oder?",
+     10.354,
+     10.626
+    ]
+   ],
+   "highlight": [
+    "zwei",
+    "Sekunden",
+    "Chicago.",
+    "94.",
+    "Glasfenster",
+    "Griffen",
+    "harmlos,",
+    "kippen",
+    "außen,",
+    "Kante",
+    "300",
+    "senkrecht",
+    "geben",
+    "auf,"
+   ]
+  },
+  {
+   "text": "Doch dann kippen die Fenster langsam nach außen,",
+   "start": 10.882,
+   "end": 13.118,
+   "words": [
+    [
+     "Doch",
+     10.882,
+     11.062
+    ],
+    [
+     "dann",
+     11.082,
+     11.263
+    ],
+    [
+     "kippen",
+     11.283,
+     11.609
+    ],
+    [
+     "die",
+     11.645,
+     11.809
+    ],
+    [
+     "Fenster",
+     11.827,
+     12.171
+    ],
+    [
+     "langsam",
+     12.209,
+     12.552
+    ],
+    [
+     "nach",
+     12.591,
+     12.771
+    ],
+    [
+     "außen,",
+     12.791,
+     13.118
+    ]
+   ],
+   "highlight": [
+    "zwei",
+    "Sekunden",
+    "Chicago.",
+    "94.",
+    "Glasfenster",
+    "Griffen",
+    "harmlos,",
+    "kippen",
+    "außen,",
+    "Kante",
+    "300",
+    "senkrecht",
+    "geben",
+    "auf,"
+   ]
+  },
+  {
+   "text": "über die Kante des Wolkenkratzers.",
+   "start": 13.232,
+   "end": 14.564,
+   "words": [
+    [
+     "über",
+     13.232,
+     13.457
+    ],
+    [
+     "die",
+     13.482,
+     13.607
+    ],
+    [
+     "Kante",
+     13.621,
+     13.858
+    ],
+    [
+     "des",
+     13.885,
+     14.01
+    ],
+    [
+     "Wolkenkratzers.",
+     14.024,
+     14.564
+    ]
+   ],
+   "highlight": [
+    "zwei",
+    "Sekunden",
+    "Chicago.",
+    "94.",
+    "Glasfenster",
+    "Griffen",
+    "harmlos,",
+    "kippen",
+    "außen,",
+    "Kante",
+    "300",
+    "senkrecht",
+    "geben",
+    "auf,"
+   ]
+  },
+  {
+   "text": "Und du schaust über 300 Meter senkrecht nach unten.",
+   "start": 14.782,
+   "end": 17.367,
+   "words": [
+    [
+     "Und",
+     14.782,
+     14.958
+    ],
+    [
+     "du",
+     14.978,
+     15.136
+    ],
+    [
+     "schaust",
+     15.153,
+     15.402
+    ],
+    [
+     "über",
+     15.429,
+     15.745
+    ],
+    [
+     "300",
+     15.78,
+     15.956
+    ],
+    [
+     "Meter",
+     15.976,
+     16.31
+    ],
+    [
+     "senkrecht",
+     16.347,
+     16.754
+    ],
+    [
+     "nach",
+     16.799,
+     16.993
+    ],
+    [
+     "unten.",
+     17.015,
+     17.367
+    ]
+   ],
+   "highlight": [
+    "zwei",
+    "Sekunden",
+    "Chicago.",
+    "94.",
+    "Glasfenster",
+    "Griffen",
+    "harmlos,",
+    "kippen",
+    "außen,",
+    "Kante",
+    "300",
+    "senkrecht",
+    "geben",
+    "auf,"
+   ]
+  },
+  {
+   "text": "Manche geben auf, bevor die Scheibe überhaupt ganz gekippt ist.",
+   "start": 17.952,
+   "end": 20.511,
+   "words": [
+    [
+     "Manche",
+     17.952,
+     18.22
+    ],
+    [
+     "geben",
+     18.25,
+     18.504
+    ],
+    [
+     "auf,",
+     18.532,
+     18.68
+    ],
+    [
+     "bevor",
+     18.696,
+     18.95
+    ],
+    [
+     "die",
+     18.978,
+     19.112
+    ],
+    [
+     "Scheibe",
+     19.127,
+     19.409
+    ],
+    [
+     "überhaupt",
+     19.44,
+     19.842
+    ],
+    [
+     "ganz",
+     19.886,
+     20.034
+    ],
+    [
+     "gekippt",
+     20.05,
+     20.333
+    ],
+    [
+     "ist.",
+     20.364,
+     20.511
+    ]
+   ],
+   "highlight": [
+    "zwei",
+    "Sekunden",
+    "Chicago.",
+    "94.",
+    "Glasfenster",
+    "Griffen",
+    "harmlos,",
+    "kippen",
+    "außen,",
+    "Kante",
+    "300",
+    "senkrecht",
+    "geben",
+    "auf,"
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "time": 0.1,
+   "sound": "iphone_ping",
+   "gain": 1.3
+  },
+  {
+   "time": 1.95,
+   "sound": "slide_whistle",
+   "gain": 0.5
+  },
+  {
+   "time": 3.88,
+   "sound": "swish_soft",
+   "gain": 0.4
+  },
+  {
+   "time": 6.98,
+   "sound": "swoosh_air",
+   "gain": 0.4
+  },
+  {
+   "time": 9.76,
+   "sound": "tick",
+   "gain": 0.5
+  },
+  {
+   "time": 10.82,
+   "sound": "violin_sting",
+   "gain": 0.7
+  },
+  {
+   "time": 10.85,
+   "sound": "whoosh_deep",
+   "gain": 0.6
+  },
+  {
+   "time": 14.44,
+   "sound": "swipe",
+   "gain": 0.4
+  },
+  {
+   "time": 14.75,
+   "sound": "blub",
+   "gain": 0.8
+  },
+  {
+   "time": 17.92,
+   "sound": "swoosh_air",
+   "gain": 0.4
+  },
+  {
+   "time": 19.4,
+   "sound": "buzzer",
+   "gain": 0.5
+  }
+ ],
+ "overlays": [
+  {
+   "style": "arrow_red",
+   "start": 0.1,
+   "end": 1.9,
+   "x": 640,
+   "y": 320,
+   "angle": 90,
+   "size": 200,
+   "keys": [
+    [
+     0.1,
+     640,
+     320,
+     1.0
+    ],
+    [
+     0.8,
+     640,
+     320,
+     1.0
+    ],
+    [
+     1.4,
+     520,
+     330,
+     1.0
+    ],
+    [
+     1.9,
+     600,
+     320,
+     1.0
+    ]
+   ],
+   "track": [
+    640,
+    320,
+    150
+   ]
+  },
+  {
+   "style": "emoji",
+   "char": "😰",
+   "start": 14.75,
+   "end": 17.5,
+   "x": 880,
+   "y": 330,
+   "size": 190
+  }
+ ],
+ "zooms": [],
+ "tail": 1.196,
+ "music": {
+  "path": "music.mp3",
+  "start": 40.0,
+  "gain_db": -28,
+  "fade_in": 0.3,
+  "fade_out": 0.8,
+  "duck_threshold": 0.02,
+  "duck_ratio": 3
+ }
+}

@@ -1,0 +1,412 @@
+{
+ "words": [
+  {
+   "text": "Dieser",
+   "type": "word",
+   "start": 0.02,
+   "end": 0.38
+  },
+  {
+   "text": "Typ",
+   "type": "word",
+   "start": 0.42,
+   "end": 0.6
+  },
+  {
+   "text": "hat",
+   "type": "word",
+   "start": 0.62,
+   "end": 0.8
+  },
+  {
+   "text": "es",
+   "type": "word",
+   "start": 0.82,
+   "end": 0.981
+  },
+  {
+   "text": "nur",
+   "type": "word",
+   "start": 0.999,
+   "end": 1.179
+  },
+  {
+   "text": "zwei",
+   "type": "word",
+   "start": 1.199,
+   "end": 1.398
+  },
+  {
+   "text": "Sekunden",
+   "type": "word",
+   "start": 1.42,
+   "end": 1.941
+  },
+  {
+   "text": "ausgehalten...",
+   "type": "word",
+   "start": 1.999,
+   "end": 2.756
+  },
+  {
+   "text": "in",
+   "type": "word",
+   "start": 3.24,
+   "end": 3.391
+  },
+  {
+   "text": "einer",
+   "type": "word",
+   "start": 3.407,
+   "end": 3.726
+  },
+  {
+   "text": "der",
+   "type": "word",
+   "start": 3.761,
+   "end": 3.929
+  },
+  {
+   "text": "krassesten",
+   "type": "word",
+   "start": 3.948,
+   "end": 4.469
+  },
+  {
+   "text": "Attraktionen",
+   "type": "word",
+   "start": 4.527,
+   "end": 5.198
+  },
+  {
+   "text": "von",
+   "type": "word",
+   "start": 5.273,
+   "end": 5.441
+  },
+  {
+   "text": "Chicago.",
+   "type": "word",
+   "start": 5.46,
+   "end": 5.946
+  },
+  {
+   "text": "Du",
+   "type": "word",
+   "start": 6.68,
+   "end": 6.884
+  },
+  {
+   "text": "stehst",
+   "type": "word",
+   "start": 6.907,
+   "end": 7.206
+  },
+  {
+   "text": "im",
+   "type": "word",
+   "start": 7.239,
+   "end": 7.444
+  },
+  {
+   "text": "94.",
+   "type": "word",
+   "start": 7.466,
+   "end": 7.694
+  },
+  {
+   "text": "Stock",
+   "type": "word",
+   "start": 7.72,
+   "end": 7.995
+  },
+  {
+   "text": "an",
+   "type": "word",
+   "start": 8.025,
+   "end": 8.23
+  },
+  {
+   "text": "einer",
+   "type": "word",
+   "start": 8.253,
+   "end": 8.685
+  },
+  {
+   "text": "Reihe",
+   "type": "word",
+   "start": 8.733,
+   "end": 9.166
+  },
+  {
+   "text": "riesiger",
+   "type": "word",
+   "start": 9.214,
+   "end": 9.874
+  },
+  {
+   "text": "Glasfenster",
+   "type": "word",
+   "start": 9.947,
+   "end": 10.679
+  },
+  {
+   "text": "und",
+   "type": "word",
+   "start": 11.08,
+   "end": 11.276
+  },
+  {
+   "text": "hältst",
+   "type": "word",
+   "start": 11.298,
+   "end": 11.555
+  },
+  {
+   "text": "dich",
+   "type": "word",
+   "start": 11.584,
+   "end": 11.8
+  },
+  {
+   "text": "nur",
+   "type": "word",
+   "start": 11.824,
+   "end": 12.02
+  },
+  {
+   "text": "an",
+   "type": "word",
+   "start": 12.042,
+   "end": 12.218
+  },
+  {
+   "text": "zwei",
+   "type": "word",
+   "start": 12.238,
+   "end": 12.454
+  },
+  {
+   "text": "Griffen",
+   "type": "word",
+   "start": 12.478,
+   "end": 12.891
+  },
+  {
+   "text": "fest.",
+   "type": "word",
+   "start": 12.937,
+   "end": 13.174
+  },
+  {
+   "text": "Klingt",
+   "type": "word",
+   "start": 13.76,
+   "end": 13.995
+  },
+  {
+   "text": "harmlos,",
+   "type": "word",
+   "start": 14.021,
+   "end": 14.418
+  },
+  {
+   "text": "oder?",
+   "type": "word",
+   "start": 14.462,
+   "end": 14.802
+  },
+  {
+   "text": "Doch",
+   "type": "word",
+   "start": 15.54,
+   "end": 15.765
+  },
+  {
+   "text": "dann",
+   "type": "word",
+   "start": 15.79,
+   "end": 16.016
+  },
+  {
+   "text": "kippen",
+   "type": "word",
+   "start": 16.041,
+   "end": 16.449
+  },
+  {
+   "text": "die",
+   "type": "word",
+   "start": 16.494,
+   "end": 16.699
+  },
+  {
+   "text": "Fenster",
+   "type": "word",
+   "start": 16.721,
+   "end": 17.151
+  },
+  {
+   "text": "langsam",
+   "type": "word",
+   "start": 17.199,
+   "end": 17.628
+  },
+  {
+   "text": "nach",
+   "type": "word",
+   "start": 17.676,
+   "end": 17.901
+  },
+  {
+   "text": "außen,",
+   "type": "word",
+   "start": 17.926,
+   "end": 18.335
+  },
+  {
+   "text": "über",
+   "type": "word",
+   "start": 18.74,
+   "end": 19.021
+  },
+  {
+   "text": "die",
+   "type": "word",
+   "start": 19.052,
+   "end": 19.209
+  },
+  {
+   "text": "Kante",
+   "type": "word",
+   "start": 19.226,
+   "end": 19.523
+  },
+  {
+   "text": "des",
+   "type": "word",
+   "start": 19.556,
+   "end": 19.713
+  },
+  {
+   "text": "Wolkenkratzers.",
+   "type": "word",
+   "start": 19.73,
+   "end": 20.405
+  },
+  {
+   "text": "Und",
+   "type": "word",
+   "start": 21.08,
+   "end": 21.3
+  },
+  {
+   "text": "du",
+   "type": "word",
+   "start": 21.325,
+   "end": 21.522
+  },
+  {
+   "text": "schaust",
+   "type": "word",
+   "start": 21.544,
+   "end": 21.855
+  },
+  {
+   "text": "über",
+   "type": "word",
+   "start": 21.889,
+   "end": 22.284
+  },
+  {
+   "text": "300",
+   "type": "word",
+   "start": 22.328,
+   "end": 22.548
+  },
+  {
+   "text": "Meter",
+   "type": "word",
+   "start": 22.572,
+   "end": 22.99
+  },
+  {
+   "text": "senkrecht",
+   "type": "word",
+   "start": 23.036,
+   "end": 23.545
+  },
+  {
+   "text": "nach",
+   "type": "word",
+   "start": 23.601,
+   "end": 23.844
+  },
+  {
+   "text": "unten.",
+   "type": "word",
+   "start": 23.871,
+   "end": 24.311
+  },
+  {
+   "text": "Manche",
+   "type": "word",
+   "start": 25.02,
+   "end": 25.355
+  },
+  {
+   "text": "geben",
+   "type": "word",
+   "start": 25.392,
+   "end": 25.71
+  },
+  {
+   "text": "auf,",
+   "type": "word",
+   "start": 25.745,
+   "end": 25.93
+  },
+  {
+   "text": "bevor",
+   "type": "word",
+   "start": 25.95,
+   "end": 26.268
+  },
+  {
+   "text": "die",
+   "type": "word",
+   "start": 26.303,
+   "end": 26.47
+  },
+  {
+   "text": "Scheibe",
+   "type": "word",
+   "start": 26.489,
+   "end": 26.841
+  },
+  {
+   "text": "überhaupt",
+   "type": "word",
+   "start": 26.88,
+   "end": 27.382
+  },
+  {
+   "text": "ganz",
+   "type": "word",
+   "start": 27.438,
+   "end": 27.623
+  },
+  {
+   "text": "gekippt",
+   "type": "word",
+   "start": 27.643,
+   "end": 27.996
+  },
+  {
+   "text": "ist.",
+   "type": "word",
+   "start": 28.035,
+   "end": 28.219
+  }
+ ]
+}
