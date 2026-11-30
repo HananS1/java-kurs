@@ -1,0 +1,98 @@
+[
+ {
+  "first": "Papa",
+  "at": 0.0,
+  "lines": [
+   "Papa rasiert sich den Bart ab...",
+   "und seine Kinder erkennen ihn nicht mehr."
+  ]
+ },
+ {
+  "first": "Sie",
+  "at": 8.9,
+  "lines": [
+   "Sie sieht ihn zum ersten Mal ohne Bart."
+  ]
+ },
+ {
+  "first": "Sie",
+  "at": 16.3,
+  "lines": [
+   "Sie rennt freudig zu Papa..."
+  ]
+ },
+ {
+  "first": "und",
+  "at": 0,
+  "skip": true,
+  "lines": [
+   "und dann das."
+  ]
+ },
+ {
+  "first": "Sie",
+  "at": 22.5,
+  "lines": [
+   "Sie dagegen findet es super."
+  ]
+ },
+ {
+  "first": "Und",
+  "at": 30.9,
+  "lines": [
+   "Und sie sucht ihren Papa...",
+   "obwohl er direkt vor ihr steht."
+  ]
+ },
+ {
+  "first": "Dieser",
+  "at": 37.15,
+  "lines": [
+   "Dieser Kleine ist komplett sprachlos."
+  ]
+ },
+ {
+  "first": "Er",
+  "at": 44.6,
+  "lines": [
+   "Er hält das nicht aus."
+  ]
+ },
+ {
+  "first": "Und",
+  "at": 52.0,
+  "lines": [
+   "Und dieser Blick sagt alles."
+  ]
+ },
+ {
+  "first": "Die",
+  "at": 58.1,
+  "lines": [
+   "Die Zwillinge sind sich einig:",
+   "Nein!"
+  ]
+ },
+ {
+  "first": "Diese",
+  "at": 68.3,
+  "lines": [
+   "Diese Zwillinge erstarren einfach."
+  ]
+ },
+ {
+  "first": "Sie",
+  "at": 77.0,
+  "lines": [
+   "Sie will ihn nicht mal anschauen."
+  ]
+ },
+ {
+  "first": "Und",
+  "at": 82.0,
+  "lines": [
+   "Und sie...",
+   "hält es nicht mehr aus."
+  ]
+ }
+]

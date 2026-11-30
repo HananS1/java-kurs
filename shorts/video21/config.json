@@ -1,0 +1,1037 @@
+{
+ "clip": "clip_fx.mp4",
+ "clip_audio": 0.0,
+ "voice": "voice.wav",
+ "out": "video21_bart.mp4",
+ "caption_mode": "chunk",
+ "font": "MontserratXB",
+ "font_size": 88,
+ "caption_y": 1530,
+ "max_words": 2,
+ "actions": [
+  {
+   "start": 7.0,
+   "end": 8.8,
+   "text": "Wer bist du?",
+   "y": 330
+  },
+  {
+   "start": 19.2,
+   "end": 22.3,
+   "text": "Weint",
+   "y": 330
+  },
+  {
+   "start": 35.0,
+   "end": 37.0,
+   "text": "Wo ist mein Papa?",
+   "y": 330
+  },
+  {
+   "start": 47.5,
+   "end": 51.7,
+   "text": "Weint",
+   "y": 330
+  },
+  {
+   "start": 86.5,
+   "end": 89.9,
+   "text": "Zu viel",
+   "y": 330
+  }
+ ],
+ "sfx_lib": "/home/user/java-kurs/shorts/sfx_lib",
+ "sfx_gain": 0.65,
+ "captions": [
+  {
+   "text": "Papa rasiert sich den Bart ab...",
+   "start": 0.04,
+   "end": 1.774,
+   "words": [
+    [
+     "Papa",
+     0.04,
+     0.382
+    ],
+    [
+     "rasiert",
+     0.42,
+     0.821
+    ],
+    [
+     "sich",
+     0.865,
+     1.076
+    ],
+    [
+     "den",
+     1.099,
+     1.29
+    ],
+    [
+     "Bart",
+     1.311,
+     1.521
+    ],
+    [
+     "ab...",
+     1.544,
+     1.774
+    ]
+   ],
+   "highlight": [
+    "Bart",
+    "erkennen",
+    "ersten",
+    "freudig",
+    "super.",
+    "sucht",
+    "direkt",
+    "sprachlos.",
+    "nicht",
+    "Blick",
+    "Zwillinge",
+    "Nein!",
+    "erstarren",
+    "anschauen.",
+    "nicht"
+   ]
+  },
+  {
+   "text": "und seine Kinder erkennen ihn nicht mehr.",
+   "start": 2.28,
+   "end": 4.338,
+   "words": [
+    [
+     "und",
+     2.28,
+     2.447
+    ],
+    [
+     "seine",
+     2.466,
+     2.782
+    ],
+    [
+     "Kinder",
+     2.818,
+     3.152
+    ],
+    [
+     "erkennen",
+     3.189,
+     3.673
+    ],
+    [
+     "ihn",
+     3.726,
+     3.893
+    ],
+    [
+     "nicht",
+     3.912,
+     4.114
+    ],
+    [
+     "mehr.",
+     4.136,
+     4.338
+    ]
+   ],
+   "highlight": [
+    "Bart",
+    "erkennen",
+    "ersten",
+    "freudig",
+    "super.",
+    "sucht",
+    "direkt",
+    "sprachlos.",
+    "nicht",
+    "Blick",
+    "Zwillinge",
+    "Nein!",
+    "erstarren",
+    "anschauen.",
+    "nicht"
+   ]
+  },
+  {
+   "text": "Sie sieht ihn zum ersten Mal ohne Bart.",
+   "start": 8.94,
+   "end": 11.331,
+   "words": [
+    [
+     "Sie",
+     8.94,
+     9.153
+    ],
+    [
+     "sieht",
+     9.177,
+     9.435
+    ],
+    [
+     "ihn",
+     9.463,
+     9.677
+    ],
+    [
+     "zum",
+     9.7,
+     9.914
+    ],
+    [
+     "ersten",
+     9.937,
+     10.364
+    ],
+    [
+     "Mal",
+     10.412,
+     10.625
+    ],
+    [
+     "ohne",
+     10.649,
+     11.031
+    ],
+    [
+     "Bart.",
+     11.074,
+     11.331
+    ]
+   ],
+   "highlight": [
+    "Bart",
+    "erkennen",
+    "ersten",
+    "freudig",
+    "super.",
+    "sucht",
+    "direkt",
+    "sprachlos.",
+    "nicht",
+    "Blick",
+    "Zwillinge",
+    "Nein!",
+    "erstarren",
+    "anschauen.",
+    "nicht"
+   ]
+  },
+  {
+   "text": "Sie rennt freudig zu Papa...",
+   "start": 16.34,
+   "end": 17.816,
+   "words": [
+    [
+     "Sie",
+     16.34,
+     16.527
+    ],
+    [
+     "rennt",
+     16.548,
+     16.774
+    ],
+    [
+     "freudig",
+     16.799,
+     17.192
+    ],
+    [
+     "zu",
+     17.236,
+     17.404
+    ],
+    [
+     "Papa...",
+     17.423,
+     17.816
+    ]
+   ],
+   "highlight": [
+    "Bart",
+    "erkennen",
+    "ersten",
+    "freudig",
+    "super.",
+    "sucht",
+    "direkt",
+    "sprachlos.",
+    "nicht",
+    "Blick",
+    "Zwillinge",
+    "Nein!",
+    "erstarren",
+    "anschauen.",
+    "nicht"
+   ]
+  },
+  {
+   "text": "Sie dagegen findet es super.",
+   "start": 22.54,
+   "end": 24.162,
+   "words": [
+    [
+     "Sie",
+     22.54,
+     22.712
+    ],
+    [
+     "dagegen",
+     22.731,
+     23.211
+    ],
+    [
+     "findet",
+     23.265,
+     23.608
+    ],
+    [
+     "es",
+     23.647,
+     23.801
+    ],
+    [
+     "super.",
+     23.818,
+     24.162
+    ]
+   ],
+   "highlight": [
+    "Bart",
+    "erkennen",
+    "ersten",
+    "freudig",
+    "super.",
+    "sucht",
+    "direkt",
+    "sprachlos.",
+    "nicht",
+    "Blick",
+    "Zwillinge",
+    "Nein!",
+    "erstarren",
+    "anschauen.",
+    "nicht"
+   ]
+  },
+  {
+   "text": "Und sie sucht ihren Papa...",
+   "start": 30.94,
+   "end": 32.357,
+   "words": [
+    [
+     "Und",
+     30.94,
+     31.122
+    ],
+    [
+     "sie",
+     31.143,
+     31.325
+    ],
+    [
+     "sucht",
+     31.345,
+     31.565
+    ],
+    [
+     "ihren",
+     31.59,
+     31.935
+    ],
+    [
+     "Papa...",
+     31.974,
+     32.357
+    ]
+   ],
+   "highlight": [
+    "Bart",
+    "erkennen",
+    "ersten",
+    "freudig",
+    "super.",
+    "sucht",
+    "direkt",
+    "sprachlos.",
+    "nicht",
+    "Blick",
+    "Zwillinge",
+    "Nein!",
+    "erstarren",
+    "anschauen.",
+    "nicht"
+   ]
+  },
+  {
+   "text": "obwohl er direkt vor ihr steht.",
+   "start": 32.76,
+   "end": 34.551,
+   "words": [
+    [
+     "obwohl",
+     32.76,
+     33.159
+    ],
+    [
+     "er",
+     33.204,
+     33.382
+    ],
+    [
+     "direkt",
+     33.402,
+     33.802
+    ],
+    [
+     "vor",
+     33.846,
+     34.045
+    ],
+    [
+     "ihr",
+     34.068,
+     34.267
+    ],
+    [
+     "steht.",
+     34.289,
+     34.551
+    ]
+   ],
+   "highlight": [
+    "Bart",
+    "erkennen",
+    "ersten",
+    "freudig",
+    "super.",
+    "sucht",
+    "direkt",
+    "sprachlos.",
+    "nicht",
+    "Blick",
+    "Zwillinge",
+    "Nein!",
+    "erstarren",
+    "anschauen.",
+    "nicht"
+   ]
+  },
+  {
+   "text": "Dieser Kleine ist komplett sprachlos.",
+   "start": 37.19,
+   "end": 39.432,
+   "words": [
+    [
+     "Dieser",
+     37.19,
+     37.62
+    ],
+    [
+     "Kleine",
+     37.668,
+     38.098
+    ],
+    [
+     "ist",
+     38.146,
+     38.361
+    ],
+    [
+     "komplett",
+     38.385,
+     38.86
+    ],
+    [
+     "sprachlos.",
+     38.913,
+     39.432
+    ]
+   ],
+   "highlight": [
+    "Bart",
+    "erkennen",
+    "ersten",
+    "freudig",
+    "super.",
+    "sucht",
+    "direkt",
+    "sprachlos.",
+    "nicht",
+    "Blick",
+    "Zwillinge",
+    "Nein!",
+    "erstarren",
+    "anschauen.",
+    "nicht"
+   ]
+  },
+  {
+   "text": "Er hält das nicht aus.",
+   "start": 44.64,
+   "end": 45.795,
+   "words": [
+    [
+     "Er",
+     44.64,
+     44.819
+    ],
+    [
+     "hält",
+     44.839,
+     45.06
+    ],
+    [
+     "das",
+     45.084,
+     45.284
+    ],
+    [
+     "nicht",
+     45.307,
+     45.548
+    ],
+    [
+     "aus.",
+     45.575,
+     45.795
+    ]
+   ],
+   "highlight": [
+    "Bart",
+    "erkennen",
+    "ersten",
+    "freudig",
+    "super.",
+    "sucht",
+    "direkt",
+    "sprachlos.",
+    "nicht",
+    "Blick",
+    "Zwillinge",
+    "Nein!",
+    "erstarren",
+    "anschauen.",
+    "nicht"
+   ]
+  },
+  {
+   "text": "Und dieser Blick sagt alles.",
+   "start": 52.04,
+   "end": 53.927,
+   "words": [
+    [
+     "Und",
+     52.04,
+     52.279
+    ],
+    [
+     "dieser",
+     52.305,
+     52.783
+    ],
+    [
+     "Blick",
+     52.836,
+     53.124
+    ],
+    [
+     "sagt",
+     53.156,
+     53.42
+    ],
+    [
+     "alles.",
+     53.449,
+     53.927
+    ]
+   ],
+   "highlight": [
+    "Bart",
+    "erkennen",
+    "ersten",
+    "freudig",
+    "super.",
+    "sucht",
+    "direkt",
+    "sprachlos.",
+    "nicht",
+    "Blick",
+    "Zwillinge",
+    "Nein!",
+    "erstarren",
+    "anschauen.",
+    "nicht"
+   ]
+  },
+  {
+   "text": "Die Zwillinge sind sich einig:",
+   "start": 58.14,
+   "end": 59.525,
+   "words": [
+    [
+     "Die",
+     58.14,
+     58.296
+    ],
+    [
+     "Zwillinge",
+     58.313,
+     58.78
+    ],
+    [
+     "sind",
+     58.832,
+     59.004
+    ],
+    [
+     "sich",
+     59.023,
+     59.195
+    ],
+    [
+     "einig:",
+     59.214,
+     59.525
+    ]
+   ],
+   "highlight": [
+    "Bart",
+    "erkennen",
+    "ersten",
+    "freudig",
+    "super.",
+    "sucht",
+    "direkt",
+    "sprachlos.",
+    "nicht",
+    "Blick",
+    "Zwillinge",
+    "Nein!",
+    "erstarren",
+    "anschauen.",
+    "nicht"
+   ]
+  },
+  {
+   "text": "Nein!",
+   "start": 59.88,
+   "end": 60.366,
+   "words": [
+    [
+     "Nein!",
+     59.88,
+     60.366
+    ]
+   ],
+   "highlight": [
+    "Bart",
+    "erkennen",
+    "ersten",
+    "freudig",
+    "super.",
+    "sucht",
+    "direkt",
+    "sprachlos.",
+    "nicht",
+    "Blick",
+    "Zwillinge",
+    "Nein!",
+    "erstarren",
+    "anschauen.",
+    "nicht"
+   ]
+  },
+  {
+   "text": "Diese Zwillinge erstarren einfach.",
+   "start": 68.34,
+   "end": 70.316,
+   "words": [
+    [
+     "Diese",
+     68.34,
+     68.681
+    ],
+    [
+     "Zwillinge",
+     68.719,
+     69.259
+    ],
+    [
+     "erstarren",
+     69.319,
+     69.859
+    ],
+    [
+     "einfach.",
+     69.919,
+     70.316
+    ]
+   ],
+   "highlight": [
+    "Bart",
+    "erkennen",
+    "ersten",
+    "freudig",
+    "super.",
+    "sucht",
+    "direkt",
+    "sprachlos.",
+    "nicht",
+    "Blick",
+    "Zwillinge",
+    "Nein!",
+    "erstarren",
+    "anschauen.",
+    "nicht"
+   ]
+  },
+  {
+   "text": "Sie will ihn nicht mal anschauen.",
+   "start": 77.04,
+   "end": 78.435,
+   "words": [
+    [
+     "Sie",
+     77.04,
+     77.208
+    ],
+    [
+     "will",
+     77.226,
+     77.412
+    ],
+    [
+     "ihn",
+     77.432,
+     77.6
+    ],
+    [
+     "nicht",
+     77.619,
+     77.821
+    ],
+    [
+     "mal",
+     77.844,
+     78.011
+    ],
+    [
+     "anschauen.",
+     78.03,
+     78.435
+    ]
+   ],
+   "highlight": [
+    "Bart",
+    "erkennen",
+    "ersten",
+    "freudig",
+    "super.",
+    "sucht",
+    "direkt",
+    "sprachlos.",
+    "nicht",
+    "Blick",
+    "Zwillinge",
+    "Nein!",
+    "erstarren",
+    "anschauen.",
+    "nicht"
+   ]
+  },
+  {
+   "text": "Und sie...",
+   "start": 82.04,
+   "end": 82.549,
+   "words": [
+    [
+     "Und",
+     82.04,
+     82.25
+    ],
+    [
+     "sie...",
+     82.274,
+     82.549
+    ]
+   ],
+   "highlight": [
+    "Bart",
+    "erkennen",
+    "ersten",
+    "freudig",
+    "super.",
+    "sucht",
+    "direkt",
+    "sprachlos.",
+    "nicht",
+    "Blick",
+    "Zwillinge",
+    "Nein!",
+    "erstarren",
+    "anschauen.",
+    "nicht"
+   ]
+  },
+  {
+   "text": "hält es nicht mehr aus.",
+   "start": 83.02,
+   "end": 84.294,
+   "words": [
+    [
+     "hält",
+     83.02,
+     83.258
+    ],
+    [
+     "es",
+     83.285,
+     83.479
+    ],
+    [
+     "nicht",
+     83.5,
+     83.761
+    ],
+    [
+     "mehr",
+     83.79,
+     84.029
+    ],
+    [
+     "aus.",
+     84.055,
+     84.294
+    ]
+   ],
+   "highlight": [
+    "Bart",
+    "erkennen",
+    "ersten",
+    "freudig",
+    "super.",
+    "sucht",
+    "direkt",
+    "sprachlos.",
+    "nicht",
+    "Blick",
+    "Zwillinge",
+    "Nein!",
+    "erstarren",
+    "anschauen.",
+    "nicht"
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "time": 0.15,
+   "sound": "iphone_ping",
+   "gain": 1.3
+  },
+  {
+   "time": 7.0,
+   "sound": "record_scratch",
+   "gain": 0.6
+  },
+  {
+   "time": 13.2,
+   "sound": "vine_boom",
+   "gain": 0.6
+  },
+  {
+   "time": 19.2,
+   "sound": "sad_trombone",
+   "gain": 0.5
+  },
+  {
+   "time": 26.0,
+   "sound": "sparkle",
+   "gain": 0.7
+  },
+  {
+   "time": 35.0,
+   "sound": "boing",
+   "gain": 0.5
+  },
+  {
+   "time": 54.0,
+   "sound": "tick",
+   "gain": 0.6
+  },
+  {
+   "time": 61.0,
+   "sound": "blub",
+   "gain": 0.7
+  },
+  {
+   "time": 8.83,
+   "sound": "swish_soft",
+   "gain": 0.35
+  },
+  {
+   "time": 16.23,
+   "sound": "swish_soft",
+   "gain": 0.35
+  },
+  {
+   "time": 22.4,
+   "sound": "swish_soft",
+   "gain": 0.35
+  },
+  {
+   "time": 30.83,
+   "sound": "swish_soft",
+   "gain": 0.35
+  },
+  {
+   "time": 37.07,
+   "sound": "swish_soft",
+   "gain": 0.35
+  },
+  {
+   "time": 43.97,
+   "sound": "swish_soft",
+   "gain": 0.35
+  },
+  {
+   "time": 51.73,
+   "sound": "swish_soft",
+   "gain": 0.35
+  },
+  {
+   "time": 57.97,
+   "sound": "swish_soft",
+   "gain": 0.35
+  },
+  {
+   "time": 68.1,
+   "sound": "swish_soft",
+   "gain": 0.35
+  },
+  {
+   "time": 76.93,
+   "sound": "swish_soft",
+   "gain": 0.35
+  },
+  {
+   "time": 81.87,
+   "sound": "swish_soft",
+   "gain": 0.35
+  }
+ ],
+ "overlays": [
+  {
+   "style": "arrow_red",
+   "start": 0.15,
+   "end": 1.7,
+   "x": 385,
+   "y": 92,
+   "angle": 0,
+   "size": 170,
+   "keys": [
+    [
+     0.15,
+     385,
+     92,
+     1.0
+    ],
+    [
+     0.5,
+     495,
+     125,
+     1.0
+    ],
+    [
+     0.9,
+     610,
+     162,
+     1.0
+    ],
+    [
+     1.3,
+     609,
+     224,
+     1.0
+    ],
+    [
+     1.7,
+     571,
+     257,
+     1.0
+    ]
+   ],
+   "track": [
+    385,
+    92,
+    150
+   ]
+  },
+  {
+   "style": "emoji",
+   "char": "😱",
+   "start": 13.2,
+   "end": 16.2,
+   "x": 880,
+   "y": 330,
+   "size": 190
+  },
+  {
+   "style": "emoji",
+   "char": "🥰",
+   "start": 26.0,
+   "end": 30.8,
+   "x": 880,
+   "y": 330,
+   "size": 190
+  },
+  {
+   "style": "emoji",
+   "char": "😐",
+   "start": 54.0,
+   "end": 57.9,
+   "x": 880,
+   "y": 330,
+   "size": 190
+  },
+  {
+   "style": "emoji",
+   "char": "😭",
+   "start": 61.0,
+   "end": 68.0,
+   "x": 880,
+   "y": 330,
+   "size": 190
+  }
+ ],
+ "zooms": [],
+ "tail": 5.465,
+ "music": {
+  "path": "music.mp3",
+  "start": 2.38,
+  "gain_db": -28,
+  "fade_in": 0.05,
+  "fade_out": 1.0,
+  "duck_threshold": 0.02,
+  "duck_ratio": 3
+ },
+ "orig_audio": {
+  "path": "orig.wav",
+  "under_db": -16,
+  "gain_curve": [
+   [
+    0,
+    -5
+   ],
+   [
+    89.9,
+    -5
+   ]
+  ]
+ }
+}
