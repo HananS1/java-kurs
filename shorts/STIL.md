@@ -209,4 +209,4 @@ Analysiert aus dem Referenzvideo „Das Letzte schockiert alle Deutschen“ (24,
 - **Unsere Untertitel genau auf die Stelle der entfernten Original-Untertitel legen** (caption_y = Mitte des alten Untertitel-Bands, font_size so, dass die Schrift die Unschärfe abdeckt) → man sieht den weggerechneten Bereich nicht.
 - **Mehrere Personen im selben Satz („diese zwei …“) → alle Pfeile GLEICHZEITIG, EIN Sound.** Versetzte Pfeile wirken wie ein Fehler.
 - **Fremde @-Namen/Wasserzeichen immer entfernen** (tools/extra_white.py). **Pfeil immer an der Person tracken** (YOLO-ID), Spitze berührt fast die Person, max. ~1,5 s.
-- **Länge 18–25 s, Skript max. ~55 Wörter** (eigene Daten: alle Hits 20–23 s, alles über 30 s floppt).
+- **Länge folgt dem Original**: so lang, wie die Story braucht, aber jede Sekunde muss halten (keine Leerlauf-Stellen). Entscheidend ist Ø-Wiedergabe (%), nicht die Länge. Vorlage 1 Min + viral → nicht auf 20 s kürzen.

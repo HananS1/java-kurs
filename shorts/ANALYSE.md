@@ -104,4 +104,4 @@ Comedy-Sounds (vine_boom, laugh, boing, slide_whistle, rubber_pull), `tools/dete
 | Schlange | 1,6 K | 26 s | 81 % |
 | Schultür | 0,9 K (neu) | 51 s | – |
 **Muster:** Gewinner 20–23 s + sofort verständliches Bild + Überraschung/„Wie geht das?“. Verlierer: >30 s, Story braucht Erklärung, Sprecher erzählt Dinge, die man nicht sieht. Kommentare fast 0.
-**Regeln daraus:** Ziel 18–25 s (Skript max. ~55 Wörter); Wow-Technik/Physik + Alltags-Comedy bevorzugen; lange Clips hart kürzen.
+**Korrektur (Nutzer):** Länge allein ist NICHT der Grund – Schultür-Original 68 s hat ~70 Mio Views; Schultür/Fisch waren beim Auswerten erst Stunden/1 Tag online, Schlange (26 s) floppte trotzdem. Entscheidend: Ø-Wiedergabe + Thema. Länge folgt dem Original.
