@@ -88,3 +88,20 @@ Comedy-Sounds (vine_boom, laugh, boing, slide_whistle, rubber_pull), `tools/dete
 - **1 roter Pfeil** im Hook, sonst KEINE Kreise/Pfeile
 
 **Mein Fehler bei v2:** Originalton weggelassen („geht nicht“) – falsch: in den Pausen des Erzählers ist im Clip NUR Originalton + Musik → nutzbar.
+
+## Eigener Kanal HappyShorts – Auswertung 30.11.2026 (vidIQ / YouTube Studio)
+1.050 Abos, 900 K Views gesamt. Nov: 96 % der Views aus dem Shorts-Feed, 2,6 % Suche.
+| Video | Views | Länge | Ø gesehen |
+|---|---|---|---|
+| GTA 6 / Mama | 348 K | 22 s | 99 % |
+| Leonardo-Brücke | 123 K (2 Tage) | 20 s | – |
+| Plattform (KÀ) | 19,5 K | 22 s | – |
+| Polizei 5-Jähriger | 16,4 K | 20 s | 92 % |
+| U-Bahn Opa | 14,3 K | 23 s | 97 % |
+| Cheer Comeback | 13,8 K | 26 s | – |
+| Putzerfisch | 4,2 K | 37 s | – |
+| Security | 4,0 K | 33 s | 72 % |
+| Schlange | 1,6 K | 26 s | 81 % |
+| Schultür | 0,9 K (neu) | 51 s | – |
+**Muster:** Gewinner 20–23 s + sofort verständliches Bild + Überraschung/„Wie geht das?“. Verlierer: >30 s, Story braucht Erklärung, Sprecher erzählt Dinge, die man nicht sieht. Kommentare fast 0.
+**Regeln daraus:** Ziel 18–25 s (Skript max. ~55 Wörter); Wow-Technik/Physik + Alltags-Comedy bevorzugen; lange Clips hart kürzen.
