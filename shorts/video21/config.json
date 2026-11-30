@@ -10,32 +10,32 @@
  "max_words": 2,
  "actions": [
   {
-   "start": 7.0,
-   "end": 8.8,
+   "start": 6.0,
+   "end": 7.8,
    "text": "Wer bist du?",
    "y": 330
   },
   {
-   "start": 19.2,
-   "end": 22.3,
+   "start": 16.7,
+   "end": 19.85,
    "text": "Weint",
    "y": 330
   },
   {
-   "start": 35.0,
-   "end": 37.0,
+   "start": 23.85,
+   "end": 25.85,
    "text": "Wo ist mein Papa?",
    "y": 330
   },
   {
-   "start": 47.5,
-   "end": 51.7,
+   "start": 28.35,
+   "end": 32.550000000000004,
    "text": "Weint",
    "y": 330
   },
   {
-   "start": 86.5,
-   "end": 89.9,
+   "start": 46.6,
+   "end": 50.0,
    "text": "Zu viel",
    "y": 330
   }
@@ -45,38 +45,38 @@
  "captions": [
   {
    "text": "Papa rasiert sich den Bart ab...",
-   "start": 0.04,
-   "end": 1.774,
+   "start": 0.09,
+   "end": 1.824,
    "words": [
     [
      "Papa",
-     0.04,
-     0.382
+     0.09,
+     0.432
     ],
     [
      "rasiert",
-     0.42,
-     0.821
+     0.47,
+     0.871
     ],
     [
      "sich",
-     0.865,
-     1.076
+     0.915,
+     1.126
     ],
     [
      "den",
-     1.099,
-     1.29
+     1.149,
+     1.34
     ],
     [
      "Bart",
-     1.311,
-     1.521
+     1.361,
+     1.571
     ],
     [
      "ab...",
-     1.544,
-     1.774
+     1.594,
+     1.824
     ]
    ],
    "highlight": [
@@ -99,43 +99,43 @@
   },
   {
    "text": "und seine Kinder erkennen ihn nicht mehr.",
-   "start": 2.28,
-   "end": 4.338,
+   "start": 2.33,
+   "end": 4.388,
    "words": [
     [
      "und",
-     2.28,
-     2.447
+     2.33,
+     2.497
     ],
     [
      "seine",
-     2.466,
-     2.782
+     2.516,
+     2.832
     ],
     [
      "Kinder",
-     2.818,
-     3.152
+     2.868,
+     3.202
     ],
     [
      "erkennen",
-     3.189,
-     3.673
+     3.239,
+     3.723
     ],
     [
      "ihn",
-     3.726,
-     3.893
+     3.776,
+     3.943
     ],
     [
      "nicht",
-     3.912,
-     4.114
+     3.962,
+     4.164
     ],
     [
      "mehr.",
-     4.136,
-     4.338
+     4.186,
+     4.388
     ]
    ],
    "highlight": [
@@ -158,48 +158,48 @@
   },
   {
    "text": "Sie sieht ihn zum ersten Mal ohne Bart.",
-   "start": 8.94,
-   "end": 11.331,
+   "start": 7.89,
+   "end": 10.281,
    "words": [
     [
      "Sie",
-     8.94,
-     9.153
+     7.89,
+     8.103
     ],
     [
      "sieht",
-     9.177,
-     9.435
+     8.127,
+     8.385
     ],
     [
      "ihn",
-     9.463,
-     9.677
+     8.413,
+     8.627
     ],
     [
      "zum",
-     9.7,
-     9.914
+     8.65,
+     8.864
     ],
     [
      "ersten",
-     9.937,
-     10.364
+     8.887,
+     9.314
     ],
     [
      "Mal",
-     10.412,
-     10.625
+     9.362,
+     9.575
     ],
     [
      "ohne",
-     10.649,
-     11.031
+     9.599,
+     9.981
     ],
     [
      "Bart.",
-     11.074,
-     11.331
+     10.024,
+     10.281
     ]
    ],
    "highlight": [
@@ -222,82 +222,33 @@
   },
   {
    "text": "Sie rennt freudig zu Papa...",
-   "start": 16.34,
-   "end": 17.816,
+   "start": 13.89,
+   "end": 15.366,
    "words": [
     [
      "Sie",
-     16.34,
-     16.527
+     13.89,
+     14.077
     ],
     [
      "rennt",
-     16.548,
-     16.774
+     14.098,
+     14.324
     ],
     [
      "freudig",
-     16.799,
-     17.192
+     14.349,
+     14.742
     ],
     [
      "zu",
-     17.236,
-     17.404
+     14.786,
+     14.954
     ],
     [
      "Papa...",
-     17.423,
-     17.816
-    ]
-   ],
-   "highlight": [
-    "Bart",
-    "erkennen",
-    "ersten",
-    "freudig",
-    "super.",
-    "sucht",
-    "direkt",
-    "sprachlos.",
-    "nicht",
-    "Blick",
-    "Zwillinge",
-    "Nein!",
-    "erstarren",
-    "anschauen.",
-    "nicht"
-   ]
-  },
-  {
-   "text": "Sie dagegen findet es super.",
-   "start": 22.54,
-   "end": 24.162,
-   "words": [
-    [
-     "Sie",
-     22.54,
-     22.712
-    ],
-    [
-     "dagegen",
-     22.731,
-     23.211
-    ],
-    [
-     "findet",
-     23.265,
-     23.608
-    ],
-    [
-     "es",
-     23.647,
-     23.801
-    ],
-    [
-     "super.",
-     23.818,
-     24.162
+     14.973,
+     15.366
     ]
    ],
    "highlight": [
@@ -320,33 +271,33 @@
   },
   {
    "text": "Und sie sucht ihren Papa...",
-   "start": 30.94,
-   "end": 32.357,
+   "start": 19.89,
+   "end": 21.307,
    "words": [
     [
      "Und",
-     30.94,
-     31.122
+     19.89,
+     20.072
     ],
     [
      "sie",
-     31.143,
-     31.325
+     20.093,
+     20.275
     ],
     [
      "sucht",
-     31.345,
-     31.565
+     20.295,
+     20.515
     ],
     [
      "ihren",
-     31.59,
-     31.935
+     20.54,
+     20.885
     ],
     [
      "Papa...",
-     31.974,
-     32.357
+     20.924,
+     21.307
     ]
    ],
    "highlight": [
@@ -369,87 +320,38 @@
   },
   {
    "text": "obwohl er direkt vor ihr steht.",
-   "start": 32.76,
-   "end": 34.551,
+   "start": 21.71,
+   "end": 23.501,
    "words": [
     [
      "obwohl",
-     32.76,
-     33.159
+     21.71,
+     22.109
     ],
     [
      "er",
-     33.204,
-     33.382
+     22.154,
+     22.332
     ],
     [
      "direkt",
-     33.402,
-     33.802
+     22.352,
+     22.752
     ],
     [
      "vor",
-     33.846,
-     34.045
+     22.796,
+     22.995
     ],
     [
      "ihr",
-     34.068,
-     34.267
+     23.018,
+     23.217
     ],
     [
      "steht.",
-     34.289,
-     34.551
-    ]
-   ],
-   "highlight": [
-    "Bart",
-    "erkennen",
-    "ersten",
-    "freudig",
-    "super.",
-    "sucht",
-    "direkt",
-    "sprachlos.",
-    "nicht",
-    "Blick",
-    "Zwillinge",
-    "Nein!",
-    "erstarren",
-    "anschauen.",
-    "nicht"
-   ]
-  },
-  {
-   "text": "Dieser Kleine ist komplett sprachlos.",
-   "start": 37.19,
-   "end": 39.432,
-   "words": [
-    [
-     "Dieser",
-     37.19,
-     37.62
-    ],
-    [
-     "Kleine",
-     37.668,
-     38.098
-    ],
-    [
-     "ist",
-     38.146,
-     38.361
-    ],
-    [
-     "komplett",
-     38.385,
-     38.86
-    ],
-    [
-     "sprachlos.",
-     38.913,
-     39.432
+     23.239,
+     23.501
     ]
    ],
    "highlight": [
@@ -472,33 +374,33 @@
   },
   {
    "text": "Er hält das nicht aus.",
-   "start": 44.64,
-   "end": 45.795,
+   "start": 25.94,
+   "end": 27.095,
    "words": [
     [
      "Er",
-     44.64,
-     44.819
+     25.94,
+     26.119
     ],
     [
      "hält",
-     44.839,
-     45.06
+     26.139,
+     26.36
     ],
     [
      "das",
-     45.084,
-     45.284
+     26.384,
+     26.584
     ],
     [
      "nicht",
-     45.307,
-     45.548
+     26.607,
+     26.848
     ],
     [
      "aus.",
-     45.575,
-     45.795
+     26.875,
+     27.095
     ]
    ],
    "highlight": [
@@ -521,33 +423,33 @@
   },
   {
    "text": "Und dieser Blick sagt alles.",
-   "start": 52.04,
-   "end": 53.927,
+   "start": 32.64,
+   "end": 34.527,
    "words": [
     [
      "Und",
-     52.04,
-     52.279
+     32.64,
+     32.879
     ],
     [
      "dieser",
-     52.305,
-     52.783
+     32.905,
+     33.383
     ],
     [
      "Blick",
-     52.836,
-     53.124
+     33.436,
+     33.724
     ],
     [
      "sagt",
-     53.156,
-     53.42
+     33.756,
+     34.02
     ],
     [
      "alles.",
-     53.449,
-     53.927
+     34.049,
+     34.527
     ]
    ],
    "highlight": [
@@ -570,33 +472,33 @@
   },
   {
    "text": "Die Zwillinge sind sich einig:",
-   "start": 58.14,
-   "end": 59.525,
+   "start": 38.14,
+   "end": 39.525,
    "words": [
     [
      "Die",
-     58.14,
-     58.296
+     38.14,
+     38.296
     ],
     [
      "Zwillinge",
-     58.313,
-     58.78
+     38.313,
+     38.78
     ],
     [
      "sind",
-     58.832,
-     59.004
+     38.832,
+     39.004
     ],
     [
      "sich",
-     59.023,
-     59.195
+     39.023,
+     39.195
     ],
     [
      "einig:",
-     59.214,
-     59.525
+     39.214,
+     39.525
     ]
    ],
    "highlight": [
@@ -619,111 +521,13 @@
   },
   {
    "text": "Nein!",
-   "start": 59.88,
-   "end": 60.366,
+   "start": 39.88,
+   "end": 40.366,
    "words": [
     [
      "Nein!",
-     59.88,
-     60.366
-    ]
-   ],
-   "highlight": [
-    "Bart",
-    "erkennen",
-    "ersten",
-    "freudig",
-    "super.",
-    "sucht",
-    "direkt",
-    "sprachlos.",
-    "nicht",
-    "Blick",
-    "Zwillinge",
-    "Nein!",
-    "erstarren",
-    "anschauen.",
-    "nicht"
-   ]
-  },
-  {
-   "text": "Diese Zwillinge erstarren einfach.",
-   "start": 68.34,
-   "end": 70.316,
-   "words": [
-    [
-     "Diese",
-     68.34,
-     68.681
-    ],
-    [
-     "Zwillinge",
-     68.719,
-     69.259
-    ],
-    [
-     "erstarren",
-     69.319,
-     69.859
-    ],
-    [
-     "einfach.",
-     69.919,
-     70.316
-    ]
-   ],
-   "highlight": [
-    "Bart",
-    "erkennen",
-    "ersten",
-    "freudig",
-    "super.",
-    "sucht",
-    "direkt",
-    "sprachlos.",
-    "nicht",
-    "Blick",
-    "Zwillinge",
-    "Nein!",
-    "erstarren",
-    "anschauen.",
-    "nicht"
-   ]
-  },
-  {
-   "text": "Sie will ihn nicht mal anschauen.",
-   "start": 77.04,
-   "end": 78.435,
-   "words": [
-    [
-     "Sie",
-     77.04,
-     77.208
-    ],
-    [
-     "will",
-     77.226,
-     77.412
-    ],
-    [
-     "ihn",
-     77.432,
-     77.6
-    ],
-    [
-     "nicht",
-     77.619,
-     77.821
-    ],
-    [
-     "mal",
-     77.844,
-     78.011
-    ],
-    [
-     "anschauen.",
-     78.03,
-     78.435
+     39.88,
+     40.366
     ]
    ],
    "highlight": [
@@ -746,18 +550,18 @@
   },
   {
    "text": "Und sie...",
-   "start": 82.04,
-   "end": 82.549,
+   "start": 43.64,
+   "end": 44.149,
    "words": [
     [
      "Und",
-     82.04,
-     82.25
+     43.64,
+     43.85
     ],
     [
      "sie...",
-     82.274,
-     82.549
+     43.874,
+     44.149
     ]
    ],
    "highlight": [
@@ -780,33 +584,33 @@
   },
   {
    "text": "hält es nicht mehr aus.",
-   "start": 83.02,
-   "end": 84.294,
+   "start": 44.62,
+   "end": 45.894,
    "words": [
     [
      "hält",
-     83.02,
-     83.258
+     44.62,
+     44.858
     ],
     [
      "es",
-     83.285,
-     83.479
+     44.885,
+     45.079
     ],
     [
      "nicht",
-     83.5,
-     83.761
+     45.1,
+     45.361
     ],
     [
      "mehr",
-     83.79,
-     84.029
+     45.39,
+     45.629
     ],
     [
      "aus.",
-     84.055,
-     84.294
+     45.655,
+     45.894
     ]
    ],
    "highlight": [
@@ -830,97 +634,72 @@
  ],
  "sfx": [
   {
-   "time": 0.15,
+   "time": 0.05,
    "sound": "iphone_ping",
    "gain": 1.3
   },
   {
-   "time": 7.0,
+   "time": 6.0,
    "sound": "record_scratch",
    "gain": 0.6
   },
   {
-   "time": 13.2,
+   "time": 10.8,
    "sound": "vine_boom",
    "gain": 0.6
   },
   {
-   "time": 19.2,
+   "time": 16.7,
    "sound": "sad_trombone",
    "gain": 0.5
   },
   {
-   "time": 26.0,
-   "sound": "sparkle",
-   "gain": 0.7
-  },
-  {
-   "time": 35.0,
+   "time": 23.85,
    "sound": "boing",
    "gain": 0.5
   },
   {
-   "time": 54.0,
+   "time": 34.15,
    "sound": "tick",
    "gain": 0.6
   },
   {
-   "time": 61.0,
+   "time": 38.75,
    "sound": "blub",
    "gain": 0.7
   },
   {
-   "time": 8.83,
+   "time": 7.8,
    "sound": "swish_soft",
    "gain": 0.35
   },
   {
-   "time": 16.23,
+   "time": 13.8,
    "sound": "swish_soft",
    "gain": 0.35
   },
   {
-   "time": 22.4,
+   "time": 19.85,
    "sound": "swish_soft",
    "gain": 0.35
   },
   {
-   "time": 30.83,
+   "time": 25.85,
    "sound": "swish_soft",
    "gain": 0.35
   },
   {
-   "time": 37.07,
+   "time": 32.55,
    "sound": "swish_soft",
    "gain": 0.35
   },
   {
-   "time": 43.97,
+   "time": 38.05,
    "sound": "swish_soft",
    "gain": 0.35
   },
   {
-   "time": 51.73,
-   "sound": "swish_soft",
-   "gain": 0.35
-  },
-  {
-   "time": 57.97,
-   "sound": "swish_soft",
-   "gain": 0.35
-  },
-  {
-   "time": 68.1,
-   "sound": "swish_soft",
-   "gain": 0.35
-  },
-  {
-   "time": 76.93,
-   "sound": "swish_soft",
-   "gain": 0.35
-  },
-  {
-   "time": 81.87,
+   "time": 43.55,
    "sound": "swish_soft",
    "gain": 0.35
   }
@@ -928,64 +707,49 @@
  "overlays": [
   {
    "style": "arrow_red",
-   "start": 0.15,
-   "end": 1.7,
-   "x": 385,
-   "y": 92,
+   "start": 0.05,
+   "end": 1.3,
+   "x": 610,
+   "y": 170,
    "angle": 0,
    "size": 170,
    "keys": [
     [
-     0.15,
-     385,
-     92,
-     1.0
-    ],
-    [
-     0.5,
-     495,
-     125,
-     1.0
-    ],
-    [
-     0.9,
+     0.05,
      610,
-     162,
+     170,
      1.0
     ],
     [
-     1.3,
+     0.3,
      609,
      224,
      1.0
     ],
     [
-     1.7,
+     0.7,
      571,
      257,
+     1.0
+    ],
+    [
+     1.3,
+     555,
+     267,
      1.0
     ]
    ],
    "track": [
-    385,
-    92,
+    610,
+    170,
     150
    ]
   },
   {
    "style": "emoji",
    "char": "😱",
-   "start": 13.2,
-   "end": 16.2,
-   "x": 880,
-   "y": 330,
-   "size": 190
-  },
-  {
-   "style": "emoji",
-   "char": "🥰",
-   "start": 26.0,
-   "end": 30.8,
+   "start": 10.8,
+   "end": 13.8,
    "x": 880,
    "y": 330,
    "size": 190
@@ -993,8 +757,8 @@
   {
    "style": "emoji",
    "char": "😐",
-   "start": 54.0,
-   "end": 57.9,
+   "start": 34.15,
+   "end": 38.050000000000004,
    "x": 880,
    "y": 330,
    "size": 190
@@ -1002,15 +766,15 @@
   {
    "style": "emoji",
    "char": "😭",
-   "start": 61.0,
-   "end": 68.0,
+   "start": 38.75,
+   "end": 43.550000000000004,
    "x": 880,
    "y": 330,
    "size": 190
   }
  ],
  "zooms": [],
- "tail": 5.465,
+ "tail": 3.965,
  "music": {
   "path": "music.mp3",
   "start": 2.38,

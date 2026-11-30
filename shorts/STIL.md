@@ -210,3 +210,4 @@ Analysiert aus dem Referenzvideo „Das Letzte schockiert alle Deutschen“ (24,
 - **Mehrere Personen im selben Satz („diese zwei …“) → alle Pfeile GLEICHZEITIG, EIN Sound.** Versetzte Pfeile wirken wie ein Fehler.
 - **Fremde @-Namen/Wasserzeichen immer entfernen** (tools/extra_white.py). **Pfeil immer an der Person tracken** (YOLO-ID), Spitze berührt fast die Person, max. ~1,5 s.
 - **Länge folgt dem Original**: so lang, wie die Story braucht, aber jede Sekunde muss halten (keine Leerlauf-Stellen). Entscheidend ist Ø-Wiedergabe (%), nicht die Länge. Vorlage 1 Min + viral → nicht auf 20 s kürzen.
+- **Maximal 50 Sekunden** (Nutzer-Vorgabe). Lange Vorlagen/Compilations: nur die stärksten Szenen auswählen.

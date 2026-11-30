@@ -1,7 +1,7 @@
 [
  {
   "first": "Papa",
-  "at": 0.0,
+  "at": 0.05,
   "lines": [
    "Papa rasiert sich den Bart ab...",
    "und seine Kinder erkennen ihn nicht mehr."
@@ -9,14 +9,14 @@
  },
  {
   "first": "Sie",
-  "at": 8.9,
+  "at": 7.85,
   "lines": [
    "Sie sieht ihn zum ersten Mal ohne Bart."
   ]
  },
  {
   "first": "Sie",
-  "at": 16.3,
+  "at": 13.85,
   "lines": [
    "Sie rennt freudig zu Papa..."
   ]
@@ -34,11 +34,12 @@
   "at": 22.5,
   "lines": [
    "Sie dagegen findet es super."
-  ]
+  ],
+  "skip": true
  },
  {
   "first": "Und",
-  "at": 30.9,
+  "at": 19.85,
   "lines": [
    "Und sie sucht ihren Papa...",
    "obwohl er direkt vor ihr steht."
@@ -49,25 +50,26 @@
   "at": 37.15,
   "lines": [
    "Dieser Kleine ist komplett sprachlos."
-  ]
+  ],
+  "skip": true
  },
  {
   "first": "Er",
-  "at": 44.6,
+  "at": 25.9,
   "lines": [
    "Er hält das nicht aus."
   ]
  },
  {
   "first": "Und",
-  "at": 52.0,
+  "at": 32.6,
   "lines": [
    "Und dieser Blick sagt alles."
   ]
  },
  {
   "first": "Die",
-  "at": 58.1,
+  "at": 38.1,
   "lines": [
    "Die Zwillinge sind sich einig:",
    "Nein!"
@@ -78,18 +80,20 @@
   "at": 68.3,
   "lines": [
    "Diese Zwillinge erstarren einfach."
-  ]
+  ],
+  "skip": true
  },
  {
   "first": "Sie",
   "at": 77.0,
   "lines": [
    "Sie will ihn nicht mal anschauen."
-  ]
+  ],
+  "skip": true
  },
  {
   "first": "Und",
-  "at": 82.0,
+  "at": 43.6,
   "lines": [
    "Und sie...",
    "hält es nicht mehr aus."
