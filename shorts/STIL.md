@@ -208,3 +208,4 @@ Analysiert aus dem Referenzvideo „Das Letzte schockiert alle Deutschen“ (24,
 - **Original nicht ladbar → dem Nutzer sofort Link oder genauen Suchbegriff (Show, Creator, Plattform) schicken**, er lädt es herunter. Erst danach mit dem gelieferten Video weitermachen.
 - **Unsere Untertitel genau auf die Stelle der entfernten Original-Untertitel legen** (caption_y = Mitte des alten Untertitel-Bands, font_size so, dass die Schrift die Unschärfe abdeckt) → man sieht den weggerechneten Bereich nicht.
 - **Mehrere Personen im selben Satz („diese zwei …“) → alle Pfeile GLEICHZEITIG, EIN Sound.** Versetzte Pfeile wirken wie ein Fehler.
+- **Fremde @-Namen/Wasserzeichen immer entfernen** (tools/extra_white.py). **Pfeil immer an der Person tracken** (YOLO-ID), Spitze berührt fast die Person, max. ~1,5 s.
