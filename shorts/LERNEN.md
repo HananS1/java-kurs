@@ -97,3 +97,4 @@
 | 22 Wasserwand v3 | Untertitel nicht synchron zur Stimme (align.py hat Wortzeiten nur geschätzt) | Untertitel | Transkription am TTS-Node (0 Credits) für echte Wortzeiten, bei allen Videos |
 | 23 Baumpickel | detext_center ließ halbtransparente/einblendende Wörter stehen (Reste sichtbar) | Bild | **Standard: feste weiche Box über das ganze Untertitel-Band (Inpaint auf 1/4 Auflösung + starker Blur, weiche Kante 61px), unsere Untertitel genau darauf.** Vorher an 4 Standbildern Original vs. bereinigt vergleichen |
 | 24 Delle v2 | Stimme lief dem Bild ~1 s voraus (ganze Sätze pro Szene gesetzt) | Timing | Satzteile auf gemessene Ereignis-Zeitpunkte, Video dort verlangsamen |
+| 24 Delle v3 | Hook-Kreis saß über der Delle statt darauf (Position aus grober Kachel geschätzt, Kamera bewegt sich) | Overlay | Kreis/Pfeil-Position IMMER auf Raster-Standbildern mit echten Koordinaten (0,1/0,8/1,5 s) bestimmen und per keys mitbewegen; danach Kontrollbild VOR dem Senden |
