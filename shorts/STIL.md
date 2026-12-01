@@ -211,3 +211,11 @@ Analysiert aus dem Referenzvideo „Das Letzte schockiert alle Deutschen“ (24,
 - **Fremde @-Namen/Wasserzeichen immer entfernen** (tools/extra_white.py). **Pfeil immer an der Person tracken** (YOLO-ID), Spitze berührt fast die Person, max. ~1,5 s.
 - **Länge folgt dem Original**: so lang, wie die Story braucht, aber jede Sekunde muss halten (keine Leerlauf-Stellen). Entscheidend ist Ø-Wiedergabe (%), nicht die Länge. Vorlage 1 Min + viral → nicht auf 20 s kürzen.
 - **Maximal 50 Sekunden** (Nutzer-Vorgabe). Lange Vorlagen/Compilations: nur die stärksten Szenen auswählen.
+- **Musik-Bibliothek des Nutzers** (nur diese benutzen, nach Stimmung wählen, ~10 dB unter der Stimme):
+  | Song | Start | Stimmung |
+  |---|---|---|
+  | Sidney Gish – Impostor Syndrome (video22/music_impostor.mp3) | **ab 17 s** | locker, verspielt, Wow/Alltag – Nutzer-Favorit, oft nehmen |
+  | Joyful – Chess (slowed) (video12/music_chess.mp3) | ab 2,38 s (Beat) | fröhlich, Comedy, Familie |
+  | Alok & Alan Walker – Headlights (video17/music_headlights.mp3) | Drop bei 58,3 s | Action, Spannung, Triumph |
+  | Golden Brown (n2/music.mp3) | 0 s | ruhig, Fakten, Standard |
+  | Meghan Trainor – No (n13) | ab 2,27 s | frech, Frauen-Power |

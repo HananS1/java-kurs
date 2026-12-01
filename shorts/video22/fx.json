@@ -1,0 +1,1 @@
+{"model": "../models/yolov8m-pose.pt", "rings": [], "flash": [{"time": 4.37, "dur": 0.3, "color": "white", "strength": 0.35}, {"time": 12.75, "dur": 0.35, "color": "cyan", "strength": 0.4, "zoom": 0.08}], "shake": []}
