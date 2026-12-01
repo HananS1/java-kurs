@@ -5,8 +5,8 @@
  "out": "video22_wasserwand.mp4",
  "caption_mode": "chunk",
  "font": "MontserratXB",
- "font_size": 104,
- "caption_y": 1072,
+ "font_size": 92,
+ "caption_y": 1070,
  "max_words": 2,
  "actions": [
   {

@@ -219,3 +219,4 @@ Analysiert aus dem Referenzvideo „Das Letzte schockiert alle Deutschen“ (24,
   | Alok & Alan Walker – Headlights (video17/music_headlights.mp3) | Drop bei 58,3 s | Action, Spannung, Triumph |
   | Golden Brown (n2/music.mp3) | 0 s | ruhig, Fakten, Standard |
   | Meghan Trainor – No (n13) | ab 2,27 s | frech, Frauen-Power |
+- **Alte Untertitel entfernen: Standard = ganzes Band weichzeichnen/inpainten (detext_center oder feste Box), unsere Untertitel (Größe ~92) genau darüber.** Nutzer bevorzugt das gegenüber der Wort-für-Wort-Füllung.
