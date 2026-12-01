@@ -220,3 +220,4 @@ Analysiert aus dem Referenzvideo „Das Letzte schockiert alle Deutschen“ (24,
   | Golden Brown (n2/music.mp3) | 0 s | ruhig, Fakten, Standard |
   | Meghan Trainor – No (n13) | ab 2,27 s | frech, Frauen-Power |
 - **Alte Untertitel entfernen: Standard = ganzes Band weichzeichnen/inpainten (detext_center oder feste Box), unsere Untertitel (Größe ~92) genau darüber.** Nutzer bevorzugt das gegenüber der Wort-für-Wort-Füllung.
+- **Untertitel IMMER exakt zur Stimme:** nach jeder Stimme sofort `creative_transcribe_audio` mit `connect_from` = TTS-Node (kostet 0 Credits) → echte Wortzeiten. tools/align.py (geschätzte Zeiten) NICHT mehr benutzen. Danach prüfen, dass sich Stimm-Blöcke nicht überlappen.
