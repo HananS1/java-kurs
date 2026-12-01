@@ -10,8 +10,8 @@
  "max_words": 2,
  "actions": [
   {
-   "start": 19.4,
-   "end": 22.5,
+   "start": 22.1,
+   "end": 23.43,
    "text": "Plopp",
    "y": 330
   }
@@ -101,38 +101,38 @@
   },
   {
    "text": "Dieser Mann hat seine eigenen Tricks.",
-   "start": 3.4,
-   "end": 5.2,
+   "start": 3.683,
+   "end": 5.483,
    "words": [
     [
      "Dieser",
-     3.4,
-     3.6
+     3.683,
+     3.883
     ],
     [
      "Mann",
-     3.667,
-     3.8
+     3.95,
+     4.083
     ],
     [
      "hat",
-     3.867,
-     4.0
+     4.15,
+     4.283
     ],
     [
      "seine",
-     4.033,
-     4.267
+     4.317,
+     4.55
     ],
     [
      "eigenen",
-     4.3,
-     4.6
+     4.583,
+     4.883
     ],
     [
      "Tricks.",
-     4.667,
-     5.2
+     4.95,
+     5.483
     ]
    ],
    "highlight": [
@@ -151,88 +151,88 @@
   },
   {
    "text": "Bei normalen Dellen setzt er einen Saugnapf an und zieht das Blech einfach zurück in Form.",
-   "start": 5.433,
-   "end": 9.833,
+   "start": 5.683,
+   "end": 10.083,
    "words": [
     [
      "Bei",
-     5.433,
-     5.5
+     5.683,
+     5.75
     ],
     [
      "normalen",
-     5.667,
-     5.9
+     5.917,
+     6.15
     ],
     [
      "Dellen",
-     5.967,
-     6.233
+     6.217,
+     6.483
     ],
     [
      "setzt",
-     6.3,
-     6.5
+     6.55,
+     6.75
     ],
     [
      "er",
-     6.533,
-     6.567
+     6.783,
+     6.817
     ],
     [
      "einen",
-     6.6,
-     6.767
+     6.85,
+     7.017
     ],
     [
      "Saugnapf",
-     6.833,
-     7.233
+     7.083,
+     7.483
     ],
     [
      "an",
-     7.3,
-     7.433
+     7.55,
+     7.683
     ],
     [
      "und",
-     7.7,
-     7.833
+     7.95,
+     8.083
     ],
     [
      "zieht",
-     7.9,
-     8.033
+     8.15,
+     8.283
     ],
     [
      "das",
-     8.1,
-     8.167
+     8.35,
+     8.417
     ],
     [
      "Blech",
-     8.233,
-     8.5
+     8.483,
+     8.75
     ],
     [
      "einfach",
-     8.567,
-     8.9
+     8.817,
+     9.15
     ],
     [
      "zurück",
-     8.967,
-     9.167
+     9.217,
+     9.417
     ],
     [
      "in",
-     9.233,
-     9.3
+     9.483,
+     9.55
     ],
     [
      "Form.",
-     9.367,
-     9.833
+     9.617,
+     10.083
     ]
    ],
    "highlight": [
@@ -250,94 +250,134 @@
    ]
   },
   {
-   "text": "Bei kleinen Dellen klebt er ein Plättchen auf, zieht einmal kräftig... und die Stelle ist wieder glatt.",
-   "start": 10.033,
-   "end": 15.2,
+   "text": "Bei kleinen Dellen klebt er ein Plättchen auf,",
+   "start": 10.153,
+   "end": 12.353,
    "words": [
     [
      "Bei",
-     10.033,
-     10.167
+     10.153,
+     10.287
     ],
     [
      "kleinen",
-     10.267,
-     10.5
+     10.387,
+     10.62
     ],
     [
      "Dellen",
-     10.567,
-     10.833
+     10.687,
+     10.953
     ],
     [
      "klebt",
-     10.9,
-     11.1
+     11.02,
+     11.22
     ],
     [
      "er",
-     11.133,
-     11.167
+     11.253,
+     11.287
     ],
     [
      "ein",
-     11.233,
-     11.3
+     11.353,
+     11.42
     ],
     [
      "Plättchen",
-     11.367,
-     11.7
+     11.487,
+     11.82
     ],
     [
      "auf,",
-     11.767,
-     12.233
-    ],
+     11.887,
+     12.353
+    ]
+   ],
+   "highlight": [
+    "Delle",
+    "neu",
+    "Tricks.",
+    "Saugnapf",
+    "Form.",
+    "Plättchen",
+    "kräftig...",
+    "glatt.",
+    "tiefen",
+    "Basketball",
+    "rausploppt."
+   ]
+  },
+  {
+   "text": "zieht einmal kräftig...",
+   "start": 12.633,
+   "end": 14.1,
+   "words": [
     [
      "zieht",
-     12.3,
-     12.5
+     12.633,
+     12.833
     ],
     [
      "einmal",
-     12.567,
-     12.767
+     12.9,
+     13.1
     ],
     [
      "kräftig...",
-     12.833,
-     13.767
-    ],
+     13.167,
+     14.1
+    ]
+   ],
+   "highlight": [
+    "Delle",
+    "neu",
+    "Tricks.",
+    "Saugnapf",
+    "Form.",
+    "Plättchen",
+    "kräftig...",
+    "glatt.",
+    "tiefen",
+    "Basketball",
+    "rausploppt."
+   ]
+  },
+  {
+   "text": "und die Stelle ist wieder glatt.",
+   "start": 14.133,
+   "end": 15.5,
+   "words": [
     [
      "und",
-     13.833,
-     13.9
+     14.133,
+     14.2
     ],
     [
      "die",
-     13.967,
-     14.033
+     14.267,
+     14.333
     ],
     [
      "Stelle",
-     14.1,
-     14.367
+     14.4,
+     14.667
     ],
     [
      "ist",
-     14.433,
-     14.5
+     14.733,
+     14.8
     ],
     [
      "wieder",
-     14.567,
-     14.7
+     14.867,
+     15.0
     ],
     [
      "glatt.",
-     14.733,
-     15.2
+     15.033,
+     15.5
     ]
    ],
    "highlight": [
@@ -356,33 +396,33 @@
   },
   {
    "text": "Und bei richtig tiefen Dellen?",
-   "start": 15.403,
-   "end": 16.737,
+   "start": 15.613,
+   "end": 16.947,
    "words": [
     [
      "Und",
-     15.403,
-     15.537
+     15.613,
+     15.747
     ],
     [
      "bei",
-     15.603,
-     15.737
+     15.813,
+     15.947
     ],
     [
      "richtig",
-     15.803,
-     16.137
+     16.013,
+     16.347
     ],
     [
      "tiefen",
-     16.203,
-     16.403
+     16.413,
+     16.613
     ],
     [
      "Dellen?",
-     16.47,
-     16.737
+     16.68,
+     16.947
     ]
    ],
    "highlight": [
@@ -400,99 +440,119 @@
    ]
   },
   {
-   "text": "Da schiebt er einen leeren Basketball hinter das Blech und pumpt ihn auf, bis die Delle wieder rausploppt.",
-   "start": 17.07,
-   "end": 22.003,
+   "text": "Da schiebt er einen leeren Basketball hinter das Blech",
+   "start": 17.163,
+   "end": 19.297,
    "words": [
     [
      "Da",
-     17.07,
-     17.203
+     17.163,
+     17.297
     ],
     [
      "schiebt",
-     17.27,
-     17.47
+     17.363,
+     17.563
     ],
     [
      "er",
-     17.503,
-     17.537
+     17.597,
+     17.63
     ],
     [
      "einen",
-     17.57,
-     17.737
+     17.663,
+     17.83
     ],
     [
      "leeren",
-     17.803,
-     18.003
+     17.897,
+     18.097
     ],
     [
      "Basketball",
-     18.07,
-     18.537
+     18.163,
+     18.63
     ],
     [
      "hinter",
-     18.603,
-     18.803
+     18.697,
+     18.897
     ],
     [
      "das",
-     18.87,
-     18.937
+     18.963,
+     19.03
     ],
     [
      "Blech",
-     19.003,
-     19.203
-    ],
+     19.097,
+     19.297
+    ]
+   ],
+   "highlight": [
+    "Delle",
+    "neu",
+    "Tricks.",
+    "Saugnapf",
+    "Form.",
+    "Plättchen",
+    "kräftig...",
+    "glatt.",
+    "tiefen",
+    "Basketball",
+    "rausploppt."
+   ]
+  },
+  {
+   "text": "und pumpt ihn auf, bis die Delle wieder rausploppt.",
+   "start": 20.363,
+   "end": 22.897,
+   "words": [
     [
      "und",
-     19.47,
-     19.603
+     20.363,
+     20.497
     ],
     [
      "pumpt",
-     19.67,
-     19.87
+     20.563,
+     20.763
     ],
     [
      "ihn",
-     19.937,
-     20.003
+     20.83,
+     20.897
     ],
     [
      "auf,",
-     20.07,
-     20.47
+     20.963,
+     21.363
     ],
     [
      "bis",
-     20.537,
-     20.603
+     21.43,
+     21.497
     ],
     [
      "die",
-     20.67,
-     20.737
+     21.563,
+     21.63
     ],
     [
      "Delle",
-     20.803,
-     21.003
+     21.697,
+     21.897
     ],
     [
      "wieder",
-     21.07,
-     21.203
+     21.963,
+     22.097
     ],
     [
      "rausploppt.",
-     21.27,
-     22.003
+     22.163,
+     22.897
     ]
    ],
    "highlight": [
@@ -517,42 +577,42 @@
    "gain": 1.3
   },
   {
-   "time": 3.24,
+   "time": 3.6,
    "sound": "swish_soft",
    "gain": 0.4
   },
   {
-   "time": 5.4,
+   "time": 5.6,
    "sound": "swoosh_air",
    "gain": 0.4
   },
   {
-   "time": 10.0,
+   "time": 9.7,
    "sound": "swipe",
    "gain": 0.4
   },
   {
-   "time": 13.4,
+   "time": 12.65,
    "sound": "knock",
    "gain": 0.7
   },
   {
-   "time": 15.37,
+   "time": 15.53,
    "sound": "whoosh_fast",
    "gain": 0.4
   },
   {
-   "time": 15.4,
+   "time": 15.58,
    "sound": "bloop",
    "gain": 0.9
   },
   {
-   "time": 19.4,
+   "time": 22.1,
    "sound": "zoom_hit",
    "gain": 0.8
   },
   {
-   "time": 19.45,
+   "time": 22.15,
    "sound": "sparkle",
    "gain": 0.7
   }
@@ -570,8 +630,8 @@
   {
    "style": "emoji",
    "char": "🏀",
-   "start": 15.4,
-   "end": 19.3,
+   "start": 15.58,
+   "end": 20.3,
    "x": 880,
    "y": 330,
    "size": 190
@@ -579,15 +639,15 @@
   {
    "style": "emoji",
    "char": "🤯",
-   "start": 19.4,
-   "end": 22.5,
+   "start": 22.1,
+   "end": 23.43,
    "x": 180,
    "y": 330,
    "size": 190
   }
  ],
  "zooms": [],
- "tail": 0.595,
+ "tail": 0.562,
  "music": {
   "path": "music.mp3",
   "start": 17.0,

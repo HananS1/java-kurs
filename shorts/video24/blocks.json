@@ -1,32 +1,65 @@
 [
  {
   "first": "Eine",
-  "at": 0,
+  "at": 0.0,
   "lines": [
-   "Eine Delle im Auto heißt nicht, dass das ganze Teil neu muss.",
+   "Eine Delle im Auto heißt nicht, dass das ganze Teil neu muss."
+  ]
+ },
+ {
+  "first": "Dieser",
+  "at": 3.65,
+  "lines": [
    "Dieser Mann hat seine eigenen Tricks."
   ]
  },
  {
   "first": "Bei",
-  "at": 5.4,
+  "at": 5.65,
   "lines": [
    "Bei normalen Dellen setzt er einen Saugnapf an und zieht das Blech einfach zurück in Form."
   ]
  },
  {
   "first": "Bei",
-  "at": 10.0,
+  "at": 10.12,
   "lines": [
-   "Bei kleinen Dellen klebt er ein Plättchen auf, zieht einmal kräftig... und die Stelle ist wieder glatt."
+   "Bei kleinen Dellen klebt er ein Plättchen auf,"
+  ]
+ },
+ {
+  "first": "zieht",
+  "at": 12.6,
+  "lines": [
+   "zieht einmal kräftig..."
+  ]
+ },
+ {
+  "first": "und",
+  "at": 14.1,
+  "lines": [
+   "und die Stelle ist wieder glatt."
   ]
  },
  {
   "first": "Und",
-  "at": 15.37,
+  "at": 15.58,
   "lines": [
-   "Und bei richtig tiefen Dellen?",
-   "Da schiebt er einen leeren Basketball hinter das Blech und pumpt ihn auf, bis die Delle wieder rausploppt."
+   "Und bei richtig tiefen Dellen?"
+  ]
+ },
+ {
+  "first": "Da",
+  "at": 17.13,
+  "lines": [
+   "Da schiebt er einen leeren Basketball hinter das Blech"
+  ]
+ },
+ {
+  "first": "und",
+  "at": 20.33,
+  "lines": [
+   "und pumpt ihn auf, bis die Delle wieder rausploppt."
   ]
  }
 ]
