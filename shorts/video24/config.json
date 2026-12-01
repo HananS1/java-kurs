@@ -1,0 +1,600 @@
+{
+ "clip": "clip_fx.mp4",
+ "clip_audio": 0.0,
+ "voice": "voice.wav",
+ "out": "video24_delle.mp4",
+ "caption_mode": "chunk",
+ "font": "MontserratXB",
+ "font_size": 92,
+ "caption_y": 1395,
+ "max_words": 2,
+ "actions": [
+  {
+   "start": 19.4,
+   "end": 22.5,
+   "text": "Plopp",
+   "y": 330
+  }
+ ],
+ "sfx_lib": "/home/user/java-kurs/shorts/sfx_lib",
+ "sfx_gain": 0.65,
+ "captions": [
+  {
+   "text": "Eine Delle im Auto heißt nicht, dass das ganze Teil neu muss.",
+   "start": 0.0,
+   "end": 3.2,
+   "words": [
+    [
+     "Eine",
+     0.0,
+     0.2
+    ],
+    [
+     "Delle",
+     0.267,
+     0.467
+    ],
+    [
+     "im",
+     0.533,
+     0.6
+    ],
+    [
+     "Auto",
+     0.667,
+     1.0
+    ],
+    [
+     "heißt",
+     1.033,
+     1.267
+    ],
+    [
+     "nicht,",
+     1.333,
+     1.667
+    ],
+    [
+     "dass",
+     1.711,
+     1.8
+    ],
+    [
+     "das",
+     1.867,
+     1.933
+    ],
+    [
+     "ganze",
+     2.0,
+     2.2
+    ],
+    [
+     "Teil",
+     2.267,
+     2.467
+    ],
+    [
+     "neu",
+     2.533,
+     2.667
+    ],
+    [
+     "muss.",
+     2.733,
+     3.2
+    ]
+   ],
+   "highlight": [
+    "Delle",
+    "neu",
+    "Tricks.",
+    "Saugnapf",
+    "Form.",
+    "Plättchen",
+    "kräftig...",
+    "glatt.",
+    "tiefen",
+    "Basketball",
+    "rausploppt."
+   ]
+  },
+  {
+   "text": "Dieser Mann hat seine eigenen Tricks.",
+   "start": 3.4,
+   "end": 5.2,
+   "words": [
+    [
+     "Dieser",
+     3.4,
+     3.6
+    ],
+    [
+     "Mann",
+     3.667,
+     3.8
+    ],
+    [
+     "hat",
+     3.867,
+     4.0
+    ],
+    [
+     "seine",
+     4.033,
+     4.267
+    ],
+    [
+     "eigenen",
+     4.3,
+     4.6
+    ],
+    [
+     "Tricks.",
+     4.667,
+     5.2
+    ]
+   ],
+   "highlight": [
+    "Delle",
+    "neu",
+    "Tricks.",
+    "Saugnapf",
+    "Form.",
+    "Plättchen",
+    "kräftig...",
+    "glatt.",
+    "tiefen",
+    "Basketball",
+    "rausploppt."
+   ]
+  },
+  {
+   "text": "Bei normalen Dellen setzt er einen Saugnapf an und zieht das Blech einfach zurück in Form.",
+   "start": 5.433,
+   "end": 9.833,
+   "words": [
+    [
+     "Bei",
+     5.433,
+     5.5
+    ],
+    [
+     "normalen",
+     5.667,
+     5.9
+    ],
+    [
+     "Dellen",
+     5.967,
+     6.233
+    ],
+    [
+     "setzt",
+     6.3,
+     6.5
+    ],
+    [
+     "er",
+     6.533,
+     6.567
+    ],
+    [
+     "einen",
+     6.6,
+     6.767
+    ],
+    [
+     "Saugnapf",
+     6.833,
+     7.233
+    ],
+    [
+     "an",
+     7.3,
+     7.433
+    ],
+    [
+     "und",
+     7.7,
+     7.833
+    ],
+    [
+     "zieht",
+     7.9,
+     8.033
+    ],
+    [
+     "das",
+     8.1,
+     8.167
+    ],
+    [
+     "Blech",
+     8.233,
+     8.5
+    ],
+    [
+     "einfach",
+     8.567,
+     8.9
+    ],
+    [
+     "zurück",
+     8.967,
+     9.167
+    ],
+    [
+     "in",
+     9.233,
+     9.3
+    ],
+    [
+     "Form.",
+     9.367,
+     9.833
+    ]
+   ],
+   "highlight": [
+    "Delle",
+    "neu",
+    "Tricks.",
+    "Saugnapf",
+    "Form.",
+    "Plättchen",
+    "kräftig...",
+    "glatt.",
+    "tiefen",
+    "Basketball",
+    "rausploppt."
+   ]
+  },
+  {
+   "text": "Bei kleinen Dellen klebt er ein Plättchen auf, zieht einmal kräftig... und die Stelle ist wieder glatt.",
+   "start": 10.033,
+   "end": 15.2,
+   "words": [
+    [
+     "Bei",
+     10.033,
+     10.167
+    ],
+    [
+     "kleinen",
+     10.267,
+     10.5
+    ],
+    [
+     "Dellen",
+     10.567,
+     10.833
+    ],
+    [
+     "klebt",
+     10.9,
+     11.1
+    ],
+    [
+     "er",
+     11.133,
+     11.167
+    ],
+    [
+     "ein",
+     11.233,
+     11.3
+    ],
+    [
+     "Plättchen",
+     11.367,
+     11.7
+    ],
+    [
+     "auf,",
+     11.767,
+     12.233
+    ],
+    [
+     "zieht",
+     12.3,
+     12.5
+    ],
+    [
+     "einmal",
+     12.567,
+     12.767
+    ],
+    [
+     "kräftig...",
+     12.833,
+     13.767
+    ],
+    [
+     "und",
+     13.833,
+     13.9
+    ],
+    [
+     "die",
+     13.967,
+     14.033
+    ],
+    [
+     "Stelle",
+     14.1,
+     14.367
+    ],
+    [
+     "ist",
+     14.433,
+     14.5
+    ],
+    [
+     "wieder",
+     14.567,
+     14.7
+    ],
+    [
+     "glatt.",
+     14.733,
+     15.2
+    ]
+   ],
+   "highlight": [
+    "Delle",
+    "neu",
+    "Tricks.",
+    "Saugnapf",
+    "Form.",
+    "Plättchen",
+    "kräftig...",
+    "glatt.",
+    "tiefen",
+    "Basketball",
+    "rausploppt."
+   ]
+  },
+  {
+   "text": "Und bei richtig tiefen Dellen?",
+   "start": 15.403,
+   "end": 16.737,
+   "words": [
+    [
+     "Und",
+     15.403,
+     15.537
+    ],
+    [
+     "bei",
+     15.603,
+     15.737
+    ],
+    [
+     "richtig",
+     15.803,
+     16.137
+    ],
+    [
+     "tiefen",
+     16.203,
+     16.403
+    ],
+    [
+     "Dellen?",
+     16.47,
+     16.737
+    ]
+   ],
+   "highlight": [
+    "Delle",
+    "neu",
+    "Tricks.",
+    "Saugnapf",
+    "Form.",
+    "Plättchen",
+    "kräftig...",
+    "glatt.",
+    "tiefen",
+    "Basketball",
+    "rausploppt."
+   ]
+  },
+  {
+   "text": "Da schiebt er einen leeren Basketball hinter das Blech und pumpt ihn auf, bis die Delle wieder rausploppt.",
+   "start": 17.07,
+   "end": 22.003,
+   "words": [
+    [
+     "Da",
+     17.07,
+     17.203
+    ],
+    [
+     "schiebt",
+     17.27,
+     17.47
+    ],
+    [
+     "er",
+     17.503,
+     17.537
+    ],
+    [
+     "einen",
+     17.57,
+     17.737
+    ],
+    [
+     "leeren",
+     17.803,
+     18.003
+    ],
+    [
+     "Basketball",
+     18.07,
+     18.537
+    ],
+    [
+     "hinter",
+     18.603,
+     18.803
+    ],
+    [
+     "das",
+     18.87,
+     18.937
+    ],
+    [
+     "Blech",
+     19.003,
+     19.203
+    ],
+    [
+     "und",
+     19.47,
+     19.603
+    ],
+    [
+     "pumpt",
+     19.67,
+     19.87
+    ],
+    [
+     "ihn",
+     19.937,
+     20.003
+    ],
+    [
+     "auf,",
+     20.07,
+     20.47
+    ],
+    [
+     "bis",
+     20.537,
+     20.603
+    ],
+    [
+     "die",
+     20.67,
+     20.737
+    ],
+    [
+     "Delle",
+     20.803,
+     21.003
+    ],
+    [
+     "wieder",
+     21.07,
+     21.203
+    ],
+    [
+     "rausploppt.",
+     21.27,
+     22.003
+    ]
+   ],
+   "highlight": [
+    "Delle",
+    "neu",
+    "Tricks.",
+    "Saugnapf",
+    "Form.",
+    "Plättchen",
+    "kräftig...",
+    "glatt.",
+    "tiefen",
+    "Basketball",
+    "rausploppt."
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "time": 0.1,
+   "sound": "iphone_ping",
+   "gain": 1.3
+  },
+  {
+   "time": 3.24,
+   "sound": "swish_soft",
+   "gain": 0.4
+  },
+  {
+   "time": 5.4,
+   "sound": "swoosh_air",
+   "gain": 0.4
+  },
+  {
+   "time": 10.0,
+   "sound": "swipe",
+   "gain": 0.4
+  },
+  {
+   "time": 13.4,
+   "sound": "knock",
+   "gain": 0.7
+  },
+  {
+   "time": 15.37,
+   "sound": "whoosh_fast",
+   "gain": 0.4
+  },
+  {
+   "time": 15.4,
+   "sound": "bloop",
+   "gain": 0.9
+  },
+  {
+   "time": 19.4,
+   "sound": "zoom_hit",
+   "gain": 0.8
+  },
+  {
+   "time": 19.45,
+   "sound": "sparkle",
+   "gain": 0.7
+  }
+ ],
+ "overlays": [
+  {
+   "style": "circle_yellow",
+   "start": 0.1,
+   "end": 2.2,
+   "x": 640,
+   "y": 740,
+   "size": 470,
+   "follow": false
+  },
+  {
+   "style": "emoji",
+   "char": "🏀",
+   "start": 15.4,
+   "end": 19.3,
+   "x": 880,
+   "y": 330,
+   "size": 190
+  },
+  {
+   "style": "emoji",
+   "char": "🤯",
+   "start": 19.4,
+   "end": 22.5,
+   "x": 180,
+   "y": 330,
+   "size": 190
+  }
+ ],
+ "zooms": [],
+ "tail": 0.595,
+ "music": {
+  "path": "music.mp3",
+  "start": 17.0,
+  "gain_db": -20,
+  "fade_in": 0.2,
+  "fade_out": 0.8,
+  "duck_threshold": 0.02,
+  "duck_ratio": 3
+ }
+}
