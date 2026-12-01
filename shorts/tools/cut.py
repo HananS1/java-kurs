@@ -42,6 +42,8 @@ def main(path):
             # Zeitlupe/Zeitraffer: aus der Quelle (am besten 60 fps) d*speed Sekunden nehmen und strecken
             base = (f"[0:v]trim=start={s['src']}:duration={nfr / FPS * sp:.4f},setpts=(PTS-STARTPTS)/{sp},"
                     f"fps={FPS},trim=end_frame={nfr},setpts=PTS-STARTPTS")
+        if s.get("hflip"):                         # spiegelverkehrt (eigener Look, weniger Duplikat-Erkennung)
+            base += ",hflip"
         if s.get("delogo"):
             lx, ly, lw, lh = s["delogo"]
             base += f",delogo=x={lx}:y={ly}:w={lw}:h={lh}"
