@@ -223,3 +223,4 @@ Analysiert aus dem Referenzvideo „Das Letzte schockiert alle Deutschen“ (24,
 - **Untertitel IMMER exakt zur Stimme:** nach jeder Stimme sofort `creative_transcribe_audio` mit `connect_from` = TTS-Node (kostet 0 Credits) → echte Wortzeiten. tools/align.py (geschätzte Zeiten) NICHT mehr benutzen. Danach prüfen, dass sich Stimm-Blöcke nicht überlappen.
 - **Clip-Empfehlung nur nach Kopie-Check:** vor jedem Vorschlag auf DE + EN nach dem Clip suchen. Deutsche Version vorhanden oder viele Reuploads → NICHT empfehlen (Wasserfall/TILT liefen deshalb bei 0). Auch bei Clips vom Nutzer vorher prüfen und warnen.
 - **Gespiegelt (hflip) als Standard** für fremde Clips (Shot-Option `"hflip": true` in cut.py). **Hook-Markierung abwechseln**: Kreis, Pfeil, Emoji – nicht immer Pfeil.
+- **Videobeschreibung: etwas länger** – 3–4 kurze, emotionale Sätze (Hook + was passiert + Neugier/Frage), weiterhin ohne Hashtags und ohne Quellenangabe.
