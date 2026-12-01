@@ -1,0 +1,576 @@
+{
+ "clip": "clip_fx.mp4",
+ "clip_audio": 0.0,
+ "voice": "voice.wav",
+ "out": "video23_baumpickel.mp4",
+ "caption_mode": "chunk",
+ "font": "MontserratXB",
+ "font_size": 92,
+ "caption_y": 1362,
+ "max_words": 2,
+ "actions": [
+  {
+   "start": 9.25,
+   "end": 10.85,
+   "text": "Kanadabalsam",
+   "y": 330
+  }
+ ],
+ "sfx_lib": "/home/user/java-kurs/shorts/sfx_lib",
+ "sfx_gain": 0.65,
+ "captions": [
+  {
+   "text": "Wenn du dich jemals im Wald verläufst, können diese Pickel an einem Baum dein Leben retten.",
+   "start": 0.0,
+   "end": 4.3,
+   "words": [
+    [
+     "Wenn",
+     0.0,
+     0.133
+    ],
+    [
+     "du",
+     0.167,
+     0.2
+    ],
+    [
+     "dich",
+     0.267,
+     0.4
+    ],
+    [
+     "jemals",
+     0.5,
+     0.733
+    ],
+    [
+     "im",
+     0.8,
+     0.867
+    ],
+    [
+     "Wald",
+     0.933,
+     1.067
+    ],
+    [
+     "verläufst,",
+     1.133,
+     1.733
+    ],
+    [
+     "können",
+     1.767,
+     2.0
+    ],
+    [
+     "diese",
+     2.033,
+     2.267
+    ],
+    [
+     "Pickel",
+     2.4,
+     2.6
+    ],
+    [
+     "an",
+     2.667,
+     2.733
+    ],
+    [
+     "einem",
+     2.8,
+     2.933
+    ],
+    [
+     "Baum",
+     3.0,
+     3.2
+    ],
+    [
+     "dein",
+     3.267,
+     3.467
+    ],
+    [
+     "Leben",
+     3.533,
+     3.733
+    ],
+    [
+     "retten.",
+     3.8,
+     4.3
+    ]
+   ],
+   "highlight": [
+    "Wald",
+    "Pickel",
+    "Leben",
+    "Balsamtanne.",
+    "goldenes",
+    "Harz",
+    "Kanadabalsam.",
+    "Keime",
+    "Wunden",
+    "Pflaster.",
+    "Beste:",
+    "Zunder.",
+    "Feuer",
+    "sofort."
+   ]
+  },
+  {
+   "text": "Das ist eine Balsamtanne.",
+   "start": 4.533,
+   "end": 6.067,
+   "words": [
+    [
+     "Das",
+     4.533,
+     4.733
+    ],
+    [
+     "ist",
+     4.8,
+     4.933
+    ],
+    [
+     "eine",
+     5.0,
+     5.133
+    ],
+    [
+     "Balsamtanne.",
+     5.2,
+     6.067
+    ]
+   ],
+   "highlight": [
+    "Wald",
+    "Pickel",
+    "Leben",
+    "Balsamtanne.",
+    "goldenes",
+    "Harz",
+    "Kanadabalsam.",
+    "Keime",
+    "Wunden",
+    "Pflaster.",
+    "Beste:",
+    "Zunder.",
+    "Feuer",
+    "sofort."
+   ]
+  },
+  {
+   "text": "Drückst du auf so eine Beule, spritzt goldenes Harz heraus.",
+   "start": 6.283,
+   "end": 9.083,
+   "words": [
+    [
+     "Drückst",
+     6.283,
+     6.483
+    ],
+    [
+     "du",
+     6.55,
+     6.617
+    ],
+    [
+     "auf",
+     6.683,
+     6.75
+    ],
+    [
+     "so",
+     6.817,
+     6.883
+    ],
+    [
+     "eine",
+     6.928,
+     7.017
+    ],
+    [
+     "Beule,",
+     7.083,
+     7.483
+    ],
+    [
+     "spritzt",
+     7.55,
+     7.883
+    ],
+    [
+     "goldenes",
+     7.983,
+     8.283
+    ],
+    [
+     "Harz",
+     8.35,
+     8.55
+    ],
+    [
+     "heraus.",
+     8.617,
+     9.083
+    ]
+   ],
+   "highlight": [
+    "Wald",
+    "Pickel",
+    "Leben",
+    "Balsamtanne.",
+    "goldenes",
+    "Harz",
+    "Kanadabalsam.",
+    "Keime",
+    "Wunden",
+    "Pflaster.",
+    "Beste:",
+    "Zunder.",
+    "Feuer",
+    "sofort."
+   ]
+  },
+  {
+   "text": "Man nennt es Kanadabalsam.",
+   "start": 9.263,
+   "end": 10.763,
+   "words": [
+    [
+     "Man",
+     9.263,
+     9.33
+    ],
+    [
+     "nennt",
+     9.397,
+     9.53
+    ],
+    [
+     "es",
+     9.597,
+     9.663
+    ],
+    [
+     "Kanadabalsam.",
+     9.797,
+     10.763
+    ]
+   ],
+   "highlight": [
+    "Wald",
+    "Pickel",
+    "Leben",
+    "Balsamtanne.",
+    "goldenes",
+    "Harz",
+    "Kanadabalsam.",
+    "Keime",
+    "Wunden",
+    "Pflaster.",
+    "Beste:",
+    "Zunder.",
+    "Feuer",
+    "sofort."
+   ]
+  },
+  {
+   "text": "Es tötet Keime und verschließt kleine Wunden wie ein natürliches Pflaster.",
+   "start": 10.943,
+   "end": 14.477,
+   "words": [
+    [
+     "Es",
+     10.943,
+     11.01
+    ],
+    [
+     "tötet",
+     11.077,
+     11.343
+    ],
+    [
+     "Keime",
+     11.41,
+     11.743
+    ],
+    [
+     "und",
+     11.81,
+     11.943
+    ],
+    [
+     "verschließt",
+     12.043,
+     12.41
+    ],
+    [
+     "kleine",
+     12.477,
+     12.677
+    ],
+    [
+     "Wunden",
+     12.743,
+     13.01
+    ],
+    [
+     "wie",
+     13.077,
+     13.21
+    ],
+    [
+     "ein",
+     13.277,
+     13.343
+    ],
+    [
+     "natürliches",
+     13.443,
+     13.877
+    ],
+    [
+     "Pflaster.",
+     13.943,
+     14.477
+    ]
+   ],
+   "highlight": [
+    "Wald",
+    "Pickel",
+    "Leben",
+    "Balsamtanne.",
+    "goldenes",
+    "Harz",
+    "Kanadabalsam.",
+    "Keime",
+    "Wunden",
+    "Pflaster.",
+    "Beste:",
+    "Zunder.",
+    "Feuer",
+    "sofort."
+   ]
+  },
+  {
+   "text": "Und das Beste: Das Harz brennt wie Zunder.",
+   "start": 14.653,
+   "end": 17.153,
+   "words": [
+    [
+     "Und",
+     14.653,
+     14.72
+    ],
+    [
+     "das",
+     14.787,
+     14.853
+    ],
+    [
+     "Beste:",
+     14.92,
+     15.353
+    ],
+    [
+     "Das",
+     15.52,
+     15.653
+    ],
+    [
+     "Harz",
+     15.72,
+     15.987
+    ],
+    [
+     "brennt",
+     16.12,
+     16.387
+    ],
+    [
+     "wie",
+     16.453,
+     16.52
+    ],
+    [
+     "Zunder.",
+     16.653,
+     17.153
+    ]
+   ],
+   "highlight": [
+    "Wald",
+    "Pickel",
+    "Leben",
+    "Balsamtanne.",
+    "goldenes",
+    "Harz",
+    "Kanadabalsam.",
+    "Keime",
+    "Wunden",
+    "Pflaster.",
+    "Beste:",
+    "Zunder.",
+    "Feuer",
+    "sofort."
+   ]
+  },
+  {
+   "text": "Ein paar Tropfen... und dein Feuer brennt sofort.",
+   "start": 17.333,
+   "end": 20.067,
+   "words": [
+    [
+     "Ein",
+     17.333,
+     17.4
+    ],
+    [
+     "paar",
+     17.467,
+     17.567
+    ],
+    [
+     "Tropfen...",
+     17.6,
+     18.333
+    ],
+    [
+     "und",
+     18.4,
+     18.467
+    ],
+    [
+     "dein",
+     18.5,
+     18.6
+    ],
+    [
+     "Feuer",
+     18.733,
+     18.933
+    ],
+    [
+     "brennt",
+     19.067,
+     19.333
+    ],
+    [
+     "sofort.",
+     19.433,
+     20.067
+    ]
+   ],
+   "highlight": [
+    "Wald",
+    "Pickel",
+    "Leben",
+    "Balsamtanne.",
+    "goldenes",
+    "Harz",
+    "Kanadabalsam.",
+    "Keime",
+    "Wunden",
+    "Pflaster.",
+    "Beste:",
+    "Zunder.",
+    "Feuer",
+    "sofort."
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "time": 0.1,
+   "sound": "iphone_ping",
+   "gain": 1.3
+  },
+  {
+   "time": 4.23,
+   "sound": "swish_soft",
+   "gain": 0.4
+  },
+  {
+   "time": 6.25,
+   "sound": "swoosh_air",
+   "gain": 0.4
+  },
+  {
+   "time": 9.25,
+   "sound": "bloop",
+   "gain": 0.9
+  },
+  {
+   "time": 9.23,
+   "sound": "swipe",
+   "gain": 0.4
+  },
+  {
+   "time": 10.95,
+   "sound": "blub",
+   "gain": 0.8
+  },
+  {
+   "time": 14.62,
+   "sound": "whoosh_fast",
+   "gain": 0.4
+  },
+  {
+   "time": 17.3,
+   "sound": "zoom_hit",
+   "gain": 0.8
+  },
+  {
+   "time": 17.35,
+   "sound": "sparkle",
+   "gain": 0.7
+  }
+ ],
+ "overlays": [
+  {
+   "style": "circle_red",
+   "start": 0.1,
+   "end": 2.0,
+   "x": 470,
+   "y": 1070,
+   "size": 300,
+   "follow": false
+  },
+  {
+   "style": "emoji",
+   "char": "🩹",
+   "start": 10.95,
+   "end": 14.5,
+   "x": 180,
+   "y": 330,
+   "size": 180
+  },
+  {
+   "style": "emoji",
+   "char": "🔥",
+   "start": 17.35,
+   "end": 20.5,
+   "x": 180,
+   "y": 330,
+   "size": 190
+  }
+ ],
+ "zooms": [],
+ "tail": 0.48,
+ "music": {
+  "path": "music.mp3",
+  "start": 17.0,
+  "gain_db": -20,
+  "fade_in": 0.2,
+  "fade_out": 0.8,
+  "duck_threshold": 0.02,
+  "duck_ratio": 3
+ }
+}
