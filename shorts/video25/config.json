@@ -1,0 +1,716 @@
+{
+ "clip": "clip_fx.mp4",
+ "clip_audio": 0.0,
+ "voice": "voice.wav",
+ "out": "video25_gold.mp4",
+ "caption_mode": "chunk",
+ "font": "MontserratXB",
+ "font_size": 92,
+ "caption_y": 968,
+ "max_words": 2,
+ "actions": [
+  {
+   "start": 23.6,
+   "end": 25.85,
+   "text": "Gold",
+   "y": 330
+  }
+ ],
+ "sfx_lib": "/home/user/java-kurs/shorts/sfx_lib",
+ "sfx_gain": 0.65,
+ "captions": [
+  {
+   "text": "Dieser Mann gräbt in ganz normalem Lehm am Fluss... und findet einen Schatz.",
+   "start": 0.03,
+   "end": 4.254,
+   "words": [
+    [
+     "Dieser",
+     0.03,
+     0.286
+    ],
+    [
+     "Mann",
+     0.35,
+     0.542
+    ],
+    [
+     "gräbt",
+     0.606,
+     0.862
+    ],
+    [
+     "in",
+     0.958,
+     1.054
+    ],
+    [
+     "ganz",
+     1.14,
+     1.31
+    ],
+    [
+     "normalem",
+     1.406,
+     1.694
+    ],
+    [
+     "Lehm",
+     1.758,
+     2.014
+    ],
+    [
+     "am",
+     2.078,
+     2.142
+    ],
+    [
+     "Fluss...",
+     2.206,
+     2.91
+    ],
+    [
+     "und",
+     2.974,
+     3.038
+    ],
+    [
+     "findet",
+     3.166,
+     3.486
+    ],
+    [
+     "einen",
+     3.518,
+     3.742
+    ],
+    [
+     "Schatz.",
+     3.87,
+     4.254
+    ]
+   ],
+   "highlight": [
+    "Lehm",
+    "Schatz.",
+    "riesigen",
+    "Klumpen",
+    "nichts",
+    "vorbeilaufen.",
+    "Pfanne",
+    "weggespült.",
+    "Gold",
+    "schwerer",
+    "liegen,",
+    "klar",
+    "Goldflocken."
+   ]
+  },
+  {
+   "text": "Er holt einen riesigen Klumpen Lehm heraus.",
+   "start": 4.482,
+   "end": 6.594,
+   "words": [
+    [
+     "Er",
+     4.482,
+     4.546
+    ],
+    [
+     "holt",
+     4.61,
+     4.738
+    ],
+    [
+     "einen",
+     4.802,
+     4.994
+    ],
+    [
+     "riesigen",
+     5.058,
+     5.442
+    ],
+    [
+     "Klumpen",
+     5.474,
+     5.762
+    ],
+    [
+     "Lehm",
+     5.826,
+     6.018
+    ],
+    [
+     "heraus.",
+     6.082,
+     6.594
+    ]
+   ],
+   "highlight": [
+    "Lehm",
+    "Schatz.",
+    "riesigen",
+    "Klumpen",
+    "nichts",
+    "vorbeilaufen.",
+    "Pfanne",
+    "weggespült.",
+    "Gold",
+    "schwerer",
+    "liegen,",
+    "klar",
+    "Goldflocken."
+   ]
+  },
+  {
+   "text": "Sieht nach gar nichts aus, die meisten würden einfach daran vorbeilaufen.",
+   "start": 6.802,
+   "end": 9.81,
+   "words": [
+    [
+     "Sieht",
+     6.802,
+     6.93
+    ],
+    [
+     "nach",
+     6.962,
+     7.058
+    ],
+    [
+     "gar",
+     7.122,
+     7.25
+    ],
+    [
+     "nichts",
+     7.292,
+     7.442
+    ],
+    [
+     "aus,",
+     7.538,
+     7.89
+    ],
+    [
+     "die",
+     7.922,
+     7.954
+    ],
+    [
+     "meisten",
+     8.018,
+     8.274
+    ],
+    [
+     "würden",
+     8.296,
+     8.466
+    ],
+    [
+     "einfach",
+     8.498,
+     8.722
+    ],
+    [
+     "daran",
+     8.786,
+     8.914
+    ],
+    [
+     "vorbeilaufen.",
+     8.978,
+     9.81
+    ]
+   ],
+   "highlight": [
+    "Lehm",
+    "Schatz.",
+    "riesigen",
+    "Klumpen",
+    "nichts",
+    "vorbeilaufen.",
+    "Pfanne",
+    "weggespült.",
+    "Gold",
+    "schwerer",
+    "liegen,",
+    "klar",
+    "Goldflocken."
+   ]
+  },
+  {
+   "text": "Dann knetet er ihn in seiner Pfanne mit Wasser durch, und der Schlamm wird Stück für Stück weggespült.",
+   "start": 10.002,
+   "end": 14.546,
+   "words": [
+    [
+     "Dann",
+     10.002,
+     10.194
+    ],
+    [
+     "knetet",
+     10.258,
+     10.642
+    ],
+    [
+     "er",
+     10.706,
+     10.77
+    ],
+    [
+     "ihn",
+     10.834,
+     10.962
+    ],
+    [
+     "in",
+     10.994,
+     11.026
+    ],
+    [
+     "seiner",
+     11.09,
+     11.218
+    ],
+    [
+     "Pfanne",
+     11.346,
+     11.538
+    ],
+    [
+     "mit",
+     11.602,
+     11.666
+    ],
+    [
+     "Wasser",
+     11.73,
+     11.986
+    ],
+    [
+     "durch,",
+     12.05,
+     12.562
+    ],
+    [
+     "und",
+     12.626,
+     12.69
+    ],
+    [
+     "der",
+     12.722,
+     12.754
+    ],
+    [
+     "Schlamm",
+     12.818,
+     13.074
+    ],
+    [
+     "wird",
+     13.106,
+     13.266
+    ],
+    [
+     "Stück",
+     13.33,
+     13.522
+    ],
+    [
+     "für",
+     13.586,
+     13.65
+    ],
+    [
+     "Stück",
+     13.714,
+     13.906
+    ],
+    [
+     "weggespült.",
+     14.002,
+     14.546
+    ]
+   ],
+   "highlight": [
+    "Lehm",
+    "Schatz.",
+    "riesigen",
+    "Klumpen",
+    "nichts",
+    "vorbeilaufen.",
+    "Pfanne",
+    "weggespült.",
+    "Gold",
+    "schwerer",
+    "liegen,",
+    "klar",
+    "Goldflocken."
+   ]
+  },
+  {
+   "text": "Gold ist viel schwerer als Schlamm.",
+   "start": 14.752,
+   "end": 16.16,
+   "words": [
+    [
+     "Gold",
+     14.752,
+     15.008
+    ],
+    [
+     "ist",
+     15.072,
+     15.2
+    ],
+    [
+     "viel",
+     15.232,
+     15.392
+    ],
+    [
+     "schwerer",
+     15.456,
+     15.712
+    ],
+    [
+     "als",
+     15.776,
+     15.84
+    ],
+    [
+     "Schlamm.",
+     15.904,
+     16.16
+    ]
+   ],
+   "highlight": [
+    "Lehm",
+    "Schatz.",
+    "riesigen",
+    "Klumpen",
+    "nichts",
+    "vorbeilaufen.",
+    "Pfanne",
+    "weggespült.",
+    "Gold",
+    "schwerer",
+    "liegen,",
+    "klar",
+    "Goldflocken."
+   ]
+  },
+  {
+   "text": "Es bleibt also liegen, während der Rest davonschwimmt.",
+   "start": 16.48,
+   "end": 18.784,
+   "words": [
+    [
+     "Es",
+     16.48,
+     16.544
+    ],
+    [
+     "bleibt",
+     16.608,
+     16.8
+    ],
+    [
+     "also",
+     16.896,
+     16.992
+    ],
+    [
+     "liegen,",
+     17.056,
+     17.504
+    ],
+    [
+     "während",
+     17.546,
+     17.696
+    ],
+    [
+     "der",
+     17.76,
+     17.824
+    ],
+    [
+     "Rest",
+     17.952,
+     18.08
+    ],
+    [
+     "davonschwimmt.",
+     18.144,
+     18.784
+    ]
+   ],
+   "highlight": [
+    "Lehm",
+    "Schatz.",
+    "riesigen",
+    "Klumpen",
+    "nichts",
+    "vorbeilaufen.",
+    "Pfanne",
+    "weggespült.",
+    "Gold",
+    "schwerer",
+    "liegen,",
+    "klar",
+    "Goldflocken."
+   ]
+  },
+  {
+   "text": "Er macht so lange weiter, bis das Wasser klar ist...",
+   "start": 18.982,
+   "end": 21.67,
+   "words": [
+    [
+     "Er",
+     18.982,
+     19.046
+    ],
+    [
+     "macht",
+     19.11,
+     19.302
+    ],
+    [
+     "so",
+     19.366,
+     19.43
+    ],
+    [
+     "lange",
+     19.494,
+     19.622
+    ],
+    [
+     "weiter,",
+     19.686,
+     20.198
+    ],
+    [
+     "bis",
+     20.294,
+     20.39
+    ],
+    [
+     "das",
+     20.454,
+     20.518
+    ],
+    [
+     "Wasser",
+     20.582,
+     20.838
+    ],
+    [
+     "klar",
+     20.902,
+     21.094
+    ],
+    [
+     "ist...",
+     21.222,
+     21.67
+    ]
+   ],
+   "highlight": [
+    "Lehm",
+    "Schatz.",
+    "riesigen",
+    "Klumpen",
+    "nichts",
+    "vorbeilaufen.",
+    "Pfanne",
+    "weggespült.",
+    "Gold",
+    "schwerer",
+    "liegen,",
+    "klar",
+    "Goldflocken."
+   ]
+  },
+  {
+   "text": "und übrig bleibt eine Pfanne voller Goldflocken.",
+   "start": 21.872,
+   "end": 24.56,
+   "words": [
+    [
+     "und",
+     21.872,
+     21.936
+    ],
+    [
+     "übrig",
+     22.0,
+     22.32
+    ],
+    [
+     "bleibt",
+     22.576,
+     22.768
+    ],
+    [
+     "eine",
+     22.8,
+     22.96
+    ],
+    [
+     "Pfanne",
+     23.024,
+     23.344
+    ],
+    [
+     "voller",
+     23.472,
+     23.728
+    ],
+    [
+     "Goldflocken.",
+     23.792,
+     24.56
+    ]
+   ],
+   "highlight": [
+    "Lehm",
+    "Schatz.",
+    "riesigen",
+    "Klumpen",
+    "nichts",
+    "vorbeilaufen.",
+    "Pfanne",
+    "weggespült.",
+    "Gold",
+    "schwerer",
+    "liegen,",
+    "klar",
+    "Goldflocken."
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "time": 0.1,
+   "sound": "iphone_ping",
+   "gain": 1.3
+  },
+  {
+   "time": 4.42,
+   "sound": "swish_soft",
+   "gain": 0.4
+  },
+  {
+   "time": 6.74,
+   "sound": "swoosh_air",
+   "gain": 0.4
+  },
+  {
+   "time": 6.8,
+   "sound": "blub",
+   "gain": 0.8
+  },
+  {
+   "time": 9.94,
+   "sound": "swipe",
+   "gain": 0.4
+  },
+  {
+   "time": 14.69,
+   "sound": "whoosh_fast",
+   "gain": 0.4
+  },
+  {
+   "time": 18.92,
+   "sound": "swish_soft",
+   "gain": 0.4
+  },
+  {
+   "time": 21.81,
+   "sound": "zip",
+   "gain": 0.4
+  },
+  {
+   "time": 23.6,
+   "sound": "zoom_hit",
+   "gain": 0.8
+  },
+  {
+   "time": 23.65,
+   "sound": "sparkle",
+   "gain": 0.9
+  }
+ ],
+ "overlays": [
+  {
+   "style": "arrow_green",
+   "start": 0.1,
+   "end": 1.6,
+   "x": 600,
+   "y": 1120,
+   "angle": 180,
+   "size": 190,
+   "keys": [
+    [
+     0.1,
+     600,
+     1120,
+     1.0
+    ],
+    [
+     0.8,
+     800,
+     1080,
+     1.0
+    ],
+    [
+     1.6,
+     720,
+     1110,
+     1.0
+    ]
+   ],
+   "track": [
+    600,
+    1120,
+    150
+   ]
+  },
+  {
+   "style": "emoji",
+   "char": "🤔",
+   "start": 6.77,
+   "end": 9.9,
+   "x": 880,
+   "y": 330,
+   "size": 180
+  },
+  {
+   "style": "emoji",
+   "char": "🤑",
+   "start": 23.6,
+   "end": 25.85,
+   "x": 180,
+   "y": 330,
+   "size": 190
+  }
+ ],
+ "zooms": [],
+ "tail": 1.316,
+ "music": {
+  "path": "music.mp3",
+  "start": 17.0,
+  "gain_db": -20,
+  "fade_in": 0.2,
+  "fade_out": 0.8,
+  "duck_threshold": 0.02,
+  "duck_ratio": 3
+ }
+}

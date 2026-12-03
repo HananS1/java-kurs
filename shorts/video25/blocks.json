@@ -1,0 +1,52 @@
+[
+ {
+  "first": "Dieser",
+  "at": 0.03,
+  "lines": [
+   "Dieser Mann gräbt in ganz normalem Lehm am Fluss... und findet einen Schatz."
+  ]
+ },
+ {
+  "first": "Er",
+  "at": 4.45,
+  "lines": [
+   "Er holt einen riesigen Klumpen Lehm heraus."
+  ]
+ },
+ {
+  "first": "Sieht",
+  "at": 6.77,
+  "lines": [
+   "Sieht nach gar nichts aus, die meisten würden einfach daran vorbeilaufen."
+  ]
+ },
+ {
+  "first": "Dann",
+  "at": 9.97,
+  "lines": [
+   "Dann knetet er ihn in seiner Pfanne mit Wasser durch, und der Schlamm wird Stück für Stück weggespült."
+  ]
+ },
+ {
+  "first": "Gold",
+  "at": 14.72,
+  "lines": [
+   "Gold ist viel schwerer als Schlamm.",
+   "Es bleibt also liegen, während der Rest davonschwimmt."
+  ]
+ },
+ {
+  "first": "Er",
+  "at": 18.95,
+  "lines": [
+   "Er macht so lange weiter, bis das Wasser klar ist..."
+  ]
+ },
+ {
+  "first": "und",
+  "at": 21.84,
+  "lines": [
+   "und übrig bleibt eine Pfanne voller Goldflocken."
+  ]
+ }
+]
