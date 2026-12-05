@@ -227,3 +227,4 @@ Analysiert aus dem Referenzvideo „Das Letzte schockiert alle Deutschen“ (24,
 - **Satz-TEILE auf Ereignisse legen:** Ereignisse im Original Bild für Bild (0,4 s) messen (z.B. „zieht“ = Moment des Ziehens, „rausploppt“ = Moment des Ploppens), Sätze in Teile splitten und jeden Teil genau dort starten; Video an diesen Stellen ggf. verlangsamen statt Stimme vorlaufen lassen. Blöcke dürfen sich NIE überlappen.
 - **Wortzeiten:** `creative_get_flow_run_status` liefert bei fertiger Stimme schon `words` mit Zeiten → KEINE extra Transkription nötig (Transkription an noch laufender Stimme kostete 165 Credits).
 - Musik-Bibliothek: yung kai – blue (video26/music_blue.mp3), ab 4 s, ruhig/emotional/rührend.
+- **Pfeil-Stil „arrow_swing“ (Nutzer-Favorit, wie Konkurrenz):** roter Block-Pfeil mit schwarzem Rand, schwingt im Bogen auf das Ziel (angle_from → angle, Drehung um die Spitze), wippt, fährt am Ende zurück + blendet aus. Für Hook-Pfeile bevorzugen.

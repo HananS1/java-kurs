@@ -112,6 +112,28 @@ def block_arrow_frame(style, size, angle, f, n):
     d.polygon(pts, fill=col)
     return im.rotate(-angle, resample=Image.BICUBIC, center=(c, c))
 
+def swing_frame(o, size, f, n):
+    """Wie beim Konkurrenten: roter Block-Pfeil mit schwarzem Rand, schwingt im BOGEN auf das Ziel
+    (dreht sich um die Spitze von angle_from nach angle), wippt leicht, faehrt am Ende zurueck und blendet aus."""
+    angle = o.get("angle", 90); a0 = o.get("angle_from", angle + 55)
+    k = ease_out(min(f / 12, 1)); ang = a0 + (angle - a0) * k
+    S = int(size * 2.6); im = Image.new("RGBA", (S, S), (0, 0, 0, 0)); d = ImageDraw.Draw(im); c = S / 2
+    t = f / FPS
+    enter = (1 - ease_out(min(f / 8, 1))) * size * 0.9
+    exit_p = max(0, (f - (n - 8)) / 8)
+    back = enter + abs(math.sin(2 * math.pi * 1.8 * t)) * size * 0.07 * (f >= 12) + exit_p * size * 0.8
+    L = size; W = size * 0.2; head = size * 0.45
+    pts = [(0, 0), (-head, -head * 0.8), (-head, -W / 2), (-L, -W / 2), (-L, W / 2), (-head, W / 2), (-head, head * 0.8)]
+    pts = [(c + x - back, c + y) for x, y in pts]
+    ow = max(5, int(size * 0.05))
+    d.line(pts + [pts[0]], fill=BLACK, width=ow * 2, joint="curve")
+    for q in pts: d.ellipse([q[0] - ow, q[1] - ow, q[0] + ow, q[1] + ow], fill=BLACK)
+    d.polygon(pts, fill=COLORS["red"])
+    im = im.rotate(-ang, resample=Image.BICUBIC, center=(c, c))
+    if exit_p > 0:
+        a = im.split()[3].point(lambda v: int(v * (1 - exit_p))); im.putalpha(a)
+    return im
+
 def arrow_frame(style, size, angle, f, n):
     if style in ("arrow_block", "arrow_green"):
         return block_arrow_frame(style, size, angle, f, n)
@@ -176,7 +198,7 @@ def render(o, out_dir):
         elif o["style"].startswith("circle"):
             im = circle_frame(o["style"], size, f, n)
         else:
-            im = arrow_frame(o["style"], size, o.get("angle", 45), f, n)
+            im = swing_frame(o, size, f, n) if o["style"] == "arrow_swing" else arrow_frame(o["style"], size, o.get("angle", 45), f, n)
         im.save(os.path.join(out_dir, f"f{f + 1:04d}.png"))
     return im.size
 
@@ -196,7 +218,7 @@ def render_follow(o, path, out_dir, W=1080, H=1920):
             sp = circle_frame(style, s, f, len(path))
             px, py = cx, cy
         else:
-            sp = arrow_frame(style, size, o.get("angle", 45), f, len(path))
+            sp = swing_frame(o, size, f, len(path)) if style == "arrow_swing" else arrow_frame(style, size, o.get("angle", 45), f, len(path))
             px, py = cx + off[0] * sc, cy + off[1] * sc
         canvas.alpha_composite(sp, (int(px - sp.width / 2), int(py - sp.height / 2)))
         canvas.save(os.path.join(out_dir, f"f{f + 1:04d}.png"), compress_level=1)
