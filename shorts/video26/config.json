@@ -1,0 +1,651 @@
+{
+ "clip": "clip_fx.mp4",
+ "clip_audio": 0.0,
+ "voice": "voice.wav",
+ "out": "video26_babyfuesse.mp4",
+ "caption_mode": "chunk",
+ "font": "MontserratXB",
+ "font_size": 92,
+ "caption_y": 1560,
+ "max_words": 2,
+ "actions": [
+  {
+   "start": 24.0,
+   "end": 26.0,
+   "text": "Gerade",
+   "y": 330
+  }
+ ],
+ "sfx_lib": "/home/user/java-kurs/shorts/sfx_lib",
+ "sfx_gain": 0.65,
+ "captions": [
+  {
+   "text": "Dieses Baby kam mit verdrehten Füßen zur Welt.",
+   "start": 0.0,
+   "end": 2.618,
+   "words": [
+    [
+     "Dieses",
+     0.0,
+     0.364
+    ],
+    [
+     "Baby",
+     0.436,
+     0.727
+    ],
+    [
+     "kam",
+     0.8,
+     1.018
+    ],
+    [
+     "mit",
+     1.091,
+     1.164
+    ],
+    [
+     "verdrehten",
+     1.236,
+     1.673
+    ],
+    [
+     "Füßen",
+     1.818,
+     2.109
+    ],
+    [
+     "zur",
+     2.145,
+     2.255
+    ],
+    [
+     "Welt.",
+     2.327,
+     2.618
+    ]
+   ],
+   "highlight": [
+    "verdrehten",
+    "Füßen",
+    "Angst,",
+    "laufen",
+    "Arzt.",
+    "vorsichtig",
+    "Richtung.",
+    "Gips,",
+    "Position",
+    "Woche,",
+    "Gips.",
+    "ab...",
+    "gerade!"
+   ]
+  },
+  {
+   "text": "Seine Eltern hatten Angst, dass es niemals richtig laufen kann.",
+   "start": 2.786,
+   "end": 5.95,
+   "words": [
+    [
+     "Seine",
+     2.786,
+     3.005
+    ],
+    [
+     "Eltern",
+     3.077,
+     3.295
+    ],
+    [
+     "hatten",
+     3.332,
+     3.586
+    ],
+    [
+     "Angst,",
+     3.659,
+     4.023
+    ],
+    [
+     "dass",
+     4.071,
+     4.168
+    ],
+    [
+     "es",
+     4.241,
+     4.314
+    ],
+    [
+     "niemals",
+     4.386,
+     4.823
+    ],
+    [
+     "richtig",
+     4.895,
+     5.114
+    ],
+    [
+     "laufen",
+     5.186,
+     5.405
+    ],
+    [
+     "kann.",
+     5.477,
+     5.95
+    ]
+   ],
+   "highlight": [
+    "verdrehten",
+    "Füßen",
+    "Angst,",
+    "laufen",
+    "Arzt.",
+    "vorsichtig",
+    "Richtung.",
+    "Gips,",
+    "Position",
+    "Woche,",
+    "Gips.",
+    "ab...",
+    "gerade!"
+   ]
+  },
+  {
+   "text": "Doch dann kam dieser Arzt.",
+   "start": 6.086,
+   "end": 8.05,
+   "words": [
+    [
+     "Doch",
+     6.086,
+     6.232
+    ],
+    [
+     "dann",
+     6.305,
+     6.523
+    ],
+    [
+     "kam",
+     6.814,
+     7.032
+    ],
+    [
+     "dieser",
+     7.105,
+     7.395
+    ],
+    [
+     "Arzt.",
+     7.468,
+     8.05
+    ]
+   ],
+   "highlight": [
+    "verdrehten",
+    "Füßen",
+    "Angst,",
+    "laufen",
+    "Arzt.",
+    "vorsichtig",
+    "Richtung.",
+    "Gips,",
+    "Position",
+    "Woche,",
+    "Gips.",
+    "ab...",
+    "gerade!"
+   ]
+  },
+  {
+   "text": "Ganz vorsichtig dehnt er die kleinen Füße, Stück für Stück in die richtige Richtung.",
+   "start": 8.236,
+   "end": 13.218,
+   "words": [
+    [
+     "Ganz",
+     8.236,
+     8.527
+    ],
+    [
+     "vorsichtig",
+     8.673,
+     9.255
+    ],
+    [
+     "dehnt",
+     9.327,
+     9.545
+    ],
+    [
+     "er",
+     9.582,
+     9.618
+    ],
+    [
+     "die",
+     9.691,
+     9.764
+    ],
+    [
+     "kleinen",
+     9.836,
+     10.055
+    ],
+    [
+     "Füße,",
+     10.2,
+     10.927
+    ],
+    [
+     "Stück",
+     11.0,
+     11.291
+    ],
+    [
+     "für",
+     11.364,
+     11.509
+    ],
+    [
+     "Stück",
+     11.582,
+     11.873
+    ],
+    [
+     "in",
+     11.945,
+     12.018
+    ],
+    [
+     "die",
+     12.055,
+     12.091
+    ],
+    [
+     "richtige",
+     12.164,
+     12.527
+    ],
+    [
+     "Richtung.",
+     12.6,
+     13.218
+    ]
+   ],
+   "highlight": [
+    "verdrehten",
+    "Füßen",
+    "Angst,",
+    "laufen",
+    "Arzt.",
+    "vorsichtig",
+    "Richtung.",
+    "Gips,",
+    "Position",
+    "Woche,",
+    "Gips.",
+    "ab...",
+    "gerade!"
+   ]
+  },
+  {
+   "text": "Danach bekommt das Baby einen Gips, damit die Füße in der neuen Position bleiben.",
+   "start": 13.386,
+   "end": 17.459,
+   "words": [
+    [
+     "Danach",
+     13.386,
+     13.677
+    ],
+    [
+     "bekommt",
+     13.75,
+     14.041
+    ],
+    [
+     "das",
+     14.114,
+     14.186
+    ],
+    [
+     "Baby",
+     14.259,
+     14.477
+    ],
+    [
+     "einen",
+     14.514,
+     14.695
+    ],
+    [
+     "Gips,",
+     14.768,
+     15.277
+    ],
+    [
+     "damit",
+     15.35,
+     15.495
+    ],
+    [
+     "die",
+     15.532,
+     15.568
+    ],
+    [
+     "Füße",
+     15.714,
+     16.005
+    ],
+    [
+     "in",
+     16.041,
+     16.077
+    ],
+    [
+     "der",
+     16.15,
+     16.223
+    ],
+    [
+     "neuen",
+     16.295,
+     16.514
+    ],
+    [
+     "Position",
+     16.586,
+     17.023
+    ],
+    [
+     "bleiben.",
+     17.095,
+     17.459
+    ]
+   ],
+   "highlight": [
+    "verdrehten",
+    "Füßen",
+    "Angst,",
+    "laufen",
+    "Arzt.",
+    "vorsichtig",
+    "Richtung.",
+    "Gips,",
+    "Position",
+    "Woche,",
+    "Gips.",
+    "ab...",
+    "gerade!"
+   ]
+  },
+  {
+   "text": "Woche für Woche, Gips für Gips.",
+   "start": 17.636,
+   "end": 19.964,
+   "words": [
+    [
+     "Woche",
+     17.636,
+     17.927
+    ],
+    [
+     "für",
+     18.073,
+     18.145
+    ],
+    [
+     "Woche,",
+     18.218,
+     18.873
+    ],
+    [
+     "Gips",
+     18.945,
+     19.236
+    ],
+    [
+     "für",
+     19.382,
+     19.527
+    ],
+    [
+     "Gips.",
+     19.6,
+     19.964
+    ]
+   ],
+   "highlight": [
+    "verdrehten",
+    "Füßen",
+    "Angst,",
+    "laufen",
+    "Arzt.",
+    "vorsichtig",
+    "Richtung.",
+    "Gips,",
+    "Position",
+    "Woche,",
+    "Gips.",
+    "ab...",
+    "gerade!"
+   ]
+  },
+  {
+   "text": "Und dann kommt der Gips ab...",
+   "start": 20.736,
+   "end": 22.555,
+   "words": [
+    [
+     "Und",
+     20.736,
+     20.882
+    ],
+    [
+     "dann",
+     20.955,
+     21.173
+    ],
+    [
+     "kommt",
+     21.318,
+     21.464
+    ],
+    [
+     "der",
+     21.5,
+     21.536
+    ],
+    [
+     "Gips",
+     21.609,
+     21.827
+    ],
+    [
+     "ab...",
+     21.9,
+     22.555
+    ]
+   ],
+   "highlight": [
+    "verdrehten",
+    "Füßen",
+    "Angst,",
+    "laufen",
+    "Arzt.",
+    "vorsichtig",
+    "Richtung.",
+    "Gips,",
+    "Position",
+    "Woche,",
+    "Gips.",
+    "ab...",
+    "gerade!"
+   ]
+  },
+  {
+   "text": "und die Füße sind gerade!",
+   "start": 23.336,
+   "end": 24.936,
+   "words": [
+    [
+     "und",
+     23.336,
+     23.409
+    ],
+    [
+     "die",
+     23.482,
+     23.555
+    ],
+    [
+     "Füße",
+     23.7,
+     23.991
+    ],
+    [
+     "sind",
+     24.027,
+     24.209
+    ],
+    [
+     "gerade!",
+     24.318,
+     24.936
+    ]
+   ],
+   "highlight": [
+    "verdrehten",
+    "Füßen",
+    "Angst,",
+    "laufen",
+    "Arzt.",
+    "vorsichtig",
+    "Richtung.",
+    "Gips,",
+    "Position",
+    "Woche,",
+    "Gips.",
+    "ab...",
+    "gerade!"
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "time": 0.1,
+   "sound": "iphone_ping",
+   "gain": 1.1
+  },
+  {
+   "time": 2.75,
+   "sound": "swish_soft",
+   "gain": 0.3
+  },
+  {
+   "time": 2.8,
+   "sound": "blub",
+   "gain": 0.7
+  },
+  {
+   "time": 6.05,
+   "sound": "swoosh_air",
+   "gain": 0.3
+  },
+  {
+   "time": 8.2,
+   "sound": "swish_soft",
+   "gain": 0.3
+  },
+  {
+   "time": 13.35,
+   "sound": "swipe",
+   "gain": 0.3
+  },
+  {
+   "time": 17.6,
+   "sound": "swoosh_air",
+   "gain": 0.3
+  },
+  {
+   "time": 20.6,
+   "sound": "whoosh_fast",
+   "gain": 0.3
+  },
+  {
+   "time": 23.3,
+   "sound": "sparkle",
+   "gain": 0.8
+  },
+  {
+   "time": 24.0,
+   "sound": "ding_soft",
+   "gain": 0.6
+  }
+ ],
+ "overlays": [
+  {
+   "style": "circle_red",
+   "start": 0.1,
+   "end": 1.7,
+   "x": 850,
+   "y": 1110,
+   "size": 330,
+   "track_box": 180,
+   "keys": [
+    [
+     0.1,
+     850,
+     1110,
+     1.0
+    ],
+    [
+     0.8,
+     900,
+     1170,
+     1.0
+    ],
+    [
+     1.6,
+     940,
+     1160,
+     1.0
+    ]
+   ]
+  },
+  {
+   "style": "emoji",
+   "char": "🥺",
+   "start": 2.8,
+   "end": 6.0,
+   "x": 880,
+   "y": 330,
+   "size": 180
+  },
+  {
+   "style": "emoji",
+   "char": "❤️",
+   "start": 23.3,
+   "end": 26.0,
+   "x": 180,
+   "y": 330,
+   "size": 190
+  }
+ ],
+ "zooms": [],
+ "tail": 1.105,
+ "music": {
+  "path": "music.mp3",
+  "start": 4.0,
+  "gain_db": -18,
+  "fade_in": 0.4,
+  "fade_out": 1.0,
+  "duck_threshold": 0.02,
+  "duck_ratio": 3
+ }
+}
