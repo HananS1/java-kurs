@@ -26,3 +26,4 @@
 ## FINAL (render6 + audio8)
 - Safe-Zone für TikTok (Labels y≥44, nichts unten), Hook-Text 0–1,7 s, nahtloser Loop (Chili Start = Ende), Kamera-Wackeln + Bass-Schlag (ElevenLabs boom) bei Biss / Tor auf / Gehirn / Ausgang, Feuer-Atem + Ohren-Dampf, Funken beim Andocken, Vignette innen.
 - Ablauf: `python3 render6.py frames && python3 audio8.py ../audio/elevenlabs frames/events.json raw.wav` → loudnorm -15 LUFS → ffmpeg scale 1080x1920 neighbor.
+- `audio10.py` (aktuell, ASMR): Stereo, weiche 8-Bit-Töne (gestufte Dreieckswelle), jeder Ton = Akkordton der laufenden Musik (Am-Am-C-G) und auf das 16tel-Raster der Musik gesetzt; Kauen/Knuspern/Schlucken vorne, Musik unverändert (außen 85 %, innen 30 %), Pan links/rechts pro Ereignis.
