@@ -22,3 +22,7 @@
 - `render5.py frames` (nutzt render3/render4-Teile): Wiese/Biss → Zungen-Zellen (Capsaicin dockt an TRPV1) → Membran-Nahaufnahme (Tor auf, Ca2+/Na+) → Gehirn („über 43 °C“) → Wiese (Schwitzen, Tränen, Milch, Schlucken) → Körperkarte (Speiseröhre, Magen/Säure, Dünndarm → Blut → Leber, Dickdarm, Ausgang) → Zeitraffer 24 Std, Loop. Schreibt `events.json` (Ereignisse + Gebiete).
 - `audio7.py EL_DIR frames/events.json out.wav`: Clean-Musik (innen auf 32 % geduckt) + eigene Ebene je Gebiet (Mund: Herzschlag/Drone, Membran: Schimmer, Gehirn: Brummen/Knistern, Darm: Gluckern) + 8-Bit-Pieps für jede Bewegung (A-Moll-Pentatonik). ElevenLabs: Biss, Kauen, Zoom, Schlucken.
 - Quellen: Caterina 1997 (TRPV1); Nolden/Lenart/Hayes 2019 (Milch); Rollyson et al. 2014 (Aufnahme Magen/Dünndarm, Abbau Leber).
+
+## FINAL (render6 + audio8)
+- Safe-Zone für TikTok (Labels y≥44, nichts unten), Hook-Text 0–1,7 s, nahtloser Loop (Chili Start = Ende), Kamera-Wackeln + Bass-Schlag (ElevenLabs boom) bei Biss / Tor auf / Gehirn / Ausgang, Feuer-Atem + Ohren-Dampf, Funken beim Andocken, Vignette innen.
+- Ablauf: `python3 render6.py frames && python3 audio8.py ../audio/elevenlabs frames/events.json raw.wav` → loudnorm -15 LUFS → ffmpeg scale 1080x1920 neighbor.
