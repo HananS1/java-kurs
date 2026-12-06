@@ -1,0 +1,26 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Mont;font-weight:900;src:url(mont900.woff2)}
+@font-face{font-family:Mont;font-weight:800;src:url(mont800.woff2)}
+@font-face{font-family:Anton;src:url(anton.woff2)}
+@font-face{font-family:Cinzel;font-weight:900;src:url(cinzel900.woff2)}
+@font-face{font-family:Cinzel;font-weight:700;src:url(cinzel700.woff2)}
+html,body{margin:0;background:transparent}canvas{display:block}</style></head><body>
+<canvas id="c" width="1080" height="1920"></canvas><img id="img" src="profil_klein.png" style="display:none">
+<script>
+const W=1080,H=1920,C=document.getElementById('c'),X=C.getContext('2d');const ACC='#FF7A1A',GLOW='255,96,24';
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+const back=t=>{t=clamp(t,0,1);const c1=1.9,c3=c1+1;return 1+c3*Math.pow(t-1,3)+c1*Math.pow(t-1,2)};
+let T=null,CH=[];
+const KEY=/schicht|nacht|pestarzt|pest|freiwillig|1656|niemanden|kräuter|luft|klopft|fieber|stock|beulen|liste|totenwagen|zehntausend|kratzt|ratten|schützt|flöhen|ärmel/i;
+function setup(tm){T=tm;let cur=[];T.words.forEach(w=>{cur.push(w);const len=cur.map(c=>c.w).join(' ').length;if(/[.?!,:–]$/.test(w.w)||cur.length>=2||len>12){CH.push(cur);cur=[];}});if(cur.length)CH.push(cur);}
+function captions(t,y){
+  let ci=-1;for(let i=0;i<CH.length;i++)if(t>=CH[i][0].s-0.02)ci=i;if(ci<0)return;
+  const ch=CH[ci];const endT=(CH[ci+1]?Math.min(CH[ci+1][0].s,ch[ch.length-1].e+0.6):ch[ch.length-1].e+1.2);if(t>endT)return;
+  const pop=back((t-ch[0].s)/0.13);X.save();X.translate(W/2,y);X.scale(.7+.3*pop,.7+.3*pop);
+  X.font='900 84px Mont';const parts=ch.map(w=>w.w.toUpperCase());const ws=parts.map(p=>X.measureText(p).width);const sp=26;
+  const tot=ws.reduce((a,b)=>a+b,0)+sp*(parts.length-1);if(tot>W-90){const f=(W-90)/tot;X.scale(f,f);}let x=-tot/2;
+  parts.forEach((p,i)=>{const k=KEY.test(p);X.textAlign='left';X.lineJoin='round';X.strokeStyle='#000';X.lineWidth=14;X.save();X.shadowColor='rgba(0,0,0,.8)';X.shadowBlur=18;X.shadowOffsetY=6;X.strokeText(p,x,0);X.restore();
+    X.save();if(k){X.shadowColor=`rgba(${GLOW},.9)`;X.shadowBlur=24;}X.fillStyle=k?ACC:'#fff';X.fillText(p,x,0);X.restore();x+=ws[i]+sp;});
+  X.restore();}
+function render(t){X.clearRect(0,0,W,H);captions(t,1330);}
+</script></body></html>
