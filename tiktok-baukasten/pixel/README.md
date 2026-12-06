@@ -30,3 +30,4 @@
 - `audio11.py` (aktuell): wie audio10, aber weniger Bass (Kick/Bass leiser, Musik-Hochpass ab ~90–200 Hz, Herzschlag/Drones höher+leiser). Bassanteil 82 % → 38 %.
 - `branding/profil.py` → Profilbild.png (Pixel-Magen-Maskottchen mit Chili, 64x64 → 1024).
 - `render7.py` (aktuell): einfache Labels nach LEITLINIE.md + MERKE-Karte am Ende. Ton: mix aus audio11.
+- `audio12.py` (aktuell): wie audio11, aber OHNE Rauschen (keine Rausch-Teppiche, kein Knistern, Übergänge/Feuer als weiche Töne). Kanal-Inhaber mag kein Rauschen!

@@ -12,5 +12,5 @@ Leute sollen weiterschauen und dabei lernen – so einfach wie möglich, damit J
 4. **Jedes Video endet mit einer MERKE-Karte:** ein Satz, den man weitererzählen kann (Aha-Moment).
 5. **Weg des Essens zeigen:** Mund → Speiseröhre → Magen → Darm → Blut/Leber → Ausgang (mit Zeitraffer-Tags).
 6. **Fakten mit Quelle**, Unsicheres weglassen oder als "kann" formulieren. Keine Heilversprechen, keine Dosen.
-7. **ASMR nebenbei:** weiche, zur Musik gestimmte Pixel-Sounds im Takt; Essgeräusche vorne; Musik ohne viel Bass.
+7. **ASMR nebenbei (KEIN Rauschen!):** weiche, zur Musik gestimmte Pixel-Sounds im Takt; Essgeräusche vorne; Musik ohne viel Bass.
 8. Loop, Safe-Zone, Hook in den ersten 1,5 s (siehe render6/render7).
