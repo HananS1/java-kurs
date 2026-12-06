@@ -26,4 +26,5 @@ bin/
 .vscode/
 
 ### Mac OS ###
-.DS_Storevorschau_*.mp4
+.DS_Store
+vorschau_*.mp4
