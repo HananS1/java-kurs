@@ -17,3 +17,8 @@
 - `audio4.py EL_DIR events.json out.wav`: Sound pro Gebiet. Außen: helle, weiche Chiptune + Wind + Vögel. Zunge: nass/squishy. Innen: gedämpft (Herzschlag, tiefe Drone ~110 Hz, Musik tiefpassgefiltert), Drone steigt beim Brennen. SFX weich: Tropfen-„plip“, „bloop“, aufsteigende Pentatonik-„plings“ beim Einfangen, weiche Übergangs-Whooshes. ElevenLabs nur für Biss, Kauen, Zoom, Schlucken.
 - `audio5.py` (aktueller Stand): Gebiets-Sound aus audio4 + 8-Bit-Pieps (Rechteck) aus v3 für JEDE Bewegung (reinfallen, landen, andocken, rausfliegen, einfangen, Krümel, Nervenimpulse, Gefäß). Alle Töne in A-Moll-Pentatonik = passend zur Hintergrundmusik; innen leicht gedämpft (Tiefpass 2,6 kHz).
 - `audio6.py` (aktuell): Hintergrundmusik = Track aus Chili-8bit-Clean (audio3), innen auf ~32 % leiser + zweite Innen-Ebene (Herzschlag, Drone) daneben; Pixel-Sounds für jede Bewegung aus audio5, auf die Musik gestimmt.
+
+## Chili-Reise (38 s) – aktueller Stand
+- `render5.py frames` (nutzt render3/render4-Teile): Wiese/Biss → Zungen-Zellen (Capsaicin dockt an TRPV1) → Membran-Nahaufnahme (Tor auf, Ca2+/Na+) → Gehirn („über 43 °C“) → Wiese (Schwitzen, Tränen, Milch, Schlucken) → Körperkarte (Speiseröhre, Magen/Säure, Dünndarm → Blut → Leber, Dickdarm, Ausgang) → Zeitraffer 24 Std, Loop. Schreibt `events.json` (Ereignisse + Gebiete).
+- `audio7.py EL_DIR frames/events.json out.wav`: Clean-Musik (innen auf 32 % geduckt) + eigene Ebene je Gebiet (Mund: Herzschlag/Drone, Membran: Schimmer, Gehirn: Brummen/Knistern, Darm: Gluckern) + 8-Bit-Pieps für jede Bewegung (A-Moll-Pentatonik). ElevenLabs: Biss, Kauen, Zoom, Schlucken.
+- Quellen: Caterina 1997 (TRPV1); Nolden/Lenart/Hayes 2019 (Milch); Rollyson et al. 2014 (Aufnahme Magen/Dünndarm, Abbau Leber).
