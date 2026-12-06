@@ -17,7 +17,7 @@ def pos(t):
     if t>T1:d=t-T1;p=TARGET+math.sin(d*22)*math.exp(-d*9)*0.05
     return p
 voice=np.zeros(N);sfx=np.zeros(N);bed=np.zeros(N)
-v=ld('../../v2/aud/voice_v2.wav');v=v[:int(13.52*SR)];v[-int(0.04*SR):]*=np.linspace(1,0,int(0.04*SR));a,b=int(DER*SR),int((PEND+0.05)*SR)
+v=ld('../../v2/aud/voice_v2.wav');a,b=int(DER*SR),int((PEND+0.05)*SR)
 seg=v[a:b].copy();v[a:b]*=1.35
 tail=np.zeros(len(seg)+int(0.9*SR))
 for d,g in [(0.11,0.32),(0.23,0.2),(0.38,0.12),(0.55,0.06)]:
@@ -68,23 +68,19 @@ place(bed,ld('drone.wav'),c['graves'],0.25,0.5,1.0,maxlen=4)
 place(sfx,ld('hiss.wav'),c['whisper'],0.35,0.1,0.5,maxlen=1.8)
 place(sfx,ld('boom.wav'),c['eyes']+1.2,0.5,0,0.8,maxlen=1.6)
 place(sfx,ld('well.wav')[int(0.3*SR):],c['well']+0.15,1.0,0.02,0.4)
-place(sfx,ld('mob.wav'),c['mob']-0.3,0.9,0.6,0.6,maxlen=c['end']-c['mob']+0.3)
+place(sfx,ld('mob.wav'),c['mob']-0.3,0.9,0.6,0.6,maxlen=60-c['mob'])
 kn=ld('knock.wav')[int(3.76*SR):int(4.02*SR)]
 for k in range(4): place(sfx,kn,c['door']+0.15+k*0.7,1.4,0,0.08)
 place(bed,ld('drone.wav'),FLASH-0.1,0.22,0.3,1.0,maxlen=12)
 dr=ld('drone.wav')
 for t0 in range(12,50,10): place(bed,dr,FLASH-0.1+t0-0.5,0.18,0.5,0.5,maxlen=10.5)
-# end: spin 50.89 -> landing 53.03 on 'DU?'
-ES,ED,EN=50.89,2.14,10
-def pos2(t):
-    s=min(max((t-ES)/ED,0),1);return TARGET+(1-(1-s)**4)*EN
-place(sfx,wh,ES-0.1,0.4)
-clacks(pos2,ES,ES+ED+0.3,0.8)
-place(bed,ld('rail.wav'),ES,0.3,0.2,0.3,maxlen=ED)
-place(sfx,ld('hit.wav'),ES+ED,0.6,0,0.8,maxlen=1.2)
-place(sfx,ld('boom.wav'),ES+ED-0.6,0.55,0,1.2,maxlen=2.5)
-place(bed,ld('alarm.wav'),ES+ED,0.16,0.3,1.5,maxlen=60-ES-ED)
-place(bed,ld('hum.wav'),ES+ED,0.15,0.3,1.0,maxlen=60-ES-ED)
+# end: door bursts open (no carousel)
+B=c['end']+0.4
+place(sfx,ld('crack.wav'),B-0.05,0.9,0.01,0.3,maxlen=1.0)
+place(sfx,ld('hit.wav'),B,0.7,0,0.8,maxlen=1.2)
+place(sfx,ld('boom.wav'),B-0.7,0.55,0,1.2,maxlen=2.5)
+place(sfx,ld('creak.wav'),B+0.05,0.6,0.02,0.5,maxlen=1.2)
+place(bed,dr,B+1.0,0.25,1.0,2.0,maxlen=60-B-1.0)
 env=np.abs(voice);k=int(0.05*SR);env=np.convolve(env,np.ones(k)/k,'same')
 duck=np.where(env>0.02,0.5,1.0);k2=int(0.12*SR);duck=np.convolve(duck,np.ones(k2)/k2,'same')
 sfx*=0.72

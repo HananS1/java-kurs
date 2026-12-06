@@ -20,8 +20,7 @@ def pos(t):
 GAM=float(os.environ.get('GAM','1.0'))
 def src_of(f):
     if f<226: return os.path.join(HERE,'hook_tg','b_%04d.png'%f),pos
-    if f<1527: return os.path.join(HERE,'story_tg','b_%04d.png'%f),None
-    return os.path.join(HERE,'end_tg','b_%04d.png'%f),pos_end
+    return os.path.join(HERE,'story_tg','b_%04d.png'%f),None
 a,b=int(sys.argv[1]),int(sys.argv[2])
 rng=np.random.default_rng(a); miss=0
 for f in range(a,b):
@@ -39,7 +38,7 @@ for f in range(a,b):
             acc=np.zeros_like(x)
             for k in range(n): acc+=np.roll(x,k-n//2,axis=1)
             x=acc/n
-    if 226<=f<1527:
+    if 226<=f:
         m=float(x[::8,::8].mean()); g=0.70+0.30*clamp((m-35)/65,0,1)
         x=255*(x/255)**g
     x=x+rng.normal(0,3.2,x.shape[:2])[...,None]

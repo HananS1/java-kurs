@@ -17,13 +17,14 @@ def ws(i): return WT[i][1]
 CUTS = [('town', 15), ('cross', 17), ('digger', 21), ('hand', 26), ('church', 31), ('moon', 35), ('wheel', 36),
         ('doors', 39), ('lift', 46), ('cartup', 52), ('cemetery', 56), ('dig', 63), ('pit', 68), ('crosses', 70),
         ('graves', 75), ('tired', 78), ('whisper', 83), ('eyes', 87), ('well', 92), ('mob', 96), ('window', 106),
-        ('door', 114), ('end', 117)]
+        ('door', 114), ('burst', 117)]
 START = 7.52
 SHOTS = []
 for k, (n, wi) in enumerate(CUTS):
     SHOTS.append([n, START if k == 0 else ws(wi) - 0.12, None])
 for k in range(len(SHOTS) - 1): SHOTS[k][2] = SHOTS[k + 1][1]
-SHOTS[-1][2] = 60.0
+SHOTS[-1][2] = 54.6
+SHOTS.append(['final', 54.6, 60.0])
 def shot_at(t):
     for n, a, b in SHOTS:
         if a <= t < b: return n, a, b
@@ -397,7 +398,7 @@ def apply(t):
         show('church'); MOONL.data.energy = 0
         CAM.location = (CX + lerp(-1.5, -2.6, easeIO(u)), lerp(-4.8, -4.2, u), 3.6); look(CAM, (CX - 1.5, 6, .9)); cam.lens = 24
         S.view_settings.exposure = 0.7
-    elif name in ('cemetery', 'dig', 'pit', 'crosses', 'graves', 'tired', 'mob', 'window', 'door'):
+    elif name in ('cemetery', 'dig', 'pit', 'crosses', 'graves', 'tired', 'mob', 'window', 'door', 'burst', 'final'):
         show('cem'); DL.data.energy = 0; MOONL.data.energy = 3.0
         for o in [GDG, SHOVEL, CART2] + CLODS + [m[0] for m in MOB]: vis(o, False)
         for k_, (c, mo) in enumerate(CROSSES): vis(c, k_ < 40); vis(mo, k_ < 40)
@@ -456,13 +457,23 @@ def apply(t):
                 walk(m[0], t + k_ * .4, .8)
             CAM.location = (HUX + .3, HUY - 14.5 + 1.2 * e, 1.1); look(CAM, (HUX, HUY - 1, 1.6)); cam.lens = 26
             S.view_settings.exposure = 0.7
-        elif name in ('window', 'door'):
+        elif name in ('window', 'door', 'burst', 'final'):
             for k_, m in enumerate(MOB):
                 vis(m[0]); r_ = k_ % 4; row = k_ // 4
                 m[0].location = (HUX - 2.6 + r_ * 1.6 + .3 * row, HUY - 5.4 - row * 1.3 + .4 * min(e, 2), 0); m[0].rotation_euler = (0, 0, math.radians(180 + (r_ - 1.5) * 10))
             vis(GDG); GDG.location = (HUX + .6, HUY - .4, 0); GDG.rotation_euler = (0, 0, math.radians(180)); GDGL.data.energy = 15
             if name == 'window':
                 CAM.location = (HUX + 1.0, HUY + 1.5, 1.6); look(CAM, (HUX + 1.15, HUY - 2, 1.45)); cam.lens = lerp(24, 30, u)
+            elif name == 'burst':
+                op = easeIO(clamp((e - .35) / .5, 0, 1))
+                HDH.rotation_euler = (0, 0, math.radians(-4 * max(0, math.sin(e * 9)) ** 6 * (1 - op) - 100 * op))
+                CAM.location = (HUX - .3, HUY + 1.1 - .5 * u, 1.3); look(CAM, (HUX - .3, HUY - 2, 1.25)); cam.lens = 26
+                vis(GDG, False)
+                DL.location = (HUX - .3, HUY + .4, 1.9); DL.data.energy = 90 + 160 * op
+            elif name == 'final':
+                vis(GDG, False); HDH.rotation_euler = (0, 0, math.radians(-100))
+                k = easeIO(u)
+                CAM.location = (HUX + lerp(.4, 4.5, k), HUY - lerp(9.5, 17, k), lerp(1.4, 10, k)); look(CAM, (HUX, HUY - lerp(3, 1, k), lerp(1.4, .6, k))); cam.lens = 24
             else:
                 bang = max(0, math.sin(e * 9)) ** 6
                 HDH.rotation_euler = (0, 0, math.radians(-4 * bang))
