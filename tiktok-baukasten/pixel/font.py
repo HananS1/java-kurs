@@ -38,10 +38,14 @@ def text(img,x,y,s,col=(255,255,255),ol=(30,22,40),sc=1,n=None):
                 if v=='#':
                     for a in range(sc):
                         for b in range(sc): pts.append((x+i*6*sc+c*sc+b,y+r*sc+a))
-    for (px,py) in pts:
+    if ol is not None:
+     for (px,py) in pts:
         for dx in(-1,0,1):
             for dy in(-1,0,1):
                 X,Y=px+dx,py+dy
                 if 0<=X<W and 0<=Y<H: img[Y,X]=ol
+    else:
+     for (px,py) in pts:
+        if 0<=px+1<W and 0<=py+1<H: img[py+1,px+1]=(25,15,30)
     for (px,py) in pts:
         if 0<=px<W and 0<=py<H: img[py,px]=col

@@ -10,3 +10,7 @@
 - `render2.py` (nutzt `pixlib.py`): Biss → Zunge/Nervenenden → Membran + TRPV1 (Capsaicin dockt, Ionen strömen) → Trigeminus → Gehirn „über 43 °C“ → Körper-Reaktion → Wasser vs. Milch (Casein) → GELÖSCHT, Loop.
 - `music21.py` → music21.wav, `mix21.py` → mix21.wav (nur vorhandene ElevenLabs-SFX, 8-Bit gefiltert)
 - Quellen: Caterina et al. 1997 (Nature, TRPV1 ~43 °C); Nolden, Lenart & Hayes 2019 (Physiology & Behavior, Milch lindert Capsaicin-Brennen)
+
+## Clean-Version (22 s, Stil wie Referenz "How Skin Tan Work")
+- `render3.py` (270x480, x4): Wiese als Umgebung → Biss → Zungen-Oberfläche → Querschnitt (Zellen, Basalschicht, Fasern, Blutgefäß, Nervenenden mit TRPV1) → Umgebung (Milch) → Querschnitt (Casein lockt Capsaicin an) → Zeitraffer, Loop. Kleine Labels mit dünner Linie, Tempo-Tag oben links, Glitch-Übergänge. Schreibt `events.json` für Sound-Sync.
+- `audio3.py EL_DIR events.json out.wav`: 150-BPM-Chiptune mit Kick + Bass, 8-Bit-Pieps per Code an jedem Ereignis, ElevenLabs-Dateien (crack, clack, whoosh, hit) 8-Bit gefiltert.
