@@ -321,7 +321,7 @@ def build_tube(i):
     BL.name = 'beacon_%d' % i
     TUBES[i] += [b, BL]
 
-RANGE = range(-3, TARGET + 4)
+RANGE = range(-3, TARGET + (14 if os.environ.get('END') == '1' else 4))
 for i in RANGE: build_tube(i)
 
 # ---------- shards + cracks for target ----------
@@ -379,7 +379,8 @@ def look(obj, at):
 # ---------- per-frame state ----------
 END = os.environ.get('END') == '1'
 def pos_end(t):
-    spin = clamp((t - 57.6) / 1.8, 0, 1); return TARGET + ease3(spin) * spin * 6
+    ES = float(os.environ.get('ENDSPIN', '57.6')); ED = float(os.environ.get('ENDDUR', '1.8')); EN = float(os.environ.get('ENDN', '6'))
+    spin = clamp((t - ES) / ED, 0, 1); return TARGET + ease3(spin) * spin * EN
 def apply(t):
     if END: return apply_end(t)
     p = pos(t); x = p * SP3
