@@ -31,3 +31,4 @@
 - `branding/profil.py` → Profilbild.png (Pixel-Magen-Maskottchen mit Chili, 64x64 → 1024).
 - `render7.py` (aktuell): einfache Labels nach LEITLINIE.md + MERKE-Karte am Ende. Ton: mix aus audio11.
 - `audio12.py` (aktuell): wie audio11, aber OHNE Rauschen (keine Rausch-Teppiche, kein Knistern, Übergänge/Feuer als weiche Töne). Kanal-Inhaber mag kein Rauschen!
+- `audio13.py` (aktuell): pro Abschnitt eigene, ähnliche, sanfte Musik (gleiches Tempo, Akkordfolgen: Wiese Am-F-C-G, Zunge Am-Em-F-C, Membran F-C-G-Am Pad, Gehirn Dm-Am-F-G, Wiese2 C-G-Am-F, Darm Am-G-F-G, Ende = Anfang für Loop), weiche Überblendung; Pixel-SFX folgen dem Akkord des Abschnitts. Danach: volume +3 dB für 0–12,2 s, loudnorm.
