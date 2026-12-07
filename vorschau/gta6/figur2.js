@@ -94,4 +94,4 @@ const POSES = {
 };
 // 'none' Augen
 const _eye = eye;
-module.exports = { POSES };
+module.exports = { POSES, head, MOUTH };
