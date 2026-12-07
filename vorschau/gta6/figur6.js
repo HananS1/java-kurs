@@ -9,15 +9,15 @@ MOUTH.t3 = `<path d="M465 372 Q540 350 615 372 Q610 478 540 486 Q470 478 465 372
 
 // Sprech-Mundformen nach Lauten (Viseme)
 const VIS = {
-  A: `<path d="M468 374 Q540 358 612 374 Q606 478 540 486 Q474 478 468 374 Z" fill="${K}" stroke="${K}" stroke-width="10" stroke-linejoin="round"/><path d="M480 378 Q540 365 600 378 L597 394 Q540 384 483 394 Z" fill="#fff"/><path d="M500 468 Q540 440 580 468 Q562 482 540 483 Q518 482 500 468 Z" fill="#e8576b"/>`,
-  E: `<path d="M458 380 Q540 366 622 380 Q604 446 540 450 Q476 446 458 380 Z" fill="${K}" stroke="${K}" stroke-width="10" stroke-linejoin="round"/><path d="M472 383 Q540 372 608 383 L604 398 Q540 389 476 398 Z" fill="#fff"/><path d="M505 438 Q540 420 575 438 Q558 448 540 448 Q522 448 505 438 Z" fill="#e8576b"/>`,
-  I: `<path d="M466 386 Q540 376 614 386 Q598 422 540 424 Q482 422 466 386 Z" fill="${K}" stroke="${K}" stroke-width="10" stroke-linejoin="round"/><path d="M476 388 Q540 380 604 388 L600 403 Q540 396 480 403 Z" fill="#fff"/><path d="M484 418 Q540 410 596 418 L592 406 Q540 401 488 406 Z" fill="#fff"/>`,
+  A: `<path d="M468 374 Q540 358 612 374 Q606 478 540 486 Q474 478 468 374 Z" fill="${K}" stroke="${K}" stroke-width="10" stroke-linejoin="round"/><path d="M500 468 Q540 440 580 468 Q562 482 540 483 Q518 482 500 468 Z" fill="#e8576b"/>`,
+  E: `<path d="M458 380 Q540 366 622 380 Q604 446 540 450 Q476 446 458 380 Z" fill="${K}" stroke="${K}" stroke-width="10" stroke-linejoin="round"/><path d="M505 438 Q540 420 575 438 Q558 448 540 448 Q522 448 505 438 Z" fill="#e8576b"/>`,
+  I: `<path d="M466 386 Q540 376 614 386 Q598 422 540 424 Q482 422 466 386 Z" fill="${K}" stroke="${K}" stroke-width="10" stroke-linejoin="round"/>`,
   O: `<ellipse cx="540" cy="414" rx="38" ry="46" fill="${K}" stroke="${K}" stroke-width="10"/><path d="M516 444 Q540 428 564 444 Q552 456 540 456 Q528 456 516 444 Z" fill="#e8576b"/>`,
   U: `<ellipse cx="540" cy="414" rx="26" ry="30" fill="${K}" stroke="${K}" stroke-width="10"/><path d="M526 432 Q540 424 554 432 Q547 440 540 440 Q533 440 526 432 Z" fill="#e8576b"/>`,
-  F: `<path d="M478 392 Q540 378 602 392 Q586 416 540 418 Q494 416 478 392 Z" fill="${K}" stroke="${K}" stroke-width="10" stroke-linejoin="round"/><path d="M486 393 Q540 383 594 393 L590 408 Q540 400 490 408 Z" fill="#fff"/><path d="M490 414 Q540 400 590 414" fill="none" stroke="${K}" stroke-width="11" stroke-linecap="round"/>`,
+  F: `<path d="M478 392 Q540 378 602 392 Q586 416 540 418 Q494 416 478 392 Z" fill="${K}" stroke="${K}" stroke-width="10" stroke-linejoin="round"/><path d="M490 414 Q540 400 590 414" fill="none" stroke="${K}" stroke-width="11" stroke-linecap="round"/>`,
   M: `<path d="M478 400 Q540 410 602 400" fill="none" stroke="${K}" stroke-width="15" stroke-linecap="round"/><path d="M515 420 Q540 426 565 420" fill="none" stroke="${K}" stroke-width="6" stroke-linecap="round"/>`,
 };
-VIS.C = `<path d="M490 392 Q540 380 590 392 Q578 422 540 425 Q502 422 490 392 Z" fill="${K}" stroke="${K}" stroke-width="10" stroke-linejoin="round"/><path d="M498 394 Q540 386 582 394 L579 404 Q540 398 501 404 Z" fill="#fff"/>`;
+VIS.C = `<path d="M490 392 Q540 380 590 392 Q578 422 540 425 Q502 422 490 392 Z" fill="${K}" stroke="${K}" stroke-width="10" stroke-linejoin="round"/>`;
 for (const k in VIS) MOUTH['v' + k] = VIS[k];
 const cap = (x1, y1, x2, y2, w) => ({
   o: `<path d="M${x1} ${y1} L${x2} ${y2}" stroke="${K}" stroke-width="${w + OW}" stroke-linecap="round"/>`,
