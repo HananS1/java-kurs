@@ -38,3 +38,10 @@
 - Klingt sofort nach Pixelspiel: weiche Pulse-Melodie (NES-Stil), Dreieck-Bass mit Oktav-Sprung, Start-Jingle in Sekunde 0.
 - ASMR-weich: Tiefpass 1900 Hz, innen im Körper langsamer (Viertel statt Achtel).
 - Leiser: −18 LUFS statt −15 (Wunsch Nutzer).
+
+## audio16.py – Mehr Pixel, Musik reagiert (Chili-8bit-MehrPixel.mp4)
+- Pixeliger: 25%-Pulse-Melodie, Chiptune-Arpeggio in Mittellage, Pixel-Drums ohne Rauschen.
+- Musik leiser als die Effekte (×0.7), Gesamt −18 LUFS, Hochpass 110 Hz (wenig Bass).
+- Musik reagiert: Bei viel Action werden Arpeggio + Drums lauter; vor jedem Abschnittswechsel ein kurzer Pixel-Übergang.
+- Effekte als Spiel-Sounds: Andocken = Münze, Fliegen = Sprung, Einfangen = Power-up, Alarm = 4-Ton-Warnung. Alle Töne aus dem laufenden Akkord, im Takt.
+- Abmischen: highpass=f=110:poles=2 (2x) → loudnorm I=-18 → volume 2.4dB + alimiter 0.79
