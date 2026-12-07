@@ -58,8 +58,9 @@ const H = (e, m, b = [], x = '', tilt = 0) => `<g transform="translate(0 80)">${
 const P = {
   duda: m => pose([hipL, T('M725 700 Q810 720 800 640')], [], H(['', ''], m || 'smirk', ['M420 195 L515 215', 'M560 210 L660 190']), [youH(800, 600)]),
   daumen: m => pose([armDown, T('M725 700 Q850 700 852 545')], [thumbH(855, 500, 6)], H(['big', 'big'], m || 'grin')),
-  denken: m => pose([T('M725 700 Q820 800 668 660')], [fistH(650, 615, -12)], H(['upleft', 'upleft'], m || 'flat', ['M425 195 L515 185', 'M565 180 L655 200'], '', -4),
-    [T('M355 700 Q320 870 520 855 L630 830'), fistH(648, 828, 90, 1.0)]),
+  // Denker: rechte Hand (Faust) am Kinn, Ellbogen ruht auf dem linken Arm, der quer vor dem Bauch liegt
+  denken: m => pose([], [], H(['upleft', 'upleft'], m || 'flat', ['M425 195 L515 185', 'M565 180 L655 200'], '', -4),
+    [T('M352 700 Q318 860 420 905 L700 915'), fistH(712, 912, 90, 1.0), T('M728 700 Q772 820 712 880 L612 668'), fistH(600, 628, 160, 1.05)]),
   oben: m => pose([armDown, T('M725 700 Q830 600 832 335')], [pointH(835, 290, 4)], H(['up', 'up'], m || 'flat', [], '', 3)),
   runter: m => pose([armDown, T('M725 700 Q850 760 838 700')], [thumbH(845, 735, 180)], H(['half', 'half'], m || 'frown', ['M420 215 L515 230', 'M565 230 L660 215'])),
   schock: m => pose([T('M355 700 Q260 640 290 455'), T('M725 700 Q820 640 790 455')], [], H(['big', 'big'], 'o', ['M420 175 L510 160', 'M570 160 L660 175']), [palmH(290, 410, -20), palmH(790, 410, 20)]),
