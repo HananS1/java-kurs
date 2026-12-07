@@ -45,3 +45,8 @@
 - Musik reagiert: Bei viel Action werden Arpeggio + Drums lauter; vor jedem Abschnittswechsel ein kurzer Pixel-Übergang.
 - Effekte als Spiel-Sounds: Andocken = Münze, Fliegen = Sprung, Einfangen = Power-up, Alarm = 4-Ton-Warnung. Alle Töne aus dem laufenden Akkord, im Takt.
 - Abmischen: highpass=f=110:poles=2 (2x) → loudnorm I=-18 → volume 2.4dB + alimiter 0.79
+
+## audio17.py – Spielwelten pro Abschnitt (Chili-8bit-Spielwelten.mp4)
+- Gleiche Instrumente + Tempo, aber jede Abteilung eine andere Spielmusik-Kategorie:
+  Wiese = Oberwelt, Zunge = Höhle, Membran = Unterwasser, Gehirn = Rätsel, Wiese 2 = Dorf, Darm = Reise, Ende = Oberwelt (Loop).
+- Gesamt −21 LUFS (Wunsch: leiser). Mastering: highpass 110 (2x) → loudnorm I=-21 → volume 1.9dB + alimiter 0.7
