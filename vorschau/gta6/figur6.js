@@ -6,6 +6,19 @@ MOUTH.t1 = `<path d="M495 392 Q540 375 585 392 Q570 425 540 428 Q510 425 495 392
 MOUTH.t2 = `<path d="M478 380 Q540 362 602 380 Q592 450 540 456 Q488 450 478 380 Z" fill="${K}" stroke="${K}" stroke-width="10" stroke-linejoin="round"/><path d="M505 440 Q540 418 575 440 Q560 452 540 453 Q520 452 505 440 Z" fill="#e8576b"/>`;
 MOUTH.t3 = `<path d="M465 372 Q540 350 615 372 Q610 478 540 486 Q470 478 465 372 Z" fill="${K}" stroke="${K}" stroke-width="10" stroke-linejoin="round"/><path d="M478 378 Q540 362 602 378 L598 395 Q540 384 482 395 Z" fill="#fff"/><path d="M500 466 Q540 438 580 466 Q562 482 540 483 Q518 482 500 466 Z" fill="#e8576b"/>`;
 
+
+// Sprech-Mundformen nach Lauten (Viseme)
+const VIS = {
+  A: `<path d="M468 374 Q540 358 612 374 Q606 478 540 486 Q474 478 468 374 Z" fill="${K}" stroke="${K}" stroke-width="10" stroke-linejoin="round"/><path d="M480 378 Q540 365 600 378 L597 394 Q540 384 483 394 Z" fill="#fff"/><path d="M500 468 Q540 440 580 468 Q562 482 540 483 Q518 482 500 468 Z" fill="#e8576b"/>`,
+  E: `<path d="M458 380 Q540 366 622 380 Q604 446 540 450 Q476 446 458 380 Z" fill="${K}" stroke="${K}" stroke-width="10" stroke-linejoin="round"/><path d="M472 383 Q540 372 608 383 L604 398 Q540 389 476 398 Z" fill="#fff"/><path d="M505 438 Q540 420 575 438 Q558 448 540 448 Q522 448 505 438 Z" fill="#e8576b"/>`,
+  I: `<path d="M466 386 Q540 376 614 386 Q598 422 540 424 Q482 422 466 386 Z" fill="${K}" stroke="${K}" stroke-width="10" stroke-linejoin="round"/><path d="M476 388 Q540 380 604 388 L600 403 Q540 396 480 403 Z" fill="#fff"/><path d="M484 418 Q540 410 596 418 L592 406 Q540 401 488 406 Z" fill="#fff"/>`,
+  O: `<ellipse cx="540" cy="414" rx="38" ry="46" fill="${K}" stroke="${K}" stroke-width="10"/><path d="M516 444 Q540 428 564 444 Q552 456 540 456 Q528 456 516 444 Z" fill="#e8576b"/>`,
+  U: `<ellipse cx="540" cy="414" rx="26" ry="30" fill="${K}" stroke="${K}" stroke-width="10"/><path d="M526 432 Q540 424 554 432 Q547 440 540 440 Q533 440 526 432 Z" fill="#e8576b"/>`,
+  F: `<path d="M478 392 Q540 378 602 392 Q586 416 540 418 Q494 416 478 392 Z" fill="${K}" stroke="${K}" stroke-width="10" stroke-linejoin="round"/><path d="M486 393 Q540 383 594 393 L590 408 Q540 400 490 408 Z" fill="#fff"/><path d="M490 414 Q540 400 590 414" fill="none" stroke="${K}" stroke-width="11" stroke-linecap="round"/>`,
+  M: `<path d="M478 400 Q540 410 602 400" fill="none" stroke="${K}" stroke-width="15" stroke-linecap="round"/><path d="M515 420 Q540 426 565 420" fill="none" stroke="${K}" stroke-width="6" stroke-linecap="round"/>`,
+};
+VIS.C = `<path d="M490 392 Q540 380 590 392 Q578 422 540 425 Q502 422 490 392 Z" fill="${K}" stroke="${K}" stroke-width="10" stroke-linejoin="round"/><path d="M498 394 Q540 386 582 394 L579 404 Q540 398 501 404 Z" fill="#fff"/>`;
+for (const k in VIS) MOUTH['v' + k] = VIS[k];
 const cap = (x1, y1, x2, y2, w) => ({
   o: `<path d="M${x1} ${y1} L${x2} ${y2}" stroke="${K}" stroke-width="${w + OW}" stroke-linecap="round"/>`,
   f: `<path d="M${x1} ${y1} L${x2} ${y2}" stroke="#fff" stroke-width="${w}" stroke-linecap="round"/>`,
@@ -63,7 +76,7 @@ const P = {
     [T('M352 700 Q318 860 420 905 L700 915'), fistH(712, 912, 90, 1.0), T('M728 700 Q772 820 712 880 L612 668'), fistH(600, 628, 160, 1.05)]),
   oben: m => pose([armDown, T('M725 700 Q830 600 832 335')], [pointH(835, 290, 4)], H(['up', 'up'], m || 'flat', [], '', 3)),
   runter: m => pose([armDown, T('M725 700 Q850 760 838 700')], [thumbH(845, 735, 180)], H(['half', 'half'], m || 'frown', ['M420 215 L515 230', 'M565 230 L660 215'])),
-  schock: m => pose([T('M355 700 Q260 640 290 455'), T('M725 700 Q820 640 790 455')], [], H(['big', 'big'], 'o', ['M420 175 L510 160', 'M570 160 L660 175']), [palmH(290, 410, -20), palmH(790, 410, 20)]),
+  schock: m => pose([T('M355 700 Q260 640 290 455'), T('M725 700 Q820 640 790 455')], [], H(['big', 'big'], m || 'o', ['M420 175 L510 160', 'M570 160 L660 175']), [palmH(290, 410, -20), palmH(790, 410, 20)]),
   panik: m => pose([T('M355 700 Q230 580 320 285'), T('M725 700 Q850 580 760 285')], [], H(['big', 'big'], 'scream', ['M420 165 L510 185', 'M570 185 L660 165'], sweat(720, 220) + sweat(360, 250)), [palmH(330, 240, -15), palmH(750, 240, 15)]),
   zucken: m => pose([T('M355 700 Q250 800 250 640'), T('M725 700 Q830 800 830 640')], [palmH(245, 600, -25), palmH(835, 600, 25)], H(['side', 'side'], m || 'wavy', ['M425 205 L515 190', 'M565 190 L655 205'], '', -3)),
   lachen: m => pose([armDown], [], H(['closed', 'closed'], m || 'grin', [], '', 4), [T('M725 700 Q790 820 640 845'), fistH(630, 845)]),
@@ -71,6 +84,6 @@ const P = {
   cool: m => pose([hipL, T('M725 700 Q850 700 852 545')], [thumbH(855, 500, 6)], H(['none', 'none'], m || 'smirk', [], sunglasses)),
 };
 // Posen, bei denen der Mund beim Sprechen NICHT wechselt (Ausdruck ist der Mund)
-const FIXED = new Set(['schock', 'panik']);
+const FIXED = new Set(['panik']);
 const POSES = Object.fromEntries(Object.keys(P).map(k => [k, () => P[k](null)]));
 module.exports = { POSES, P, FIXED };
