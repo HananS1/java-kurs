@@ -36,7 +36,7 @@ function head(eyes, mouth, brows = [], extra = '', tilt = 0) {
   <circle cx="${CX}" cy="${CY}" r="${R}" fill="#fff" ${S}/>
   ${eye(470, 270, eyes[0])}${eye(610, 270, eyes[1] || eyes[0])}${brow(brows)}${MOUTH[mouth]}${extra}</g>`;
 }
-const neck = `<path d="M540 505 L540 720" ${S}/>`;
+const neck = `<path d="M540 505 L540 1000" ${S}/>`;
 const arm = d => `<path d="${d}" fill="none" ${S}/>`;
 // Hände
 const fist = (x, y, r = 40) => `<circle cx="${x}" cy="${y}" r="${r}" fill="#fff" ${S}/>`;
