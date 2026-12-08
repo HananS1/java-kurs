@@ -104,7 +104,7 @@ function caption(t){const el=$('cap');let i=-1;for(let k=0;k<WORDS.length;k++)if
  while(i>=0&&DISP[i]==='')i--;if(i<0){el.innerHTML='';return;}
  let nx=i+1;while(nx<WORDS.length&&DISP[nx]==='')nx++;
  if(t>=(nx<WORDS.length?WORDS[nx][1]-0.03:99)||t>WORDS[Math.max(i,nx-1)][2]+0.35){el.innerHTML='';return;}
- const s0=(DISP[i]!==undefined?DISP[i]:WORDS[i][0]).toUpperCase().replace(/[.,!:?]/g,'');const C=document.createElement('canvas').getContext('2d');let fs=118;C.font=fs+'px CAP';const w=C.measureText(s0).width;if(w>900)fs=fs*900/w;
+ const s0=(DISP[i]!==undefined?DISP[i]:WORDS[i][0]).toUpperCase().replace(/[.,!:?](?!\\d)/g,'');const C=document.createElement('canvas').getContext('2d');let fs=118;C.font=fs+'px CAP';const w=C.measureText(s0).width;if(w>900)fs=fs*900/w;
  const age=t-WORDS[i][1];const s=age<0.1?0.6+0.4*back(age/0.1):1;
  el.innerHTML=\`<g transform="translate(540 \${1072+Math.sin(t*3.4)*7}) rotate(\${(Math.sin(t*2.3+i*1.7)*3).toFixed(2)}) scale(\${s})"><text text-anchor="middle" font-family="CAP" font-size="\${fs}" fill="\${KEY.has(i)?'#ffd60a':'#fff'}" stroke="#111" stroke-width="16" paint-order="stroke">\${s0}</text></g>\`;}
 function lerpK(keys,t){if(t<=keys[0][0])return keys[0][1];for(let i=1;i<keys.length;i++){if(t<keys[i][0]){const a=keys[i-1],b=keys[i];const u=(t-a[0])/(b[0]-a[0]);const e=u<.5?4*u*u*u:1-Math.pow(-2*u+2,3)/2;return a[1]+(b[1]-a[1])*e;}}return keys[keys.length-1][1];}
@@ -112,6 +112,7 @@ function ANIMATE(t){(PL.ANIM||[]).forEach(([id,ty,keys,ex])=>{const el=$(id);if(
  if(ty==='rot')el.setAttribute('transform',\`rotate(\${v} \${ex[0]} \${ex[1]})\`);
  else if(ty==='dash')el.setAttribute('stroke-dashoffset',100-v);
  else if(ty==='op')el.setAttribute('opacity',v);
+ else if(ty==='ty')el.setAttribute('transform',\`translate(\${ex?ex[0]*v:0} \${v})\`);
  else if(ty==='sc')el.setAttribute('transform',\`translate(\${ex[0]} \${ex[1]}) scale(\${v})\`);});}
 function render(t){
  for(const id in TR){const a=track(TR[id],t),b=track(TR[id],t-1/30);const el=$(id);

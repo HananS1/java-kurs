@@ -81,4 +81,58 @@ const DIM = { xs: [175, 470], xx: [170, 520], ps: [175, 640], pp: [175, 640], gt
   bars: [270, 330], warn: [160, 280], speaker: [220, 260], car: [270, 210], money: [230, 220], eq: [90, 190], follow: [210, 300], chartdrop: [270, 360], chartflat: [270, 360], chartps: [270, 360] };
 const COL = { xs: '#6f9fe0', xx: '#6cc070', ps: '#a98ad8', pp: '#f2a65a', gta: '#f2c94c', tvhd: '#7ec8ff', tvpix: '#e88a8a', tv120: '#7ec8ff', gauge: '#f2c94c', bars: '#6cc070', warn: '#e88a8a',
   speaker: '#a98ad8', car: '#f2c94c', money: '#6cc070', eq: '#f2c94c', follow: '#e88a8a', chartdrop: '#e88a8a', chartflat: '#6cc070', chartps: '#f2a65a' };
+// --- Küche / Heißluftfritteusen (Crispi-Video) ---
+const wings = (n, x0, y0, w, h) => Array.from({ length: n }, (_, i) => { const x = x0 + ((i * 53) % 100) / 100 * w, y = y0 + ((i * 37) % 100) / 100 * h, r = (i * 29) % 40 - 20;
+  return `<g transform="translate(${x.toFixed(0)} ${y.toFixed(0)}) rotate(${r})"><ellipse rx="44" ry="24" fill="#b5612a" stroke="#5a2a10" stroke-width="5"/><ellipse rx="26" ry="10" cx="-6" cy="-6" fill="#d98a45" opacity=".8"/></g>`; }).join('');
+const glassBox = (p, food = true) => `<path d="M-250 -30 L-215 -40 L215 -40 L250 -30 L250 -10 L-250 -10 Z" fill="#2a2d31" ${OL}/>
+ <rect x="-205" y="-250" width="410" height="215" rx="26" fill="#d8eef8" ${OL}/>${food ? `<g clip-path="url(#${p}_gc)">${wings(9, -170, -170, 330, 100)}</g>` : ''}
+ <defs><clipPath id="${p}_gc"><rect x="-195" y="-240" width="390" height="195" rx="20"/></clipPath></defs>
+ <rect x="-205" y="-250" width="410" height="215" rx="26" fill="#bfe6f7" opacity=".35" stroke="#111" stroke-width="8"/>
+ <path d="M-170 -225 L-120 -225 M-175 -205 L-175 -120" stroke="#fff" stroke-width="12" stroke-linecap="round" opacity=".9"/>`;
+const crispiHead = p => `<g id="${p}_head"><rect x="-225" y="-300" width="450" height="56" rx="16" fill="#4b5158" ${OL}/>
+ <path d="M-165 -300 Q-160 -390 -90 -400 L90 -400 Q160 -390 165 -300 Z" fill="#5a6169" ${OL}/>
+ <rect x="-78" y="-480" width="156" height="86" rx="22" fill="#3d4248" ${OL}/><ellipse cx="0" cy="-480" rx="78" ry="16" fill="#e9ecef" ${OL} stroke-width="6"/>
+ <text x="0" y="-422" text-anchor="middle" font-family="AN" font-size="38" fill="#fff">NINJA</text><text x="0" y="-335" text-anchor="middle" font-family="AN" font-size="34" fill="#cfd4da">CRISPI</text></g>`;
+const crispi = p => glassBox(p) + crispiHead(p);
+const basket = p => `<g transform="translate(0 0)"><rect x="-170" y="-470" width="340" height="450" rx="60" fill="#262626" ${OL}/>
+ <rect x="-110" y="-430" width="220" height="90" rx="14" fill="#111" stroke="#444" stroke-width="5"/><text x="0" y="-370" text-anchor="middle" font-family="AN" font-size="52" fill="#ff5a3c">200°</text>
+ <rect x="-150" y="-300" width="300" height="250" rx="34" fill="#333" ${OL}/><rect x="-60" y="-205" width="120" height="44" rx="18" fill="#1a1a1a" ${OL} stroke-width="6"/>
+ <path d="M-150 -30 L150 -30" stroke="#111" stroke-width="8"/></g>`;
+const scratch = p => `<circle cx="0" cy="-200" r="190" fill="#3a3a3a" ${OL} stroke-width="10"/><circle cx="0" cy="-200" r="150" fill="#2c2c2c"/>
+ ${[[-110, -270, 60, -150], [-40, -320, 90, -110], [-130, -170, -10, -60], [20, -260, 120, -210]].map(([a, b, c, d], i) => `<path id="${p}_s${i}" d="M${a} ${b} L${c} ${d}" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100" stroke="#c9c9c9" stroke-width="9" stroke-linecap="round"/>`).join('')}
+ ${[[60, -140], [-60, -250], [100, -280]].map(([x, y]) => `<path d="M${x} ${y} l14 -8 l8 12 l-12 6 Z" fill="#999"/>`).join('')}`;
+const eye = p => `<ellipse cx="0" cy="-170" rx="200" ry="125" fill="#fff" ${OL} stroke-width="10"/><g id="${p}_pu"><circle cx="0" cy="-170" r="72" fill="#3b82c4" stroke="#111" stroke-width="7"/><circle cx="0" cy="-170" r="34" fill="#111"/><circle cx="22" cy="-192" r="13" fill="#fff"/></g>
+ ${[-140, -70, 0, 70, 140].map(x => `<path d="M${x} ${-170 - Math.sqrt(1 - (x / 200) ** 2) * 125} l${x * .15} -36" stroke="#111" stroke-width="9" stroke-linecap="round"/>`).join('')}`;
+const table = p => `<rect x="-290" y="-70" width="580" height="40" rx="10" fill="#b07a4a" ${OL}/><path d="M-240 -30 L-240 0 M240 -30 L240 0" stroke="#111" stroke-width="14"/>
+ <g transform="translate(0 -40) scale(.85)">${glassBox(p)}</g><g id="${p}_lid" opacity="0"><rect x="-185" y="-275" width="370" height="34" rx="12" fill="#4b5158" ${OL}/><rect x="-40" y="-298" width="80" height="26" rx="10" fill="#3d4248" ${OL} stroke-width="6"/></g>
+ <g transform="translate(250 -70)"><path d="M0 0 L0 -150 M-14 -150 L-14 -110 M14 -150 L14 -110 M-14 -110 Q0 -95 14 -110" stroke="#777" stroke-width="9" fill="none" stroke-linecap="round"/></g>`;
+const fridge = p => `<rect x="-200" y="-560" width="400" height="540" rx="30" fill="#f2f6f9" ${OL}/><path d="M-200 -390 L200 -390" stroke="#111" stroke-width="8"/>
+ <path d="M150 -520 L150 -430 M150 -350 L150 -250" stroke="#999" stroke-width="16" stroke-linecap="round"/>
+ <g transform="translate(-20 -170) scale(.45)">${glassBox(p)}<rect x="-205" y="-290" width="410" height="44" rx="14" fill="#4b5158" ${OL}/></g>
+ <text x="-120" y="-460" font-family="AN" font-size="56" fill="#7ec8ff">❄</text>`;
+const dish = p => `<rect x="-220" y="-470" width="440" height="450" rx="22" fill="#d7dbe0" ${OL}/><rect x="-200" y="-450" width="400" height="60" rx="10" fill="#9aa3ad" ${OL} stroke-width="6"/>
+ <rect x="-190" y="-370" width="380" height="320" rx="14" fill="#5f6b78" ${OL} stroke-width="6"/><g transform="translate(0 -150) scale(.55)">${glassBox(p, false)}</g>
+ ${[[-120, -320, 26], [-60, -260, 18], [110, -300, 30], [60, -230, 16], [140, -210, 20], [-140, -230, 14]].map(([x, y, r], i) => `<circle id="${p}_b${i}" cx="${x}" cy="${y}" r="${r}" fill="#e6f6ff" opacity=".85" stroke="#fff" stroke-width="4"/>`).join('')}`;
+const jug = p => `<path d="M-170 -420 L170 -420 L150 -30 L-150 -30 Z" fill="#d8eef8" ${OL}/><path d="M170 -360 Q260 -340 240 -230 Q230 -170 160 -160" stroke="#111" stroke-width="22" fill="none"/>
+ <path id="${p}_f" d="M-158 -200 L158 -200 L150 -38 L-150 -38 Z" fill="#7ec8ff" opacity=".7"/>${[-340, -280, -220, -160, -100].map(y => `<path d="M-140 ${y} L-90 ${y}" stroke="#111" stroke-width="6"/>`).join('')}
+ <text x="20" y="-250" text-anchor="middle" font-family="AN" font-size="96" fill="#111" stroke="#fff" stroke-width="10" paint-order="stroke">3,8 L</text>`;
+const plate = (x, y) => `<g transform="translate(${x} ${y})"><ellipse rx="150" ry="60" fill="#fff" ${OL}/><ellipse rx="100" ry="38" fill="#f1ede4" stroke="#ccc" stroke-width="4"/>${wings(3, -60, -20, 100, 25)}</g>`;
+const plates = p => `${plate(-165, -90)}${plate(165, -90)}<g transform="translate(-165 -260)"><circle r="45" fill="#fff" ${OL}/></g><g transform="translate(165 -260)"><circle r="45" fill="#fff" ${OL}/></g>
+ <path d="M-165 -215 L-165 -160 M165 -215 L165 -160" stroke="#111" stroke-width="10" stroke-linecap="round"/>`;
+const tag = (txt, col) => `<g transform="rotate(-8)"><path d="M-150 -60 L110 -60 L170 0 L110 60 L-150 60 Z" fill="${col}" ${OL}/><circle cx="100" cy="0" r="14" fill="#fff" stroke="#111" stroke-width="5"/>
+ <text x="-25" y="28" text-anchor="middle" font-family="AN" font-size="84" fill="#fff" stroke="#111" stroke-width="6" paint-order="stroke">${txt}</text></g>`;
+const pricecmp = p => `<g transform="translate(-230 0) scale(.62)">${crispi(p + 'a')}</g><g transform="translate(230 0) scale(.62)">${basket(p)}</g>
+ <g transform="translate(-230 -380) scale(.8)">${tag('€€€', '#e5312f')}</g><g transform="translate(230 -380) scale(.8)">${tag('€', '#2fb34a')}</g>`;
+const flame = p => `<g id="${p}_fl"><path d="M0 -20 Q-170 -40 -150 -200 Q-140 -280 -70 -330 Q-80 -260 -30 -240 Q-60 -360 40 -460 Q30 -350 100 -300 Q170 -250 150 -150 Q140 -40 0 -20 Z" fill="#ff7a1a" ${OL}/>
+ <path d="M0 -40 Q-80 -60 -70 -150 Q-60 -200 -20 -230 Q-20 -170 20 -160 Q20 -230 60 -260 Q60 -200 90 -170 Q110 -90 0 -40 Z" fill="#ffd60a"/></g>`;
+const person = (x, s) => `<g transform="translate(${x} 0) scale(${s})"><circle cx="0" cy="-330" r="58" fill="#fff" ${OL}/><path d="M0 -272 L0 -120 M0 -120 L-50 -10 M0 -120 L50 -10 M-70 -220 L70 -220" stroke="#111" stroke-width="12" stroke-linecap="round" fill="none"/></g>`;
+const family = p => person(-210, 1) + person(-60, .62) + person(70, .5) + person(210, 1);
+const dual = p => `<rect x="-280" y="-420" width="560" height="400" rx="48" fill="#262626" ${OL}/><rect x="-150" y="-395" width="300" height="70" rx="12" fill="#111" stroke="#444" stroke-width="5"/>
+ <text x="-70" y="-345" text-anchor="middle" font-family="AN" font-size="44" fill="#ff5a3c">1</text><text x="70" y="-345" text-anchor="middle" font-family="AN" font-size="44" fill="#ff5a3c">2</text>
+ ${[-135, 135].map(x => `<rect x="${x - 120}" y="-300" width="240" height="250" rx="30" fill="#333" ${OL}/><rect x="${x - 50}" y="-200" width="100" height="40" rx="16" fill="#1a1a1a" ${OL} stroke-width="6"/>`).join('')}`;
+Object.assign(ART, { crispi, basket, scratch, eye, table, fridge, dish, jug, plates, pricecmp, flame, family, dual });
+Object.assign(DIM, { crispi: [250, 480], basket: [190, 470], scratch: [200, 390], eye: [210, 300], table: [300, 320], fridge: [210, 560], dish: [230, 470], jug: [250, 420], plates: [320, 320],
+  pricecmp: [380, 470], flame: [180, 460], family: [280, 400], dual: [290, 420] });
+Object.assign(COL, { crispi: '#7ec8ff', basket: '#e88a8a', scratch: '#e88a8a', eye: '#f2c94c', table: '#f2a65a', fridge: '#7ec8ff', dish: '#a98ad8', jug: '#7ec8ff', plates: '#f2c94c',
+  pricecmp: '#f2c94c', flame: '#e88a8a', family: '#a98ad8', dual: '#6cc070' });
 module.exports = { ART, DIM, COL };
