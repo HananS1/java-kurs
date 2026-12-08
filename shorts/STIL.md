@@ -228,3 +228,4 @@ Analysiert aus dem Referenzvideo „Das Letzte schockiert alle Deutschen“ (24,
 - **Wortzeiten:** `creative_get_flow_run_status` liefert bei fertiger Stimme schon `words` mit Zeiten → KEINE extra Transkription nötig (Transkription an noch laufender Stimme kostete 165 Credits).
 - Musik-Bibliothek: yung kai – blue (video26/music_blue.mp3), ab 4 s, ruhig/emotional/rührend.
 - **Pfeil-Stil „arrow_swing“ (Nutzer-Favorit, wie Konkurrenz):** roter Block-Pfeil mit schwarzem Rand, schwingt im Bogen auf das Ziel (angle_from → angle, Drehung um die Spitze), wippt, fährt am Ende zurück + blendet aus. Für Hook-Pfeile bevorzugen.
+- **Kein hflip bei Szenen mit Text/Logos** (Webseiten, Markennamen, Bildschirmaufnahmen) – sonst Spiegelschrift.

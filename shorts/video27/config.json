@@ -1,0 +1,750 @@
+{
+ "clip": "clip_fx.mp4",
+ "clip_audio": 0.0,
+ "voice": "voice.wav",
+ "out": "video27_schluessel.mp4",
+ "caption_mode": "chunk",
+ "font": "MontserratXB",
+ "font_size": 92,
+ "caption_y": 1640,
+ "max_words": 2,
+ "actions": [
+  {
+   "start": 23.36,
+   "end": 25.66,
+   "text": "Offen",
+   "y": 330
+  }
+ ],
+ "sfx_lib": "/home/user/java-kurs/shorts/sfx_lib",
+ "sfx_gain": 0.65,
+ "captions": [
+  {
+   "text": "Lass deinen Schlüssel niemals offen auf dem Tisch liegen.",
+   "start": 0.0,
+   "end": 2.633,
+   "words": [
+    [
+     "Lass",
+     0.0,
+     0.156
+    ],
+    [
+     "deinen",
+     0.2,
+     0.433
+    ],
+    [
+     "Schlüssel",
+     0.467,
+     0.8
+    ],
+    [
+     "niemals",
+     0.867,
+     1.4
+    ],
+    [
+     "offen",
+     1.467,
+     1.667
+    ],
+    [
+     "auf",
+     1.733,
+     1.8
+    ],
+    [
+     "dem",
+     1.867,
+     1.933
+    ],
+    [
+     "Tisch",
+     2.0,
+     2.2
+    ],
+    [
+     "liegen.",
+     2.267,
+     2.633
+    ]
+   ],
+   "highlight": [
+    "Schlüssel",
+    "niemals",
+    "Sekunden",
+    "kopieren.",
+    "Flipper",
+    "Zero,",
+    "Bildschirm",
+    "Kerbe",
+    "passt.",
+    "Code",
+    "neuen",
+    "3D-Drucker",
+    "Plastikschlüssel",
+    "Tür."
+   ]
+  },
+  {
+   "text": "Denn schon ein paar Sekunden reichen, um ihn zu kopieren.",
+   "start": 2.883,
+   "end": 5.55,
+   "words": [
+    [
+     "Denn",
+     2.883,
+     2.95
+    ],
+    [
+     "schon",
+     3.017,
+     3.15
+    ],
+    [
+     "ein",
+     3.25,
+     3.35
+    ],
+    [
+     "paar",
+     3.383,
+     3.483
+    ],
+    [
+     "Sekunden",
+     3.55,
+     3.95
+    ],
+    [
+     "reichen,",
+     4.017,
+     4.417
+    ],
+    [
+     "um",
+     4.483,
+     4.55
+    ],
+    [
+     "ihn",
+     4.617,
+     4.683
+    ],
+    [
+     "zu",
+     4.717,
+     4.75
+    ],
+    [
+     "kopieren.",
+     4.817,
+     5.55
+    ]
+   ],
+   "highlight": [
+    "Schlüssel",
+    "niemals",
+    "Sekunden",
+    "kopieren.",
+    "Flipper",
+    "Zero,",
+    "Bildschirm",
+    "Kerbe",
+    "passt.",
+    "Code",
+    "neuen",
+    "3D-Drucker",
+    "Plastikschlüssel",
+    "Tür."
+   ]
+  },
+  {
+   "text": "Das ist ein Flipper Zero, mit einer App, die einen Schlüssel auf dem Bildschirm nachzeichnet.",
+   "start": 5.773,
+   "end": 10.007,
+   "words": [
+    [
+     "Das",
+     5.773,
+     5.973
+    ],
+    [
+     "ist",
+     6.04,
+     6.173
+    ],
+    [
+     "ein",
+     6.24,
+     6.307
+    ],
+    [
+     "Flipper",
+     6.373,
+     6.64
+    ],
+    [
+     "Zero,",
+     6.773,
+     7.307
+    ],
+    [
+     "mit",
+     7.373,
+     7.44
+    ],
+    [
+     "einer",
+     7.473,
+     7.64
+    ],
+    [
+     "App,",
+     7.707,
+     7.973
+    ],
+    [
+     "die",
+     8.007,
+     8.04
+    ],
+    [
+     "einen",
+     8.073,
+     8.24
+    ],
+    [
+     "Schlüssel",
+     8.307,
+     8.573
+    ],
+    [
+     "auf",
+     8.64,
+     8.707
+    ],
+    [
+     "dem",
+     8.773,
+     8.84
+    ],
+    [
+     "Bildschirm",
+     8.907,
+     9.24
+    ],
+    [
+     "nachzeichnet.",
+     9.273,
+     10.007
+    ]
+   ],
+   "highlight": [
+    "Schlüssel",
+    "niemals",
+    "Sekunden",
+    "kopieren.",
+    "Flipper",
+    "Zero,",
+    "Bildschirm",
+    "Kerbe",
+    "passt.",
+    "Code",
+    "neuen",
+    "3D-Drucker",
+    "Plastikschlüssel",
+    "Tür."
+   ]
+  },
+  {
+   "text": "Man hält den Schlüssel ans Display und stellt jede Kerbe so lange ein, bis alles passt.",
+   "start": 10.223,
+   "end": 14.623,
+   "words": [
+    [
+     "Man",
+     10.223,
+     10.357
+    ],
+    [
+     "hält",
+     10.423,
+     10.49
+    ],
+    [
+     "den",
+     10.557,
+     10.623
+    ],
+    [
+     "Schlüssel",
+     10.69,
+     10.89
+    ],
+    [
+     "ans",
+     10.957,
+     11.09
+    ],
+    [
+     "Display",
+     11.157,
+     11.557
+    ],
+    [
+     "und",
+     11.69,
+     11.823
+    ],
+    [
+     "stellt",
+     11.857,
+     12.09
+    ],
+    [
+     "jede",
+     12.157,
+     12.29
+    ],
+    [
+     "Kerbe",
+     12.423,
+     12.69
+    ],
+    [
+     "so",
+     12.757,
+     12.89
+    ],
+    [
+     "lange",
+     12.923,
+     13.157
+    ],
+    [
+     "ein,",
+     13.257,
+     13.49
+    ],
+    [
+     "bis",
+     13.59,
+     13.69
+    ],
+    [
+     "alles",
+     13.757,
+     13.957
+    ],
+    [
+     "passt.",
+     14.023,
+     14.623
+    ]
+   ],
+   "highlight": [
+    "Schlüssel",
+    "niemals",
+    "Sekunden",
+    "kopieren.",
+    "Flipper",
+    "Zero,",
+    "Bildschirm",
+    "Kerbe",
+    "passt.",
+    "Code",
+    "neuen",
+    "3D-Drucker",
+    "Plastikschlüssel",
+    "Tür."
+   ]
+  },
+  {
+   "text": "Am Ende zeigt das Gerät den genauen Code des Schlüssels.",
+   "start": 14.843,
+   "end": 17.51,
+   "words": [
+    [
+     "Am",
+     14.843,
+     14.91
+    ],
+    [
+     "Ende",
+     14.977,
+     15.177
+    ],
+    [
+     "zeigt",
+     15.243,
+     15.443
+    ],
+    [
+     "das",
+     15.51,
+     15.577
+    ],
+    [
+     "Gerät",
+     15.643,
+     15.91
+    ],
+    [
+     "den",
+     15.977,
+     16.043
+    ],
+    [
+     "genauen",
+     16.143,
+     16.443
+    ],
+    [
+     "Code",
+     16.51,
+     16.71
+    ],
+    [
+     "des",
+     16.777,
+     16.843
+    ],
+    [
+     "Schlüssels.",
+     16.877,
+     17.51
+    ]
+   ],
+   "highlight": [
+    "Schlüssel",
+    "niemals",
+    "Sekunden",
+    "kopieren.",
+    "Flipper",
+    "Zero,",
+    "Bildschirm",
+    "Kerbe",
+    "passt.",
+    "Code",
+    "neuen",
+    "3D-Drucker",
+    "Plastikschlüssel",
+    "Tür."
+   ]
+  },
+  {
+   "text": "Damit kann man einen neuen schneiden lassen...",
+   "start": 17.733,
+   "end": 19.7,
+   "words": [
+    [
+     "Damit",
+     17.733,
+     17.967
+    ],
+    [
+     "kann",
+     18.033,
+     18.1
+    ],
+    [
+     "man",
+     18.167,
+     18.3
+    ],
+    [
+     "einen",
+     18.367,
+     18.5
+    ],
+    [
+     "neuen",
+     18.567,
+     18.7
+    ],
+    [
+     "schneiden",
+     18.767,
+     19.033
+    ],
+    [
+     "lassen...",
+     19.1,
+     19.7
+    ]
+   ],
+   "highlight": [
+    "Schlüssel",
+    "niemals",
+    "Sekunden",
+    "kopieren.",
+    "Flipper",
+    "Zero,",
+    "Bildschirm",
+    "Kerbe",
+    "passt.",
+    "Code",
+    "neuen",
+    "3D-Drucker",
+    "Plastikschlüssel",
+    "Tür."
+   ]
+  },
+  {
+   "text": "oder ihn sogar mit dem 3D-Drucker ausdrucken.",
+   "start": 19.923,
+   "end": 22.19,
+   "words": [
+    [
+     "oder",
+     19.923,
+     20.057
+    ],
+    [
+     "ihn",
+     20.123,
+     20.257
+    ],
+    [
+     "sogar",
+     20.29,
+     20.523
+    ],
+    [
+     "mit",
+     20.59,
+     20.657
+    ],
+    [
+     "dem",
+     20.723,
+     20.79
+    ],
+    [
+     "3D-Drucker",
+     20.823,
+     21.39
+    ],
+    [
+     "ausdrucken.",
+     21.457,
+     22.19
+    ]
+   ],
+   "highlight": [
+    "Schlüssel",
+    "niemals",
+    "Sekunden",
+    "kopieren.",
+    "Flipper",
+    "Zero,",
+    "Bildschirm",
+    "Kerbe",
+    "passt.",
+    "Code",
+    "neuen",
+    "3D-Drucker",
+    "Plastikschlüssel",
+    "Tür."
+   ]
+  },
+  {
+   "text": "Und dieser Plastikschlüssel öffnet tatsächlich die Tür.",
+   "start": 22.403,
+   "end": 25.17,
+   "words": [
+    [
+     "Und",
+     22.403,
+     22.503
+    ],
+    [
+     "dieser",
+     22.537,
+     22.77
+    ],
+    [
+     "Plastikschlüssel",
+     22.837,
+     23.437
+    ],
+    [
+     "öffnet",
+     23.57,
+     23.903
+    ],
+    [
+     "tatsächlich",
+     23.937,
+     24.503
+    ],
+    [
+     "die",
+     24.57,
+     24.637
+    ],
+    [
+     "Tür.",
+     24.703,
+     25.17
+    ]
+   ],
+   "highlight": [
+    "Schlüssel",
+    "niemals",
+    "Sekunden",
+    "kopieren.",
+    "Flipper",
+    "Zero,",
+    "Bildschirm",
+    "Kerbe",
+    "passt.",
+    "Code",
+    "neuen",
+    "3D-Drucker",
+    "Plastikschlüssel",
+    "Tür."
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "time": 0.1,
+   "sound": "iphone_ping",
+   "gain": 1.2
+  },
+  {
+   "time": 2.9,
+   "sound": "blub",
+   "gain": 0.7
+  },
+  {
+   "time": 2.85,
+   "sound": "swish_soft",
+   "gain": 0.3
+  },
+  {
+   "time": 5.74,
+   "sound": "swish_soft",
+   "gain": 0.3
+  },
+  {
+   "time": 10.19,
+   "sound": "swish_soft",
+   "gain": 0.3
+  },
+  {
+   "time": 14.81,
+   "sound": "swish_soft",
+   "gain": 0.3
+  },
+  {
+   "time": 17.7,
+   "sound": "swish_soft",
+   "gain": 0.3
+  },
+  {
+   "time": 19.01,
+   "sound": "swish_soft",
+   "gain": 0.3
+  },
+  {
+   "time": 19.89,
+   "sound": "swish_soft",
+   "gain": 0.3
+  },
+  {
+   "time": 20.32,
+   "sound": "swish_soft",
+   "gain": 0.3
+  },
+  {
+   "time": 22.37,
+   "sound": "swish_soft",
+   "gain": 0.3
+  },
+  {
+   "time": 14.84,
+   "sound": "tick",
+   "gain": 0.6
+  },
+  {
+   "time": 23.36,
+   "sound": "zoom_hit",
+   "gain": 0.7
+  },
+  {
+   "time": 23.41,
+   "sound": "sparkle",
+   "gain": 0.8
+  }
+ ],
+ "overlays": [
+  {
+   "style": "arrow_swing",
+   "start": 0.1,
+   "end": 1.6,
+   "x": 320,
+   "y": 640,
+   "angle": 115,
+   "angle_from": 55,
+   "size": 190,
+   "keys": [
+    [
+     0.1,
+     320,
+     640,
+     1.0
+    ],
+    [
+     0.8,
+     270,
+     660,
+     1.0
+    ],
+    [
+     1.6,
+     240,
+     650,
+     1.0
+    ]
+   ],
+   "track": [
+    320,
+    640,
+    150
+   ]
+  },
+  {
+   "style": "emoji",
+   "char": "😳",
+   "start": 2.9,
+   "end": 5.6,
+   "x": 880,
+   "y": 330,
+   "size": 180
+  },
+  {
+   "style": "emoji",
+   "char": "🔓",
+   "start": 23.36,
+   "end": 25.66,
+   "x": 880,
+   "y": 330,
+   "size": 180
+  }
+ ],
+ "zooms": [],
+ "tail": 0.529,
+ "music": {
+  "path": "music.mp3",
+  "start": 17.0,
+  "gain_db": -18,
+  "fade_in": 0.2,
+  "fade_out": 0.8,
+  "duck_threshold": 0.02,
+  "duck_ratio": 3
+ }
+}
