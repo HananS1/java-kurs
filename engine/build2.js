@@ -30,7 +30,7 @@ for (const id of IDS) {
     // Pinselfleck pro ruhiger Position
     const changed = !p || !cur || p[0] !== cur[0] || p[1] !== cur[1] || p[2] !== cur[2];
     if (blobStart && changed) { BL.push([id, ...blobStart.p, blobStart.t, t]); blobStart = null; }
-    if (p && changed) blobStart = { p, t };
+    if (p && changed) blobStart = { p, t: t + .18 };
     cur = p || cur;
   });
   if (blobStart) BL.push([id, ...blobStart.p, blobStart.t, 999]);
@@ -92,8 +92,8 @@ const $=id=>document.getElementById(id);const cl=(x,a=0,b=1)=>Math.max(a,Math.mi
 const back=x=>{x=cl(x);const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2);};
 const io=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;};
 const out=x=>1-Math.pow(1-cl(x),3);const inn=x=>cl(x)*cl(x);
-function track(steps,t){let st={x:1700,y:steps[0].y,s:steps[0].s};for(const k of steps){if(t<k.t)break;const u=k.dur?cl((t-k.t)/k.dur):1;const e=(k.ease==='in'?inn:k.ease)(u);
- st={x:st.x+(k.x-st.x)*e,y:st.y+(k.y-st.y)*e,s:st.s+(k.s-st.s)*e};if(u<1)break;}return st;}
+function track(steps,t){let st={x:1700,y:steps[0].y,s:steps[0].s};for(let j=0;j<steps.length;j++){const k=steps[j];if(t<k.t)break;const u=k.dur?cl((t-k.t)/k.dur):1;const e=(k.ease==='in'?inn:k.ease)(u);
+ st={x:st.x+(k.x-st.x)*e,y:st.y+(k.y-st.y)*e,s:st.s+(k.s-st.s)*e};if(u<1&&!(steps[j+1]&&t>=steps[j+1].t))break;}return st;}
 const PL=${JSON.stringify(PL)};const DIM=${JSON.stringify(DIM)};const F=${F};
 const TR=${trJs.replace(/ease:in\b/g, "ease:'in'")};const ARR=${JSON.stringify(ARR)};const BL=${JSON.stringify(BL)};const MLV=${JSON.stringify(MOUTH.map(v => VL.indexOf(v)))};
 const LEAN={duda:-5,geld:4,oben:6,denken:-3,schock:0,daumen:-4,cool:-3,lachen:3,runter:-2,zucken:0};
@@ -106,7 +106,7 @@ function caption(t){const el=$('cap');let i=-1;for(let k=0;k<WORDS.length;k++)if
  if(t>=(nx<WORDS.length?WORDS[nx][1]-0.03:99)||t>WORDS[Math.max(i,nx-1)][2]+0.35){el.innerHTML='';return;}
  const s0=(DISP[i]!==undefined?DISP[i]:WORDS[i][0]).toUpperCase().replace(/[.,!:?]/g,'');const C=document.createElement('canvas').getContext('2d');let fs=118;C.font=fs+'px CAP';const w=C.measureText(s0).width;if(w>900)fs=fs*900/w;
  const age=t-WORDS[i][1];const s=age<0.1?0.6+0.4*back(age/0.1):1;
- el.innerHTML=\`<g transform="translate(540 \${1000+Math.sin(t*3.4)*9}) rotate(\${(Math.sin(t*2.3+i*1.7)*3).toFixed(2)}) scale(\${s})"><text text-anchor="middle" font-family="CAP" font-size="\${fs}" fill="\${KEY.has(i)?'#ffd60a':'#fff'}" stroke="#111" stroke-width="16" paint-order="stroke">\${s0}</text></g>\`;}
+ el.innerHTML=\`<g transform="translate(540 \${1072+Math.sin(t*3.4)*7}) rotate(\${(Math.sin(t*2.3+i*1.7)*3).toFixed(2)}) scale(\${s})"><text text-anchor="middle" font-family="CAP" font-size="\${fs}" fill="\${KEY.has(i)?'#ffd60a':'#fff'}" stroke="#111" stroke-width="16" paint-order="stroke">\${s0}</text></g>\`;}
 function lerpK(keys,t){if(t<=keys[0][0])return keys[0][1];for(let i=1;i<keys.length;i++){if(t<keys[i][0]){const a=keys[i-1],b=keys[i];const u=(t-a[0])/(b[0]-a[0]);const e=u<.5?4*u*u*u:1-Math.pow(-2*u+2,3)/2;return a[1]+(b[1]-a[1])*e;}}return keys[keys.length-1][1];}
 function ANIMATE(t){(PL.ANIM||[]).forEach(([id,ty,keys,ex])=>{const el=$(id);if(!el)return;const v=lerpK(keys,t);
  if(ty==='rot')el.setAttribute('transform',\`rotate(\${v} \${ex[0]} \${ex[1]})\`);
