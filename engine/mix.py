@@ -10,7 +10,7 @@ for i, (k, t, v) in enumerate(PL['SFX']):
 n = len(PL['SFX'])
 flt.append(f'[0]aformat=channel_layouts=stereo,loudnorm=I=-16:TP=-2,apad,atrim=0:{dur},asplit=2[v][vk]')
 # Musik: auf -25 LUFS, weich ein-/ausblenden, unter der Stimme etwas abgesenkt (Sidechain)
-flt.append(f'[1]aformat=channel_layouts=stereo,atrim=0:{dur},loudnorm=I=-25:TP=-4,afade=t=in:d=0.4,afade=t=out:st={dur-1.2}:d=1.2[m0]')
+flt.append(f'[1]aformat=channel_layouts=stereo,atrim=0:{dur},loudnorm=I={os.environ.get('MUSIC_LUFS','-25')}:TP=-4,afade=t=in:d=0.4,afade=t=out:st={dur-1.2}:d=1.2[m0]')
 flt.append('[m0][vk]sidechaincompress=threshold=0.03:ratio=3:attack=30:release=350:makeup=1[m]')
 flt.append('[v][m]' + ''.join(f'[s{i}]' for i in range(n)) + f'amix=inputs={n+2}:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5[o]')
 subprocess.run(['ffmpeg', '-v', 'error', '-y', *inp, '-filter_complex', ';'.join(flt), '-map', '[o]', '-ar', '44100', '-t', str(dur), f'{D}/mix.wav'], check=True)
