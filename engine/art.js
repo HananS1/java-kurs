@@ -135,4 +135,43 @@ Object.assign(DIM, { crispi: [250, 480], basket: [190, 470], scratch: [200, 390]
   pricecmp: [380, 470], flame: [180, 460], family: [280, 400], dual: [290, 420] });
 Object.assign(COL, { crispi: '#7ec8ff', basket: '#e88a8a', scratch: '#e88a8a', eye: '#f2c94c', table: '#f2a65a', fridge: '#7ec8ff', dish: '#a98ad8', jug: '#7ec8ff', plates: '#f2c94c',
   pricecmp: '#f2c94c', flame: '#e88a8a', family: '#a98ad8', dual: '#6cc070' });
+// --- Handy laden ---
+const phone = (inner = '', dx = 0, dy = 0, s = 1) => `<g transform="translate(${dx} ${dy}) scale(${s})"><rect x="-95" y="-400" width="190" height="380" rx="30" fill="#222" ${OL}/><rect x="-80" y="-380" width="160" height="340" rx="18" fill="#7ec8ff"/>
+ <rect x="-28" y="-392" width="56" height="10" rx="5" fill="#111"/>${inner}</g>`;
+const batIcon = (lvl, col) => `<g transform="translate(0 -215)"><rect x="-36" y="-60" width="72" height="120" rx="10" fill="#fff" stroke="#111" stroke-width="6"/><rect x="-14" y="-72" width="28" height="12" rx="4" fill="#111"/>
+ <rect x="-28" y="${52 - lvl * 1.04}" width="56" height="${lvl * 1.04}" rx="5" fill="${col}"/><path d="M6 -30 L-14 4 L2 4 L-6 34 L16 -4 L0 -4 Z" fill="#ffd60a" stroke="#111" stroke-width="4"/></g>`;
+const cable = p => phone(batIcon(60, '#2fb34a')) + `<path id="${p}_c" d="M0 -20 Q0 60 120 60 Q230 60 230 -40" stroke="#111" stroke-width="14" fill="none" stroke-linecap="round"/>
+ <rect x="200" y="-110" width="60" height="80" rx="12" fill="#fff" ${OL}/>${[0, 1, 2].map(i => `<circle id="${p}_d${i}" cx="${[60, 150, 225][i]}" cy="${[52, 58, 10][i]}" r="10" fill="#ffd60a" stroke="#111" stroke-width="4"/>`).join('')}`;
+const fast = p => phone(batIcon(80, '#2fb34a'), -100) + `<path d="M-100 -20 Q-100 50 20 50 Q120 50 120 -30" stroke="#111" stroke-width="16" fill="none" stroke-linecap="round"/>
+ <rect x="50" y="-230" width="150" height="200" rx="26" fill="#fff" ${OL}/><g id="${p}_z"><path d="M140 -400 L60 -280 L115 -280 L80 -170 L190 -320 L130 -320 L170 -400 Z" fill="#ffd60a" ${OL}/></g>
+ <text x="125" y="-110" text-anchor="middle" font-family="AN" font-size="56" fill="#111">W+</text>`;
+const pad = p => `<ellipse cx="0" cy="-45" rx="230" ry="50" fill="#333" ${OL}/><ellipse cx="0" cy="-60" rx="200" ry="38" fill="#444"/><circle cx="160" cy="-30" r="9" fill="#3aff6a"/>
+ <g id="${p}_ph" transform="rotate(0 0 -80)"><rect x="-185" y="-125" width="370" height="105" rx="26" fill="#222" ${OL}/><rect x="-168" y="-112" width="336" height="80" rx="16" fill="#7ec8ff"/><circle cx="-150" cy="-72" r="7" fill="#111"/></g>
+ <g id="${p}_hw" opacity="0">${[-120, 0, 120].map(x => `<path d="M${x} -170 q-25 -40 0 -80 q25 -40 0 -80" stroke="#e5312f" stroke-width="12" fill="none" stroke-linecap="round"/>`).join('')}</g>`;
+const therm = p => `<rect x="-45" y="-500" width="90" height="420" rx="45" fill="#fff" ${OL}/><circle cx="0" cy="-90" r="80" fill="#e5312f" ${OL}/>
+ <path id="${p}_m" d="M0 -110 L0 -460" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100" stroke="#e5312f" stroke-width="44" stroke-linecap="round"/>
+ ${[0, 1, 2, 3, 4].map(i => `<path d="M45 ${-170 - i * 65} l35 0" stroke="#111" stroke-width="7" stroke-linecap="round"/>`).join('')}`;
+const bat = p => `<rect x="-230" y="-300" width="420" height="230" rx="34" fill="#fff" ${OL} stroke-width="12"/><rect x="190" y="-225" width="40" height="80" rx="10" fill="#111"/>
+ <path id="${p}_f" d="M-195 -185 L155 -185" pathLength="100" stroke-dasharray="100" stroke-dashoffset="0" stroke="#2fb34a" stroke-width="170"/>
+ <text x="-20" y="-160" text-anchor="middle" font-family="AN" font-size="70" fill="#fff" stroke="#111" stroke-width="8" paint-order="stroke">AKKU</text>`;
+const clock = p => `<circle cx="0" cy="-210" r="180" fill="#fff" ${OL} stroke-width="12"/>${Array.from({ length: 12 }, (_, i) => `<path transform="rotate(${i * 30} 0 -210)" d="M0 -375 L0 -350" stroke="#111" stroke-width="8"/>`).join('')}
+ <g id="${p}_h"><path d="M0 -210 L0 -330" stroke="#e5312f" stroke-width="12" stroke-linecap="round"/></g><path d="M0 -210 L70 -210" stroke="#111" stroke-width="14" stroke-linecap="round"/><circle cx="0" cy="-210" r="16" fill="#111"/>`;
+const toggle = p => `<rect x="-300" y="-330" width="600" height="300" rx="36" fill="#fff" ${OL}/><text x="-260" y="-240" font-family="AN" font-size="54" fill="#111">LADELIMIT</text>
+ <text x="-260" y="-90" font-family="AN" font-size="120" fill="#2fb34a" stroke="#111" stroke-width="6" paint-order="stroke">80 %</text>
+ <rect x="80" y="-170" width="180" height="96" rx="48" fill="#bbb" ${OL}/><rect id="${p}_g" x="80" y="-170" width="180" height="96" rx="48" fill="#2fb34a" opacity="0" ${OL}/>
+ <g id="${p}_k"><circle cx="128" cy="-122" r="40" fill="#fff" ${OL} stroke-width="6"/></g>`;
+const brands = p => phone(`<text x="0" y="-200" text-anchor="middle" font-family="AN" font-size="40" fill="#111"></text>`, -170, 0, .95) + phone('', 170, 0, .95) +
+ `<g transform="translate(-170 -460)"><rect x="-110" y="-38" width="220" height="70" rx="12" fill="#111" ${OL} stroke-width="6"/><text text-anchor="middle" y="20" font-family="AN" font-size="50" fill="#fff">iPHONE</text></g>
+ <g transform="translate(170 -460)"><rect x="-120" y="-38" width="240" height="70" rx="12" fill="#1428a0" ${OL} stroke-width="6"/><text text-anchor="middle" y="20" font-family="AN" font-size="50" fill="#fff">SAMSUNG</text></g>
+ ${[-170, 170].map(x => `<g transform="translate(${x} -215)"><text text-anchor="middle" y="20" font-family="AN" font-size="70" fill="#2fb34a" stroke="#111" stroke-width="6" paint-order="stroke">80%</text></g>`).join('')}`;
+const bat100 = p => bat(p) + `<text x="-20" y="-330" text-anchor="middle" font-family="AN" font-size="90" fill="#e5312f" stroke="#111" stroke-width="7" paint-order="stroke">100%</text>
+ ${[[-230, -320], [230, -290], [215, -90]].map(([x, y], i) => `<path id="${p}_s${i}" d="M${x} ${y} q-18 30 0 44 q18 -14 0 -44 Z" fill="#7ec8ff" ${OL} stroke-width="5"/>`).join('')}`;
+const redX = p => `<g id="${p}_x" transform="translate(0 -200) scale(0)"><path d="M-110 -110 L110 110 M110 -110 L-110 110" stroke="#e5312f" stroke-width="34" stroke-linecap="round"/></g>`;
+const pillow = p => `<path d="M-230 -60 Q-260 -200 -200 -300 Q0 -270 200 -300 Q260 -200 230 -60 Q0 -30 -230 -60 Z" fill="#f4f4f4" ${OL}/><g transform="translate(40 -150) rotate(80) scale(.45)"><rect x="-95" y="-200" width="190" height="380" rx="30" fill="#222" ${OL}/></g>` + redX(p);
+const sun = p => `<circle cx="0" cy="-200" r="110" fill="#ffd60a" ${OL}/>${Array.from({ length: 10 }, (_, i) => `<path transform="rotate(${i * 36} 0 -200)" d="M0 -340 L0 -380" stroke="#ff9f1a" stroke-width="18" stroke-linecap="round"/>`).join('')}` + redX(p);
+Object.assign(ART, { cable, fast, pad, therm, bat, clock, toggle, brands, bat100, pillow, sun });
+Object.assign(DIM, { cable: [270, 420], fast: [210, 420], pad: [240, 300], therm: [130, 500], bat: [240, 300], clock: [190, 400], toggle: [310, 330], brands: [290, 500], bat100: [250, 380],
+  pillow: [260, 320], sun: [200, 400] });
+Object.assign(COL, { cable: '#6cc070', fast: '#f2c94c', pad: '#a98ad8', therm: '#e88a8a', bat: '#6cc070', clock: '#7ec8ff', toggle: '#6cc070', brands: '#7ec8ff', bat100: '#e88a8a',
+  pillow: '#a98ad8', sun: '#f2a65a' });
 module.exports = { ART, DIM, COL };

@@ -112,6 +112,7 @@ function ANIMATE(t){(PL.ANIM||[]).forEach(([id,ty,keys,ex])=>{const el=$(id);if(
  if(ty==='rot')el.setAttribute('transform',\`rotate(\${v} \${ex[0]} \${ex[1]})\`);
  else if(ty==='dash')el.setAttribute('stroke-dashoffset',100-v);
  else if(ty==='op')el.setAttribute('opacity',v);
+ else if(ty==='tx')el.setAttribute('transform',\`translate(\${v} 0)\`);
  else if(ty==='ty')el.setAttribute('transform',\`translate(\${ex?ex[0]*v:0} \${v})\`);
  else if(ty==='sc')el.setAttribute('transform',\`translate(\${ex[0]} \${ex[1]}) scale(\${v})\`);});}
 function render(t){
