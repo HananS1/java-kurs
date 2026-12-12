@@ -1,10 +1,10 @@
 # Pipeline: Stimme (wav) + ElevenLabs-Wortzeiten -> Pausen raus, schneller, Laute ausgerichtet, Mundformen.
 # python3 prep.py ORDNER   (erwartet ORDNER/voice.wav und ORDNER/words.json)
 import sys, os, json, re, wave, subprocess, numpy as np
-D = sys.argv[1]; TEMPO = float(os.environ.get('TEMPO', 1.12))
+D = sys.argv[1]; TEMPO = float(os.environ.get('TEMPO', 1.12)); HOOK_END = float(os.environ.get('HOOK_END', 0))
 ALIGN = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'align.py')
 W = [(w['text'], w['start'], w['end']) for w in json.load(open(f'{D}/words.json'))['words'] if not w['text'].startswith('[')]
-# --- Pausen kürzen (Stille > 0.07 s -> 0.04 s), dann Tempo ---
+# --- Pausen kürzen (Stille > 0.06 s -> 0.04 s, in der Hook -> 0.015 s), dann Tempo ---
 w = wave.open(f'{D}/voice.wav'); sr = w.getframerate(); x = np.frombuffer(w.readframes(w.getnframes()), np.int16)
 if w.getnchannels() > 1: x = x.reshape(-1, w.getnchannels()).mean(1).astype(np.int16)
 h = int(0.01 * sr); xf = x.astype(float)
@@ -15,7 +15,8 @@ while i < len(q):
         j = i
         while j < len(q) and q[j]: j += 1
         a, b = i*0.01, j*0.01
-        if b - a > 0.07: m = (a+b)/2; cuts.append((m-(b-a-0.04)/2, m+(b-a-0.04)/2))
+        g = 0.015 if b <= HOOK_END else 0.04   # in der Hook (bis HOOK_END s): praktisch keine Pausen
+        if b - a > g + 0.02: m = (a+b)/2; cuts.append((m-(b-a-g)/2, m+(b-a-g)/2))
         i = j
     else: i += 1
 keep = []; last = 0.0
