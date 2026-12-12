@@ -30,10 +30,12 @@ const solo = (x1, y1, x2, y2, w) => `<path d="M${x1} ${y1} L${x2} ${y2}" stroke=
 // Figur v8: Ballon-Körper, sichtbare Arme mit eigener Umrandung, Comic-Handschuhe (Micky-Stil) mit Bündchen.
 // Alle Umrandungen so dick wie beim Kopf (13 px).
 const LW = 13, GR = '#dbe3ea';
-const torso = `<path d="M458 562 Q372 574 364 662 Q352 800 362 1010 L718 1010 Q728 800 716 662 Q708 574 622 562 Z" fill="#fff" stroke="${K}" stroke-width="${LW}" stroke-linejoin="round"/>`;
+const TD = 'M458 562 Q372 574 364 662 Q352 800 362 1010 L718 1010 Q728 800 716 662 Q708 574 622 562 Z';
+const torso = { o: `<path d="${TD}" fill="${K}" stroke="${K}" stroke-width="${2 * LW}" stroke-linejoin="round"/>`, f: `<path d="${TD}" fill="#fff"/>` };
 const AW = 66;
-const tube = (d) => `<path d="${d}" fill="none" stroke="${K}" stroke-width="${AW + 2 * LW}" stroke-linecap="round" stroke-linejoin="round"/><path d="${d}" fill="none" stroke="#fff" stroke-width="${AW}" stroke-linecap="round" stroke-linejoin="round"/>`;
-const LS = [404, 652], RS = [676, 652], GS = 1.5;
+const tube = (d) => ({ o: `<path d="${d}" fill="none" stroke="${K}" stroke-width="${AW + 2 * LW}" stroke-linecap="round" stroke-linejoin="round"/>`, f: `<path d="${d}" fill="none" stroke="#fff" stroke-width="${AW}" stroke-linecap="round" stroke-linejoin="round"/>` });
+const SHM = `<defs><radialGradient id="shg"><stop offset=".72" stop-color="#000"/><stop offset="1" stop-color="#fff"/></radialGradient><mask id="shm" maskUnits="userSpaceOnUse" x="-200" y="-200" width="1500" height="1500"><rect x="-200" y="-200" width="1500" height="1500" fill="#fff"/><circle cx="404" cy="652" r="115" fill="url(#shg)"/><circle cx="676" cy="652" r="115" fill="url(#shg)"/></mask></defs>`;
+const LS = [404, 652], RS = [676, 652], GS = 1.25;
 // Handschuh: Teile verschmelzen zu einer Form (Umriss, grauer Schatten, weiß), dann Falten-Linien, dann Bündchen
 const E = (cx, cy, rx, ry) => ({ t: 'e', cx, cy, rx, ry });
 const C = (x1, y1, x2, y2, w) => ({ t: 'c', x1, y1, x2, y2, w });
@@ -56,8 +58,8 @@ const GL = {
 const cuff = (s) => `<rect x="-42" y="44" width="84" height="34" rx="15" fill="#fff" stroke="${K}" stroke-width="${LW / s}"/><path d="M-30 70 L30 70" stroke="${GR}" stroke-width="8" stroke-linecap="round"/>`;
 function glove(kind, x, y, r = 0, s = 1, mir = false) {
   const g = GL[kind], p = g.parts;
-  const shape = layer(p, K, 2 * LW / s) + layer(p, GR, 0) + `<g transform="translate(3 -3) scale(.95)">${layer(p, '#fff', 0)}</g>`;
-  return `<g transform="translate(${x} ${y}) rotate(${r}) scale(${mir ? -s : s} ${s})">${shape}${g.lines}${cuff(s)}</g>`;
+  const shape = layer(p, K, 2 * LW / s) + layer(p, '#fff', 0);
+  return `<g transform="translate(${x} ${y}) rotate(${r}) scale(${mir ? -s : s} ${s})">${shape}${g.lines}</g>`;
 }
 // Handgelenk-Punkt (wo der Arm endet) zu einer Hand
 const wrist = (x, y, r = 0, s = 1) => { const a = r * Math.PI / 180, d = 62 * s * GS; return [x - Math.sin(a) * d, y + Math.cos(a) * d]; };
@@ -70,7 +72,8 @@ const sweat = (x, y) => `<path d="M${x} ${y} q-18 30 0 40 q18 -10 0 -40 Z" fill=
 const H = (e, m, b = [], x = '', tilt = 0) => `<g transform="translate(0 80)">${head(e, m, b, x, tilt)}</g>`;
 const G = (h) => glove(h[0], h[1], h[2], h[3] || 0, (h[5] || 1) * GS, h[4]);
 // Reihenfolge: Körper, Arme, Kopf, Hände
-const pose = (arms, face, hands = []) => torso + arms.join('') + face + hands.map(G).join('');
+const pose = (arms, face, hands = []) => SHM + torso.o + arms.map(a => a.o).join('') + torso.f + arms.map(a => a.f).join('')
+  + `<g mask="url(#shm)">${arms.map(a => a.o + a.f).join('')}</g>` + face + hands.map(G).join('');
 const hT = ['thumb', 850, 470, 8, false], hP = ['point', 850, 370, 6, false], hD = ['thumb', 856, 820, 180, true];
 const hS1 = ['open', 245, 420, -18, true], hS2 = ['open', 835, 420, 18, false];
 const hP1 = ['open', 265, 320, -14, true], hP2 = ['open', 815, 320, 14, false];
