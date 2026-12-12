@@ -70,7 +70,7 @@ SFX = [('click',S[0],.45),('pop',S[5],.4),('blubb',S[9],.35),('swish',K(12),.3),
 # Bewegte Bilder: eigener passender Sound (ElevenLabs-SFX, auf -18 LUFS normalisiert)
 SFX += [('g_charge', S[24]-.05, .4)]                                  # Akku füllt sich
 SFX += [('g_tracker', S[51], .35)]                                    # Tracker piept
-SFX += [('g_bass', S[79], .35), ('g_bass', S[79]+2.6, .25)]           # Lautsprecher-Beat
+SFX += [('g_melody', S[79], .32)]                                    # Lautsprecher spielt kleine Melodie
 SFX += [('g_led', t, .35) for t in COLS]                              # LED-Farbwechsel
 SFX += [('g_noise', S[126]-2.4, .4)]                                  # Lärm -> Stille
 SFX += [('g_spark', S[150], .45)]                                     # wird heiß
