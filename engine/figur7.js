@@ -29,17 +29,34 @@ const SH = (el) => ({ o: el.replace('/>', ` fill="${K}" stroke="${K}" stroke-wid
 const solo = (x1, y1, x2, y2, w) => `<path d="M${x1} ${y1} L${x2} ${y2}" stroke="${K}" stroke-width="${w + 12}" stroke-linecap="round"/><path d="M${x1} ${y1} L${x2} ${y2}" stroke="#fff" stroke-width="${w}" stroke-linecap="round"/>`;
 // Figur v7 "Ballon": runder, weicher Körper, Arme als glatte Schläuche, Hände als runde Fäustlinge – keine Finger- oder Gelenkstriche.
 const torso = SH(`<path d="M470 560 Q392 580 378 650 Q362 730 372 830 Q382 930 398 1010 L682 1010 Q698 930 708 830 Q718 730 702 650 Q688 580 610 560 Z"/>`);
-const hand = (x, y, r, s, parts, det = '') => ({ tf: `translate(${x} ${y}) rotate(${r}) scale(${s})`, parts, det });
-const ball = (x, y, r = 0, s = 1) => hand(x, y, r, s, [SH(`<ellipse cx="0" cy="0" rx="54" ry="56"/>`)]);
-const pointH = (x, y, r = 0, s = 1) => hand(x, y, r, s, [SH(`<ellipse cx="0" cy="-8" rx="50" ry="62"/>`)]);
-const thumbH = (x, y, r = 0, s = 1) => hand(x, y, r, s, [cap(-24, -20, -24, -100, 40), SH(`<ellipse cx="0" cy="8" rx="54" ry="56"/>`)]);
-const palmH = (x, y, r = 0, s = 1) => hand(x, y, r, s, [cap(-40, 12, -84, -18, 36), SH(`<ellipse cx="0" cy="0" rx="58" ry="62"/>`)]);
+// Comic-Hände (Micky-Maus-Stil): runde Handfläche, dicke runde Finger, Daumen. Nur zwischen den Fingern Linien, sonst glatt.
+const fg = (x1, y1, x2, y2, w = 34) => solo(x1, y1, x2, y2, w);
+const pal = (rx = 50, ry = 48, cy = 0) => SH(`<ellipse cx="0" cy="${cy}" rx="${rx}" ry="${ry}"/>`);
+// back = hinter Arm/Hand, parts = verschmilzt mit dem Arm, top = vorne
+const hand = (x, y, r, s, parts, back = '', top = '', mir = false) => ({ tf: `translate(${x} ${y}) rotate(${r}) scale(${(mir ? -1 : 1) * s * 1.4} ${s * 1.4})`, parts, back, top });
+// Faust von vorne: Knöchel oben, Daumen quer davor
+const ball = (x, y, r = 0, s = 1) => hand(x, y, r, s, [pal(52, 50)], '',
+  fg(-31, -34, -31, -12, 26) + fg(-10, -38, -10, -14, 26) + fg(11, -38, 11, -14, 26) + fg(31, -34, 31, -12, 26) + fg(-34, 16, 10, 8, 28));
+// Zeigefinger nach oben, Daumen hält die anderen Finger
+const pointH = (x, y, r = 0, s = 1) => hand(x, y, r, s, [pal(48, 46)], fg(-6, -20, -6, -96, 34),
+  fg(10, -28, 34, -24, 24) + fg(10, -8, 36, -4, 24) + fg(-40, 4, 4, -6, 26), x < 540);
+// Daumen hoch: Faust seitlich, eingerollte Finger als Röllchen, Daumen nach oben
+const thumbH = (x, y, r = 0, s = 1) => hand(x, y, r, s, [pal(48, 50, 6)], fg(-16, -22, -20, -90, 36),
+  fg(-6, -22, 38, -22, 26) + fg(-6, 2, 40, 2, 26) + fg(-6, 26, 36, 26, 26), x < 540);
+// offene Hand: vier Finger gespreizt, Daumen innen
+const palmH = (x, y, r = 0, s = 1) => {
+  const m = x < 540;
+  return hand(x, y, r, s, [pal(52, 50)], fg(-34, -24, -50, -82) + fg(-12, -32, -16, -100) + fg(12, -32, 16, -100) + fg(34, -24, 50, -84),
+    fg(34, 6, 66, -26, 36), m);
+};
 const fistH = ball, youH = (x, y) => ball(x, y, 0, 1.15);
 function pose(arms, hands, face, front = []) {
   const all = [torso, ...arms];
   const sil = (k) => all.map(p => p[k]).join('') + hands.map(h => `<g transform="${h.tf}">${h.parts.map(p => p[k]).join('')}</g>`).join('');
-  const fr = front.map(h => h.tf !== undefined ? `<g transform="${h.tf}">${h.parts.map(p => p.o).join('')}${h.parts.map(p => p.f).join('')}</g>` : h.o + h.f).join('');
-  return sil('o') + sil('f') + face + fr;
+  const bk = hands.map(h => h.back ? `<g transform="${h.tf}">${h.back}</g>` : '').join('');
+  const tp = hands.map(h => h.top ? `<g transform="${h.tf}">${h.top}</g>` : '').join('');
+  const fr = front.map(h => h.tf !== undefined ? `${h.back ? `<g transform="${h.tf}">${h.back}</g>` : ''}<g transform="${h.tf}">${h.parts.map(p => p.o).join('')}${h.parts.map(p => p.f).join('')}${h.top || ''}</g>` : h.o + h.f).join('');
+  return bk + sil('o') + sil('f') + face + tp + fr;
 }
 const L0 = 'M405 670', R0 = 'M675 670';
 const armDown = T(L0 + ' Q352 840 358 1010', 84);
