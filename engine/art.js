@@ -174,4 +174,43 @@ Object.assign(DIM, { cable: [270, 420], fast: [210, 420], pad: [240, 300], therm
   pillow: [260, 320], sun: [200, 400] });
 Object.assign(COL, { cable: '#6cc070', fast: '#f2c94c', pad: '#a98ad8', therm: '#e88a8a', bat: '#6cc070', clock: '#7ec8ff', toggle: '#6cc070', brands: '#7ec8ff', bat100: '#e88a8a',
   pillow: '#a98ad8', sun: '#f2a65a' });
+
+// --- RAM-Video ---
+const ramStick = (p, badge = '') => `<g transform="translate(0 -60)"><rect x="-270" y="-170" width="540" height="150" rx="10" fill="#2f8f4e" ${OL}/>
+ ${Array.from({ length: 6 }, (_, i) => `<rect x="${-240 + i * 82}" y="-150" width="64" height="84" rx="6" fill="#1c1c1c" stroke="#111" stroke-width="5"/>`).join('')}
+ ${Array.from({ length: 26 }, (_, i) => `<rect x="${-258 + i * 20}" y="-44" width="11" height="24" fill="#f2c94c" stroke="#8a6d1a" stroke-width="2"/>`).join('')}
+ <rect x="-14" y="-46" width="28" height="30" fill="#f6f1e6"/><path d="M-270 -170 L270 -170" stroke="#111" stroke-width="8"/>
+ <text x="-252" y="-62" font-family="AN" font-size="26" fill="#d7f5df">DDR5 · 32 GB</text></g>${badge}`;
+const ram = p => ramStick(p, `<g transform="translate(205 -290)"><g id="${p}_b" transform="scale(0)"><circle r="78" fill="#e5312f" ${OL}/><text text-anchor="middle" y="28" font-family="AN" font-size="80" fill="#fff">×5</text></g></g>`);
+const ramx = p => ramStick(p) + redX(p);
+const ptag = (txt, col) => p => `<g transform="translate(0 -170)">${tag(txt, col)}</g>`;
+const chartup = p => { const pts = [[-220, -105], [-160, -112], [-100, -108], [-40, -140], [20, -175], [80, -225], [140, -270], [200, -320]].map(a => a.join(',')).join(' ');
+ return `<rect x="-260" y="-370" width="520" height="350" rx="18" fill="#fff" ${OL}/><path d="M-230 -50 L235 -50" stroke="#bbb" stroke-width="4"/>
+ <polyline id="${p}_p" points="${pts}" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100" fill="none" stroke="#e5312f" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/>
+ <text x="-225" y="-330" font-family="AN" font-size="40" fill="#111">RAM-PREIS</text><text x="-225" y="-62" font-family="AN" font-size="30" fill="#666">2025</text><text x="230" y="-62" text-anchor="end" font-family="AN" font-size="30" fill="#666">HEUTE</text>`; };
+const chartfc = p => { const pts = [[-220, -300], [-150, -300], [-80, -310], [-10, -330], [60, -340], [100, -342], [150, -250], [210, -150]].map(a => a.join(',')).join(' ');
+ return `<rect x="-260" y="-390" width="520" height="370" rx="18" fill="#fff" ${OL}/><path d="M-50 -360 L-50 -55 M110 -360 L110 -55" stroke="#ccc" stroke-width="4" stroke-dasharray="10 8"/>
+ <polyline id="${p}_p" points="${pts}" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100" fill="none" stroke="#2f7bff" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/>
+ ${[['2026', -150], ['2027', 30], ['2028', 185]].map(([y, x]) => `<text x="${x}" y="-60" text-anchor="middle" font-family="AN" font-size="38" fill="#111">${y}</text>`).join('')}`; };
+const server = p => [-150, 150].map((x, k) => `<g transform="translate(${x} 0)"><rect x="-120" y="-520" width="240" height="500" rx="16" fill="#2b2f36" ${OL}/>
+ ${Array.from({ length: 6 }, (_, i) => `<rect x="-95" y="${-495 + i * 78}" width="190" height="58" rx="8" fill="#3c424b" stroke="#111" stroke-width="5"/><circle id="${p}_l${k * 6 + i}" cx="${60}" cy="${-466 + i * 78}" r="10" fill="#3aff6a"/><path d="M-75 ${-466 + i * 78} L20 ${-466 + i * 78}" stroke="#222" stroke-width="8" stroke-linecap="round"/>`).join('')}</g>`).join('')
+ + `<g transform="translate(0 -560) rotate(-5)"><rect x="-80" y="-56" width="160" height="96" rx="16" fill="#a98ad8" ${OL}/><text text-anchor="middle" y="24" font-family="AN" font-size="74" fill="#fff" stroke="#111" stroke-width="6" paint-order="stroke">KI</text></g>`;
+const factory = p => `<path d="M-250 -20 L-250 -260 L-150 -200 L-150 -260 L-50 -200 L-50 -260 L50 -200 L50 -380 L130 -380 L130 -200 L250 -200 L250 -20 Z" fill="#d9d9d9" ${OL}/>
+ <g id="${p}_s"><circle cx="90" cy="-430" r="26" fill="#eee" stroke="#111" stroke-width="5"/><circle cx="120" cy="-480" r="34" fill="#eee" stroke="#111" stroke-width="5"/></g>
+ ${[-200, -100, 0].map(x => `<rect x="${x}" y="-150" width="60" height="50" fill="#9ad8ff" stroke="#111" stroke-width="5"/>`).join('')}<rect x="150" y="-120" width="70" height="100" fill="#8a5a3a" stroke="#111" stroke-width="6"/>
+ <text x="-110" y="-40" text-anchor="middle" font-family="AN" font-size="40" fill="#111">HERSTELLER</text>`;
+const us = p => person(-130, 1) + person(130, 1) + `<g transform="translate(0 -40) scale(.32)">${ramStick(p)}</g>`;
+const gpu = p => `<rect x="-280" y="-300" width="560" height="230" rx="26" fill="#2b2b2b" ${OL}/><rect x="-280" y="-70" width="380" height="30" fill="#2f8f4e" stroke="#111" stroke-width="6"/>
+ ${Array.from({ length: 16 }, (_, i) => `<rect x="${-260 + i * 20}" y="-44" width="11" height="18" fill="#f2c94c"/>`).join('')}
+ ${[-130, 130].map((x, k) => `<circle cx="${x}" cy="-185" r="98" fill="#444" stroke="#111" stroke-width="7"/><g id="${p}_f${k}">${Array.from({ length: 7 }, (_, i) => `<path transform="rotate(${i * 51.4} ${x} -185)" d="M${x} -185 Q${x + 20} -240 ${x + 5} -275 Q${x - 25} -240 ${x} -185 Z" fill="#9aa0a6" stroke="#111" stroke-width="3"/>`).join('')}<circle cx="${x}" cy="-185" r="24" fill="#222" stroke="#111" stroke-width="4"/></g>`).join('')}`;
+const pc = p => `<rect x="-300" y="-450" width="400" height="280" rx="18" fill="#222" ${OL}/><rect x="-280" y="-430" width="360" height="240" rx="8" fill="#7ec8ff"/>
+ <path d="M-100 -170 L-100 -80 M-180 -60 L-20 -60" stroke="#111" stroke-width="18" stroke-linecap="round"/>
+ <rect x="140" y="-420" width="160" height="400" rx="16" fill="#2b2b2b" ${OL}/><circle cx="220" cy="-370" r="12" fill="#3aff6a"/><path d="M170 -310 L270 -310 M170 -280 L270 -280" stroke="#555" stroke-width="6"/>`;
+const pcok = p => pc(p) + `<g transform="translate(-100 -320)"><g id="${p}_k" transform="scale(0)"><circle r="80" fill="#2fb34a" ${OL}/><path d="M-36 0 L-8 28 L40 -28" stroke="#fff" stroke-width="20" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></g>`;
+const cart = p => `<path d="M-260 -360 L-190 -360 L-130 -110 L170 -110 L220 -300 L-170 -300" stroke="#111" stroke-width="16" fill="#fff" stroke-linejoin="round" stroke-linecap="round"/>
+ <path d="M-120 -230 L190 -230" stroke="#111" stroke-width="8"/><circle cx="-100" cy="-60" r="34" fill="#444" ${OL}/><circle cx="140" cy="-60" r="34" fill="#444" ${OL}/>
+ <g transform="translate(40 -270) scale(.3) rotate(-10)">${ramStick(p)}</g>`;
+Object.assign(ART, { ram, ramx, tag100: ptag('100€', '#2fb34a'), tag500: ptag('500€', '#e5312f'), chartup, chartfc, server, factory, us, gpu, pc, pcok, cart });
+Object.assign(DIM, { ram: [280, 360], ramx: [280, 330], tag100: [170, 240], tag500: [170, 240], chartup: [270, 380], chartfc: [270, 400], server: [280, 620], factory: [260, 520], us: [200, 400], gpu: [290, 300], pc: [310, 460], pcok: [310, 460], cart: [270, 400] });
+Object.assign(COL, { ram: '#6cc070', ramx: '#e88a8a', tag100: '#6cc070', tag500: '#e88a8a', chartup: '#e88a8a', chartfc: '#7ec8ff', server: '#a98ad8', factory: '#f2c94c', us: '#7ec8ff', gpu: '#f2a65a', pc: '#7ec8ff', pcok: '#6cc070', cart: '#f2c94c' });
 module.exports = { ART, DIM, COL };
