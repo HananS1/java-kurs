@@ -5,18 +5,18 @@ const S = `stroke="${K}" stroke-width="${W}" stroke-linecap="round" stroke-linej
 const CX = 540, CY = 300, R = 205;
 
 function eye(x, y, mode) {
-  // Stil wie Vorlage: volle schwarze Augen, leicht abgewandelt mit kleinem Glanzpunkt
-  const dot = (dx = 0, dy = 0, rx = 25, ry = 33) => `<ellipse cx="${x + dx}" cy="${y + dy}" rx="${rx}" ry="${ry}" fill="${K}"/><circle cx="${x + dx + rx * .35}" cy="${y + dy - ry * .4}" r="${rx * .28}" fill="#fff"/>`;
+  const base = (ry = 58) => `<ellipse cx="${x}" cy="${y}" rx="50" ry="${ry}" fill="#fff" ${S}/>`;
+  const pup = (dx, dy, r = 21) => `<circle cx="${x + dx}" cy="${y + dy}" r="${r}" fill="${K}"/>`;
   switch (mode) {
-    case 'up': return dot(0, -14, 24, 31);
-    case 'upleft': return dot(-12, -12, 24, 31);
-    case 'big': return dot(0, 0, 30, 40);
-    case 'side': return dot(14, 4);
-    case 'half': return `<path d="M${x - 26} ${y} L${x + 26} ${y} Q${x + 26} ${y + 34} ${x} ${y + 34} Q${x - 26} ${y + 34} ${x - 26} ${y} Z" fill="${K}"/><path d="M${x - 34} ${y - 2} L${x + 34} ${y - 2}" ${S}/>`;
-    case 'closed': return `<path d="M${x - 32} ${y + 6} Q${x} ${y - 28} ${x + 32} ${y + 6}" fill="none" ${S}/>`;
-    case 'dollar': return `<text x="${x}" y="${y + 26}" text-anchor="middle" font-family="AN" font-size="84" fill="#2fb34a" stroke="${K}" stroke-width="5" paint-order="stroke">€</text>`;
+    case 'up': return base() + pup(-6, -26);
+    case 'upleft': return base() + pup(-20, -24);
+    case 'big': return base(66) + pup(0, 0, 15);
+    case 'side': return base() + pup(22, 6);
+    case 'half': return base() + pup(0, 10) + `<path d="M${x - 52} ${y - 8} L${x + 52} ${y - 8}" ${S}/><path d="M${x - 50} ${y - 10} Q${x} ${y - 64} ${x + 50} ${y - 10} Z" fill="#fff" stroke="none"/>`;
+    case 'closed': return `<path d="M${x - 40} ${y + 6} Q${x} ${y - 34} ${x + 40} ${y + 6}" fill="none" ${S}/>`;
+    case 'dollar': return base() + `<text x="${x}" y="${y + 26}" text-anchor="middle" font-family="AN" font-size="76" fill="#2fb34a" stroke="${K}" stroke-width="4">€</text>`;
     case 'none': return '';
-    default: return dot(0, 4);
+    default: return base() + pup(0, 4);
   }
 }
 const brow = (pts) => pts.map(p => `<path d="${p}" ${S}/>`).join('');
@@ -34,7 +34,7 @@ function head(eyes, mouth, brows = [], extra = '', tilt = 0) {
   return `<g transform="rotate(${tilt} ${CX} 600)">
   <path d="M528 98 q12 -52 58 -48" fill="none" ${S}/>
   <circle cx="${CX}" cy="${CY}" r="${R}" fill="#fff" ${S}/>
-  ${eye(478, 272, eyes[0])}${eye(602, 272, eyes[1] || eyes[0])}${brow(brows)}${MOUTH[mouth]}${extra}</g>`;
+  ${eye(470, 270, eyes[0])}${eye(610, 270, eyes[1] || eyes[0])}${brow(brows)}${MOUTH[mouth]}${extra}</g>`;
 }
 const neck = `<path d="M540 505 L540 1000" ${S}/>`;
 const arm = d => `<path d="${d}" fill="none" ${S}/>`;
