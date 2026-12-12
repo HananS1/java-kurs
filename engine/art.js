@@ -213,4 +213,36 @@ const cart = p => `<path d="M-260 -360 L-190 -360 L-130 -110 L170 -110 L220 -300
 Object.assign(ART, { ram, ramx, tag100: ptag('100€', '#2fb34a'), tag500: ptag('500€', '#e5312f'), chartup, chartfc, server, factory, us, gpu, pc, pcok, cart });
 Object.assign(DIM, { ram: [280, 360], ramx: [280, 330], tag100: [170, 240], tag500: [170, 240], chartup: [270, 380], chartfc: [270, 400], server: [280, 620], factory: [260, 520], us: [200, 400], gpu: [290, 300], pc: [310, 460], pcok: [310, 460], cart: [270, 400] });
 Object.assign(COL, { ram: '#6cc070', ramx: '#e88a8a', tag100: '#6cc070', tag500: '#e88a8a', chartup: '#e88a8a', chartfc: '#7ec8ff', server: '#a98ad8', factory: '#f2c94c', us: '#7ec8ff', gpu: '#f2a65a', pc: '#7ec8ff', pcok: '#6cc070', cart: '#f2c94c' });
+
+// --- Geschenke-Video ---
+const gift = p => `<g id="${p}_lid"><rect x="-200" y="-400" width="400" height="80" rx="12" fill="#e5312f" ${OL}/><rect x="-30" y="-400" width="60" height="80" fill="#ffd60a" stroke="#111" stroke-width="6"/>
+ <path d="M0 -400 Q-120 -520 -110 -440 Q-100 -400 0 -400 Q100 -400 110 -440 Q120 -520 0 -400 Z" fill="#ffd60a" ${OL}/></g>
+ <rect x="-175" y="-320" width="350" height="300" rx="10" fill="#e5312f" ${OL}/><rect x="-30" y="-320" width="60" height="300" fill="#ffd60a" stroke="#111" stroke-width="6"/>
+ <g transform="translate(0 -440)"><g id="${p}_tag" transform="scale(0)"><circle r="95" fill="#2fb34a" ${OL}/><text text-anchor="middle" y="-8" font-family="AN" font-size="44" fill="#fff">UNTER</text><text text-anchor="middle" y="42" font-family="AN" font-size="56" fill="#fff">50€</text></g></g>`;
+const powerbank = p => `<rect x="-140" y="-460" width="280" height="440" rx="40" fill="#2b2f36" ${OL}/><rect x="-90" y="-400" width="180" height="300" rx="20" fill="#14171c" stroke="#111" stroke-width="6"/>
+ ${[0, 1, 2, 3].map(i => `<rect id="${p}_b${i}" x="-70" y="${-150 - i * 66}" width="140" height="50" rx="10" fill="#3aff6a" opacity=".15"/>`).join('')}
+ <rect x="-40" y="-60" width="80" height="16" rx="8" fill="#111"/><text x="0" y="-430" text-anchor="middle" font-family="AN" font-size="30" fill="#ccc">10.000 mAh</text>`;
+const tracker = p => `${[0, 1, 2].map(i => `<circle id="${p}_r${i}" cx="0" cy="-230" r="${170 + i * 55}" fill="none" stroke="#2f7bff" stroke-width="10" opacity="0"/>`).join('')}
+ <circle cx="0" cy="-230" r="140" fill="#f4f4f4" ${OL} stroke-width="10"/><circle cx="0" cy="-230" r="105" fill="#fff" stroke="#ccc" stroke-width="5"/>
+ <path d="M-40 -380 Q0 -460 40 -380" stroke="#111" stroke-width="12" fill="none"/><circle cx="0" cy="-230" r="16" fill="#bbb"/>`;
+const speaker2 = p => `${[0, 1].map(k => `<g id="${p}_w${k}">${[0, 1].map(i => `<path d="M${(k ? 1 : -1) * (250 + i * 45)} -320 Q${(k ? 1 : -1) * (290 + i * 55)} -230 ${(k ? 1 : -1) * (250 + i * 45)} -140" stroke="#111" stroke-width="11" fill="none" stroke-linecap="round"/>`).join('')}</g>`).join('')}
+ <g transform="translate(0 -240)"><g id="${p}_body"><g transform="translate(0 240)"><rect x="-210" y="-370" width="420" height="260" rx="90" fill="#e5312f" ${OL}/><rect x="-170" y="-340" width="340" height="200" rx="70" fill="#c42322" stroke="#111" stroke-width="5"/>
+ ${Array.from({ length: 40 }, (_, i) => `<circle cx="${-130 + (i % 10) * 29}" cy="${-310 + Math.floor(i / 10) * 45}" r="6" fill="#8e1616"/>`).join('')}
+ <rect x="-60" y="-112" width="120" height="30" rx="10" fill="#111"/><text x="0" y="-210" text-anchor="middle" font-family="AN" font-size="40" fill="#fff">GO</text></g></g></g>`;
+const led = p => `<rect x="-280" y="-420" width="560" height="380" rx="20" fill="#f6efe3" ${OL}/><path d="M-280 -150 L280 -150" stroke="#d8cdb8" stroke-width="5"/>
+ <rect x="-240" y="-140" width="300" height="70" rx="8" fill="#9a6a44" stroke="#111" stroke-width="6"/>
+ ${[['#ff3ea5', 0], ['#2f7bff', 1], ['#3aff6a', 2]].map(([c, i]) => `<g id="${p}_s${i}" opacity="${i ? 0 : 1}"><path d="M-250 -380 L250 -380" stroke="${c}" stroke-width="44" stroke-linecap="round" opacity=".35"/><path d="M-250 -380 L250 -380" stroke="${c}" stroke-width="16" stroke-linecap="round"/></g>`).join('')}
+ ${Array.from({ length: 13 }, (_, i) => `<circle cx="${-240 + i * 40}" cy="-380" r="5" fill="#fff"/>`).join('')}
+ <g transform="translate(170 -240)"><rect x="-55" y="-90" width="110" height="180" rx="18" fill="#222" ${OL} stroke-width="6"/><circle cx="0" cy="-10" r="34" fill="url(#${p}_rb)"/></g>
+ <defs><linearGradient id="${p}_rb"><stop offset="0" stop-color="#ff3ea5"/><stop offset=".5" stop-color="#2f7bff"/><stop offset="1" stop-color="#3aff6a"/></linearGradient></defs>`;
+const phones = p => `<g id="${p}_n">${[0, 1, 2, 3, 4, 5].map(i => { const a = (i * 60) * Math.PI / 180, x = Math.cos(a) * 260, y = -230 + Math.sin(a) * 170; return `<path transform="translate(${x} ${y}) rotate(${i * 60})" d="M-26 0 l12 -16 l12 16 l12 -16 l12 16" stroke="#9aa0a6" stroke-width="8" fill="none" stroke-linecap="round"/>`; }).join('')}</g>
+ <path d="M-170 -230 Q-170 -430 0 -430 Q170 -430 170 -230" stroke="#111" stroke-width="30" fill="none" stroke-linecap="round"/><path d="M-170 -230 Q-170 -430 0 -430 Q170 -430 170 -230" stroke="#3c4048" stroke-width="18" fill="none" stroke-linecap="round"/>
+ ${[-1, 1].map(k => `<rect x="${k * 170 - 55}" y="-320" width="110" height="180" rx="50" fill="#2b2f36" ${OL}/><rect x="${k * 170 - 30}" y="-290" width="60" height="120" rx="28" fill="#4a4f58"/>`).join('')}
+ <g transform="translate(0 -110)"><g id="${p}_m" transform="scale(0)"><rect x="-80" y="-34" width="160" height="68" rx="16" fill="#2fb34a" ${OL} stroke-width="6"/><text text-anchor="middle" y="18" font-family="AN" font-size="48" fill="#fff">ANC</text></g></g>`;
+const cheap = p => `<g transform="translate(-20 0)"><rect x="-130" y="-380" width="220" height="330" rx="28" fill="#cfcfcf" ${OL}/><text x="-20" y="-200" text-anchor="middle" font-family="AN" font-size="42" fill="#777">NO NAME</text>
+ <text x="-20" y="-150" text-anchor="middle" font-family="AN" font-size="34" fill="#e5312f">99.999 mAh?!</text></g>
+ <g transform="translate(140 -330) scale(.38)">${flame(p)}</g>`;
+Object.assign(ART, { gift, powerbank, tracker, speaker2, led, phones, cheap });
+Object.assign(DIM, { gift: [210, 520], powerbank: [150, 470], tracker: [290, 520], speaker2: [300, 380], led: [290, 430], phones: [300, 450], cheap: [230, 400] });
+Object.assign(COL, { gift: '#f2c94c', powerbank: '#6cc070', tracker: '#7ec8ff', speaker2: '#e88a8a', led: '#a98ad8', phones: '#6cc070', cheap: '#e88a8a' });
 module.exports = { ART, DIM, COL };
