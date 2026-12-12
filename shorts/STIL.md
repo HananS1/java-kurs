@@ -229,3 +229,8 @@ Analysiert aus dem Referenzvideo „Das Letzte schockiert alle Deutschen“ (24,
 - Musik-Bibliothek: yung kai – blue (video26/music_blue.mp3), ab 4 s, ruhig/emotional/rührend.
 - **Pfeil-Stil „arrow_swing“ (Nutzer-Favorit, wie Konkurrenz):** roter Block-Pfeil mit schwarzem Rand, schwingt im Bogen auf das Ziel (angle_from → angle, Drehung um die Spitze), wippt, fährt am Ende zurück + blendet aus. Für Hook-Pfeile bevorzugen.
 - **Kein hflip bei Szenen mit Text/Logos** (Webseiten, Markennamen, Bildschirmaufnahmen) – sonst Spiegelschrift.
+
+- **KEINE PAUSEN in der Stimme (Nutzer-Regel, immer):** Stimme nie mehr blockweise mit place_voice legen.
+  Immer: `tools/tighten.py roh.mp3 words.json voice.wav sentences.json script.txt 1.15 0.04` (script.txt = ein Satzteil pro Zeile),
+  danach `tools/depause.py` (im Arbeitsordner, schneidet jede Stille >0,12 s auf 0,06 s und verschiebt die Wortzeiten).
+  Erst DANN die Shots an die Satzanfänge aus sentences.json legen (Video passt sich der Stimme an, nicht umgekehrt).
