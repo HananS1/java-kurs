@@ -1,0 +1,1304 @@
+{
+ "clip": "clip_edit.mp4",
+ "clip_audio": 0.0,
+ "voice": "voice.wav",
+ "out": "video28_eishockey.mp4",
+ "caption_mode": "chunk",
+ "font": "MontserratXB",
+ "font_size": 92,
+ "caption_y": 1302,
+ "max_words": 2,
+ "actions": [],
+ "sfx_lib": "/home/user/java-kurs/shorts/sfx_lib",
+ "sfx_gain": 0.65,
+ "captions": [
+  {
+   "text": "Was passiert eigentlich mit dem Eis, wenn die Hockeysaison vorbei ist?",
+   "start": 0.035,
+   "end": 3.304,
+   "words": [
+    [
+     "Was",
+     0.035,
+     0.243
+    ],
+    [
+     "passiert",
+     0.348,
+     0.661
+    ],
+    [
+     "eigentlich",
+     0.696,
+     1.009
+    ],
+    [
+     "mit",
+     1.043,
+     1.078
+    ],
+    [
+     "dem",
+     1.183,
+     1.287
+    ],
+    [
+     "Eis,",
+     1.322,
+     1.53
+    ],
+    [
+     "wenn",
+     1.565,
+     1.635
+    ],
+    [
+     "die",
+     1.704,
+     1.774
+    ],
+    [
+     "Hockeysaison",
+     1.843,
+     2.4
+    ],
+    [
+     "vorbei",
+     2.47,
+     2.678
+    ],
+    [
+     "ist?",
+     2.748,
+     3.304
+    ]
+   ],
+   "highlight": [
+    "Eis,",
+    "Hockeysaison",
+    "komplett",
+    "abgebaut.",
+    "Kühlanlage",
+    "kilometerlange",
+    "Rohre",
+    "Kühlmittel,",
+    "schmilzt",
+    "sofort,",
+    "achtzig",
+    "Grad",
+    "heißes",
+    "Designs",
+    "Team-Logo",
+    "zerbrochen",
+    "Schneepflügen",
+    "Grube",
+    "Beton,",
+    "Arena"
+   ]
+  },
+  {
+   "text": "Es sieht aus, als wäre es für immer da, doch es wird komplett abgebaut.",
+   "start": 3.452,
+   "end": 7.417,
+   "words": [
+    [
+     "Es",
+     3.452,
+     3.521
+    ],
+    [
+     "sieht",
+     3.591,
+     3.73
+    ],
+    [
+     "aus,",
+     3.8,
+     3.974
+    ],
+    [
+     "als",
+     4.008,
+     4.147
+    ],
+    [
+     "wäre",
+     4.182,
+     4.356
+    ],
+    [
+     "es",
+     4.426,
+     4.495
+    ],
+    [
+     "für",
+     4.6,
+     4.704
+    ],
+    [
+     "immer",
+     4.843,
+     4.982
+    ],
+    [
+     "da,",
+     5.087,
+     5.539
+    ],
+    [
+     "doch",
+     5.608,
+     5.678
+    ],
+    [
+     "es",
+     5.713,
+     5.747
+    ],
+    [
+     "wird",
+     5.817,
+     5.956
+    ],
+    [
+     "komplett",
+     6.06,
+     6.443
+    ],
+    [
+     "abgebaut.",
+     6.513,
+     7.417
+    ]
+   ],
+   "highlight": [
+    "Eis,",
+    "Hockeysaison",
+    "komplett",
+    "abgebaut.",
+    "Kühlanlage",
+    "kilometerlange",
+    "Rohre",
+    "Kühlmittel,",
+    "schmilzt",
+    "sofort,",
+    "achtzig",
+    "Grad",
+    "heißes",
+    "Designs",
+    "Team-Logo",
+    "zerbrochen",
+    "Schneepflügen",
+    "Grube",
+    "Beton,",
+    "Arena"
+   ]
+  },
+  {
+   "text": "Zuerst wird die Kühlanlage abgeschaltet,",
+   "start": 7.564,
+   "end": 9.616,
+   "words": [
+    [
+     "Zuerst",
+     7.564,
+     7.946
+    ],
+    [
+     "wird",
+     7.981,
+     8.086
+    ],
+    [
+     "die",
+     8.155,
+     8.225
+    ],
+    [
+     "Kühlanlage",
+     8.294,
+     8.851
+    ],
+    [
+     "abgeschaltet,",
+     8.92,
+     9.616
+    ]
+   ],
+   "highlight": [
+    "Eis,",
+    "Hockeysaison",
+    "komplett",
+    "abgebaut.",
+    "Kühlanlage",
+    "kilometerlange",
+    "Rohre",
+    "Kühlmittel,",
+    "schmilzt",
+    "sofort,",
+    "achtzig",
+    "Grad",
+    "heißes",
+    "Designs",
+    "Team-Logo",
+    "zerbrochen",
+    "Schneepflügen",
+    "Grube",
+    "Beton,",
+    "Arena"
+   ]
+  },
+  {
+   "text": "die versteckt unter der Halle arbeitet.",
+   "start": 9.763,
+   "end": 11.815,
+   "words": [
+    [
+     "die",
+     9.763,
+     9.798
+    ],
+    [
+     "versteckt",
+     9.867,
+     10.215
+    ],
+    [
+     "unter",
+     10.285,
+     10.493
+    ],
+    [
+     "der",
+     10.563,
+     10.632
+    ],
+    [
+     "Halle",
+     10.702,
+     10.841
+    ],
+    [
+     "arbeitet.",
+     10.911,
+     11.815
+    ]
+   ],
+   "highlight": [
+    "Eis,",
+    "Hockeysaison",
+    "komplett",
+    "abgebaut.",
+    "Kühlanlage",
+    "kilometerlange",
+    "Rohre",
+    "Kühlmittel,",
+    "schmilzt",
+    "sofort,",
+    "achtzig",
+    "Grad",
+    "heißes",
+    "Designs",
+    "Team-Logo",
+    "zerbrochen",
+    "Schneepflügen",
+    "Grube",
+    "Beton,",
+    "Arena"
+   ]
+  },
+  {
+   "text": "Unter dem Eis laufen kilometerlange Rohre durch den Beton,",
+   "start": 11.962,
+   "end": 15.092,
+   "words": [
+    [
+     "Unter",
+     11.962,
+     12.101
+    ],
+    [
+     "dem",
+     12.17,
+     12.24
+    ],
+    [
+     "Eis",
+     12.31,
+     12.588
+    ],
+    [
+     "laufen",
+     12.623,
+     12.936
+    ],
+    [
+     "kilometerlange",
+     13.005,
+     13.77
+    ],
+    [
+     "Rohre",
+     13.84,
+     14.118
+    ],
+    [
+     "durch",
+     14.164,
+     14.257
+    ],
+    [
+     "den",
+     14.327,
+     14.397
+    ],
+    [
+     "Beton,",
+     14.466,
+     15.092
+    ]
+   ],
+   "highlight": [
+    "Eis,",
+    "Hockeysaison",
+    "komplett",
+    "abgebaut.",
+    "Kühlanlage",
+    "kilometerlange",
+    "Rohre",
+    "Kühlmittel,",
+    "schmilzt",
+    "sofort,",
+    "achtzig",
+    "Grad",
+    "heißes",
+    "Designs",
+    "Team-Logo",
+    "zerbrochen",
+    "Schneepflügen",
+    "Grube",
+    "Beton,",
+    "Arena"
+   ]
+  },
+  {
+   "text": "voller Kühlmittel, das alles gefroren hält.",
+   "start": 15.239,
+   "end": 17.778,
+   "words": [
+    [
+     "voller",
+     15.239,
+     15.482
+    ],
+    [
+     "Kühlmittel,",
+     15.552,
+     16.178
+    ],
+    [
+     "das",
+     16.282,
+     16.387
+    ],
+    [
+     "alles",
+     16.456,
+     16.665
+    ],
+    [
+     "gefroren",
+     16.769,
+     17.152
+    ],
+    [
+     "hält.",
+     17.256,
+     17.778
+    ]
+   ],
+   "highlight": [
+    "Eis,",
+    "Hockeysaison",
+    "komplett",
+    "abgebaut.",
+    "Kühlanlage",
+    "kilometerlange",
+    "Rohre",
+    "Kühlmittel,",
+    "schmilzt",
+    "sofort,",
+    "achtzig",
+    "Grad",
+    "heißes",
+    "Designs",
+    "Team-Logo",
+    "zerbrochen",
+    "Schneepflügen",
+    "Grube",
+    "Beton,",
+    "Arena"
+   ]
+  },
+  {
+   "text": "Sind die Rohre aus, schmilzt das Eis sofort, von unten nach oben.",
+   "start": 17.925,
+   "end": 21.925,
+   "words": [
+    [
+     "Sind",
+     17.925,
+     18.029
+    ],
+    [
+     "die",
+     18.099,
+     18.168
+    ],
+    [
+     "Rohre",
+     18.238,
+     18.516
+    ],
+    [
+     "aus,",
+     18.655,
+     19.003
+    ],
+    [
+     "schmilzt",
+     19.073,
+     19.351
+    ],
+    [
+     "das",
+     19.42,
+     19.49
+    ],
+    [
+     "Eis",
+     19.56,
+     19.768
+    ],
+    [
+     "sofort,",
+     19.873,
+     20.464
+    ],
+    [
+     "von",
+     20.568,
+     20.673
+    ],
+    [
+     "unten",
+     20.742,
+     21.02
+    ],
+    [
+     "nach",
+     21.09,
+     21.229
+    ],
+    [
+     "oben.",
+     21.299,
+     21.925
+    ]
+   ],
+   "highlight": [
+    "Eis,",
+    "Hockeysaison",
+    "komplett",
+    "abgebaut.",
+    "Kühlanlage",
+    "kilometerlange",
+    "Rohre",
+    "Kühlmittel,",
+    "schmilzt",
+    "sofort,",
+    "achtzig",
+    "Grad",
+    "heißes",
+    "Designs",
+    "Team-Logo",
+    "zerbrochen",
+    "Schneepflügen",
+    "Grube",
+    "Beton,",
+    "Arena"
+   ]
+  },
+  {
+   "text": "Um das zu beschleunigen, fährt die Eismaschine über die Fläche",
+   "start": 22.072,
+   "end": 24.715,
+   "words": [
+    [
+     "Um",
+     22.072,
+     22.141
+    ],
+    [
+     "das",
+     22.211,
+     22.28
+    ],
+    [
+     "zu",
+     22.35,
+     22.42
+    ],
+    [
+     "beschleunigen,",
+     22.524,
+     23.185
+    ],
+    [
+     "fährt",
+     23.22,
+     23.324
+    ],
+    [
+     "die",
+     23.394,
+     23.533
+    ],
+    [
+     "Eismaschine",
+     23.567,
+     24.159
+    ],
+    [
+     "über",
+     24.228,
+     24.298
+    ],
+    [
+     "die",
+     24.367,
+     24.437
+    ],
+    [
+     "Fläche",
+     24.472,
+     24.715
+    ]
+   ],
+   "highlight": [
+    "Eis,",
+    "Hockeysaison",
+    "komplett",
+    "abgebaut.",
+    "Kühlanlage",
+    "kilometerlange",
+    "Rohre",
+    "Kühlmittel,",
+    "schmilzt",
+    "sofort,",
+    "achtzig",
+    "Grad",
+    "heißes",
+    "Designs",
+    "Team-Logo",
+    "zerbrochen",
+    "Schneepflügen",
+    "Grube",
+    "Beton,",
+    "Arena"
+   ]
+  },
+  {
+   "text": "und verteilt rund achtzig Grad heißes Wasser.",
+   "start": 24.863,
+   "end": 27.367,
+   "words": [
+    [
+     "und",
+     24.863,
+     25.002
+    ],
+    [
+     "verteilt",
+     25.141,
+     25.419
+    ],
+    [
+     "rund",
+     25.454,
+     25.698
+    ],
+    [
+     "achtzig",
+     25.802,
+     25.976
+    ],
+    [
+     "Grad",
+     26.115,
+     26.324
+    ],
+    [
+     "heißes",
+     26.393,
+     26.671
+    ],
+    [
+     "Wasser.",
+     26.741,
+     27.367
+    ]
+   ],
+   "highlight": [
+    "Eis,",
+    "Hockeysaison",
+    "komplett",
+    "abgebaut.",
+    "Kühlanlage",
+    "kilometerlange",
+    "Rohre",
+    "Kühlmittel,",
+    "schmilzt",
+    "sofort,",
+    "achtzig",
+    "Grad",
+    "heißes",
+    "Designs",
+    "Team-Logo",
+    "zerbrochen",
+    "Schneepflügen",
+    "Grube",
+    "Beton,",
+    "Arena"
+   ]
+  },
+  {
+   "text": "Dann ziehen Arbeiter die eingefrorenen Designs heraus,",
+   "start": 27.514,
+   "end": 30.331,
+   "words": [
+    [
+     "Dann",
+     27.514,
+     27.688
+    ],
+    [
+     "ziehen",
+     27.757,
+     28.036
+    ],
+    [
+     "Arbeiter",
+     28.105,
+     28.453
+    ],
+    [
+     "die",
+     28.522,
+     28.592
+    ],
+    [
+     "eingefrorenen",
+     28.696,
+     29.288
+    ],
+    [
+     "Designs",
+     29.357,
+     29.705
+    ],
+    [
+     "heraus,",
+     29.775,
+     30.331
+    ]
+   ],
+   "highlight": [
+    "Eis,",
+    "Hockeysaison",
+    "komplett",
+    "abgebaut.",
+    "Kühlanlage",
+    "kilometerlange",
+    "Rohre",
+    "Kühlmittel,",
+    "schmilzt",
+    "sofort,",
+    "achtzig",
+    "Grad",
+    "heißes",
+    "Designs",
+    "Team-Logo",
+    "zerbrochen",
+    "Schneepflügen",
+    "Grube",
+    "Beton,",
+    "Arena"
+   ]
+  },
+  {
+   "text": "die Linien quer übers Eis",
+   "start": 30.478,
+   "end": 31.869,
+   "words": [
+    [
+     "die",
+     30.478,
+     30.547
+    ],
+    [
+     "Linien",
+     30.617,
+     30.965
+    ],
+    [
+     "quer",
+     31.034,
+     31.243
+    ],
+    [
+     "übers",
+     31.313,
+     31.521
+    ],
+    [
+     "Eis",
+     31.591,
+     31.869
+    ]
+   ],
+   "highlight": [
+    "Eis,",
+    "Hockeysaison",
+    "komplett",
+    "abgebaut.",
+    "Kühlanlage",
+    "kilometerlange",
+    "Rohre",
+    "Kühlmittel,",
+    "schmilzt",
+    "sofort,",
+    "achtzig",
+    "Grad",
+    "heißes",
+    "Designs",
+    "Team-Logo",
+    "zerbrochen",
+    "Schneepflügen",
+    "Grube",
+    "Beton,",
+    "Arena"
+   ]
+  },
+  {
+   "text": "und das Team-Logo in der Mitte, Stück für Stück.",
+   "start": 32.017,
+   "end": 34.799,
+   "words": [
+    [
+     "und",
+     32.017,
+     32.156
+    ],
+    [
+     "das",
+     32.225,
+     32.295
+    ],
+    [
+     "Team-Logo",
+     32.365,
+     32.852
+    ],
+    [
+     "in",
+     32.886,
+     32.921
+    ],
+    [
+     "der",
+     32.991,
+     33.06
+    ],
+    [
+     "Mitte,",
+     33.13,
+     33.617
+    ],
+    [
+     "Stück",
+     33.686,
+     33.895
+    ],
+    [
+     "für",
+     33.965,
+     34.034
+    ],
+    [
+     "Stück.",
+     34.104,
+     34.799
+    ]
+   ],
+   "highlight": [
+    "Eis,",
+    "Hockeysaison",
+    "komplett",
+    "abgebaut.",
+    "Kühlanlage",
+    "kilometerlange",
+    "Rohre",
+    "Kühlmittel,",
+    "schmilzt",
+    "sofort,",
+    "achtzig",
+    "Grad",
+    "heißes",
+    "Designs",
+    "Team-Logo",
+    "zerbrochen",
+    "Schneepflügen",
+    "Grube",
+    "Beton,",
+    "Arena"
+   ]
+  },
+  {
+   "text": "Das Eis wird zerbrochen",
+   "start": 34.946,
+   "end": 35.92,
+   "words": [
+    [
+     "Das",
+     34.946,
+     35.015
+    ],
+    [
+     "Eis",
+     35.085,
+     35.294
+    ],
+    [
+     "wird",
+     35.34,
+     35.433
+    ],
+    [
+     "zerbrochen",
+     35.502,
+     35.92
+    ]
+   ],
+   "highlight": [
+    "Eis,",
+    "Hockeysaison",
+    "komplett",
+    "abgebaut.",
+    "Kühlanlage",
+    "kilometerlange",
+    "Rohre",
+    "Kühlmittel,",
+    "schmilzt",
+    "sofort,",
+    "achtzig",
+    "Grad",
+    "heißes",
+    "Designs",
+    "Team-Logo",
+    "zerbrochen",
+    "Schneepflügen",
+    "Grube",
+    "Beton,",
+    "Arena"
+   ]
+  },
+  {
+   "text": "und mit Schneepflügen in eine versteckte Grube geschoben,",
+   "start": 36.067,
+   "end": 38.78,
+   "words": [
+    [
+     "und",
+     36.067,
+     36.206
+    ],
+    [
+     "mit",
+     36.275,
+     36.345
+    ],
+    [
+     "Schneepflügen",
+     36.415,
+     37.041
+    ],
+    [
+     "in",
+     37.11,
+     37.18
+    ],
+    [
+     "eine",
+     37.226,
+     37.319
+    ],
+    [
+     "versteckte",
+     37.389,
+     37.736
+    ],
+    [
+     "Grube",
+     37.875,
+     38.084
+    ],
+    [
+     "geschoben,",
+     38.154,
+     38.78
+    ]
+   ],
+   "highlight": [
+    "Eis,",
+    "Hockeysaison",
+    "komplett",
+    "abgebaut.",
+    "Kühlanlage",
+    "kilometerlange",
+    "Rohre",
+    "Kühlmittel,",
+    "schmilzt",
+    "sofort,",
+    "achtzig",
+    "Grad",
+    "heißes",
+    "Designs",
+    "Team-Logo",
+    "zerbrochen",
+    "Schneepflügen",
+    "Grube",
+    "Beton,",
+    "Arena"
+   ]
+  },
+  {
+   "text": "wo es schmilzt und abläuft.",
+   "start": 38.927,
+   "end": 40.596,
+   "words": [
+    [
+     "wo",
+     38.927,
+     38.996
+    ],
+    [
+     "es",
+     39.066,
+     39.135
+    ],
+    [
+     "schmilzt",
+     39.205,
+     39.553
+    ],
+    [
+     "und",
+     39.622,
+     39.762
+    ],
+    [
+     "abläuft.",
+     39.831,
+     40.596
+    ]
+   ],
+   "highlight": [
+    "Eis,",
+    "Hockeysaison",
+    "komplett",
+    "abgebaut.",
+    "Kühlanlage",
+    "kilometerlange",
+    "Rohre",
+    "Kühlmittel,",
+    "schmilzt",
+    "sofort,",
+    "achtzig",
+    "Grad",
+    "heißes",
+    "Designs",
+    "Team-Logo",
+    "zerbrochen",
+    "Schneepflügen",
+    "Grube",
+    "Beton,",
+    "Arena"
+   ]
+  },
+  {
+   "text": "Am Ende bleibt nur nackter Beton,",
+   "start": 40.744,
+   "end": 42.692,
+   "words": [
+    [
+     "Am",
+     40.744,
+     40.813
+    ],
+    [
+     "Ende",
+     40.883,
+     41.092
+    ],
+    [
+     "bleibt",
+     41.161,
+     41.439
+    ],
+    [
+     "nur",
+     41.509,
+     41.648
+    ],
+    [
+     "nackter",
+     41.718,
+     41.996
+    ],
+    [
+     "Beton,",
+     42.066,
+     42.692
+    ]
+   ],
+   "highlight": [
+    "Eis,",
+    "Hockeysaison",
+    "komplett",
+    "abgebaut.",
+    "Kühlanlage",
+    "kilometerlange",
+    "Rohre",
+    "Kühlmittel,",
+    "schmilzt",
+    "sofort,",
+    "achtzig",
+    "Grad",
+    "heißes",
+    "Designs",
+    "Team-Logo",
+    "zerbrochen",
+    "Schneepflügen",
+    "Grube",
+    "Beton,",
+    "Arena"
+   ]
+  },
+  {
+   "text": "bereit für alles, was die Arena als Nächstes braucht.",
+   "start": 42.838,
+   "end": 45.62,
+   "words": [
+    [
+     "bereit",
+     42.838,
+     43.186
+    ],
+    [
+     "für",
+     43.29,
+     43.394
+    ],
+    [
+     "alles,",
+     43.464,
+     43.742
+    ],
+    [
+     "was",
+     43.812,
+     43.881
+    ],
+    [
+     "die",
+     43.916,
+     43.951
+    ],
+    [
+     "Arena",
+     44.02,
+     44.368
+    ],
+    [
+     "als",
+     44.438,
+     44.577
+    ],
+    [
+     "Nächstes",
+     44.646,
+     44.925
+    ],
+    [
+     "braucht.",
+     44.994,
+     45.62
+    ]
+   ],
+   "highlight": [
+    "Eis,",
+    "Hockeysaison",
+    "komplett",
+    "abgebaut.",
+    "Kühlanlage",
+    "kilometerlange",
+    "Rohre",
+    "Kühlmittel,",
+    "schmilzt",
+    "sofort,",
+    "achtzig",
+    "Grad",
+    "heißes",
+    "Designs",
+    "Team-Logo",
+    "zerbrochen",
+    "Schneepflügen",
+    "Grube",
+    "Beton,",
+    "Arena"
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "time": 0.1,
+   "sound": "iphone_ping",
+   "gain": 1.2
+  },
+  {
+   "time": 3.417,
+   "sound": "swish_soft",
+   "gain": 0.3
+  },
+  {
+   "time": 7.529,
+   "sound": "swish_soft",
+   "gain": 0.3
+  },
+  {
+   "time": 9.728,
+   "sound": "swish_soft",
+   "gain": 0.3
+  },
+  {
+   "time": 11.927,
+   "sound": "swish_soft",
+   "gain": 0.3
+  },
+  {
+   "time": 15.204,
+   "sound": "swish_soft",
+   "gain": 0.3
+  },
+  {
+   "time": 17.89,
+   "sound": "swish_soft",
+   "gain": 0.3
+  },
+  {
+   "time": 22.037,
+   "sound": "swish_soft",
+   "gain": 0.3
+  },
+  {
+   "time": 24.828,
+   "sound": "swish_soft",
+   "gain": 0.3
+  },
+  {
+   "time": 27.479,
+   "sound": "swish_soft",
+   "gain": 0.3
+  },
+  {
+   "time": 30.443,
+   "sound": "swish_soft",
+   "gain": 0.3
+  },
+  {
+   "time": 31.982,
+   "sound": "swish_soft",
+   "gain": 0.3
+  },
+  {
+   "time": 34.911,
+   "sound": "swish_soft",
+   "gain": 0.3
+  },
+  {
+   "time": 36.032,
+   "sound": "swish_soft",
+   "gain": 0.3
+  },
+  {
+   "time": 38.892,
+   "sound": "swish_soft",
+   "gain": 0.3
+  },
+  {
+   "time": 40.709,
+   "sound": "swish_soft",
+   "gain": 0.3
+  },
+  {
+   "time": 42.803,
+   "sound": "swish_soft",
+   "gain": 0.3
+  }
+ ],
+ "overlays": [
+  {
+   "style": "arrow_swing",
+   "start": 0.1,
+   "end": 2.0,
+   "x": 610,
+   "y": 930,
+   "angle": 135,
+   "angle_from": 80,
+   "size": 190,
+   "keys": [
+    [
+     0.1,
+     610,
+     940,
+     1.0
+    ],
+    [
+     0.6,
+     610,
+     1000,
+     1.0
+    ],
+    [
+     2.0,
+     605,
+     960,
+     1.0
+    ]
+   ]
+  }
+ ],
+ "zooms": [],
+ "tail": 0.5,
+ "music": {
+  "path": "music.mp3",
+  "start": 17.0,
+  "gain_db": -19,
+  "fade_in": 0.2,
+  "fade_out": 0.8,
+  "duck_threshold": 0.02,
+  "duck_ratio": 3
+ }
+}
