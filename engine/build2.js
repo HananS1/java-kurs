@@ -2,7 +2,7 @@
 const fs = require('fs');
 const DIR = process.argv[2];
 const D = '/tmp/claude-0/s/523204879055/scratchpad/';
-const { P, FIXED } = require(D + 'figur/figur8.js');
+const { P, FIXED, FULL } = require(D + 'figur/figur9.js');
 const PL = JSON.parse(fs.readFileSync(DIR + '/plan.json', 'utf8'));
 const MOUTH = JSON.parse(fs.readFileSync(DIR + '/visemes.json', 'utf8'));
 const VL = ['rest', 'A', 'E', 'I', 'O', 'U', 'F', 'M', 'C'];
@@ -95,7 +95,7 @@ ${IDS.map(mb).join('')}
 ${PL.HEADS.map(headSvg).join('')}${PL.QB.map((_, n) => qbSvg(n)).join('')}
 ${PL.TAGS.map(tagSvg).join('')}${PL.ICONS.map(iconSvg).join('')}${PL.RATE.map(rateSvg).join('')}
 </g>
-<ellipse id="fsh" cx="540" cy="1880" rx="210" ry="24" fill="#000" opacity=".16" filter="url(#fshb)"/><g id="fig"><g mask="url(#fmask)">${poseSvgs}</g></g>
+<ellipse id="fsh" cx="540" cy="${FULL ? 1902 : 1880}" rx="210" ry="24" fill="#000" opacity=".16" filter="url(#fshb)"/><g id="fig"><g ${FULL ? '' : 'mask="url(#fmask)"'}>${poseSvgs}</g></g>
 ${ctaSvg}<g id="cap"></g>
 </svg>
 <script>
@@ -158,8 +158,8 @@ function render(t){
  let cur=PL.POSE[0];PL.POSE.forEach(p=>{if(t>=p[0])cur=p;});
  document.querySelectorAll('.pz').forEach(g=>g.style.display='none');const lv=MLV[Math.round(t*30)]||0;$('pose_'+cur[1]+'_'+lv).style.display='';
  const since=t-cur[0];const pp=since<0.12?1.07-0.07*(since/0.12):1;
- const bob=Math.sin(t*2.4)*20,sway=Math.sin(t*1.8)*2.2,dx=Math.sin(t*1.3)*10;const fsh=$('fsh');fsh.setAttribute('cx',540+dx);fsh.setAttribute('rx',210-bob*2.2);fsh.setAttribute('opacity',(.16-bob*.003).toFixed(3));
- $('fig').setAttribute('transform',\`translate(\${540+dx} \${985+bob}) rotate(\${sway+(LEAN[cur[1]]||0)} 0 900) scale(\${pp}) translate(-540 0)\`);
+ const FULL=${FULL ? 1 : 0};const bob=Math.sin(t*2.4)*(FULL?4:20),sway=Math.sin(t*1.8)*2.2,dx=Math.sin(t*1.3)*10;const fsh=$('fsh');fsh.setAttribute('cx',540+dx);fsh.setAttribute('rx',(FULL?150:210)-bob*2.2);fsh.setAttribute('opacity',(.16-bob*.003).toFixed(3));
+ $('fig').setAttribute('transform',\`translate(\${540+dx} \${(FULL?1128:985)+bob}) rotate(\${(sway+(LEAN[cur[1]]||0))*(FULL?.5:1)} 0 900) scale(\${pp*(FULL?.84:1)}) translate(-540 0)\`);
 }
 render(0);
 </script></body></html>`;
