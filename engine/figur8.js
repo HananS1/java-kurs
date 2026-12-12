@@ -1,6 +1,6 @@
 // Figur v5: saubere Silhouette + deutliche Hände (eingerollte Finger, Daumen, Fingernägel-freie Cartoon-Hände)
 // + Sprech-Münder (mund0 = Pose-Mund, 1..3 = offen klein/mittel/groß).
-const { head, MOUTH } = require('./figur2.js');
+const { head, MOUTH } = require('./figur2b.js');
 const K = '#111', OW = 26;
 MOUTH.t1 = `<path d="M495 392 Q540 375 585 392 Q570 425 540 428 Q510 425 495 392 Z" fill="${K}" stroke="${K}" stroke-width="10" stroke-linejoin="round"/>`;
 MOUTH.t2 = `<path d="M478 380 Q540 362 602 380 Q592 450 540 456 Q488 450 478 380 Z" fill="${K}" stroke="${K}" stroke-width="10" stroke-linejoin="round"/><path d="M505 440 Q540 418 575 440 Q560 452 540 453 Q520 452 505 440 Z" fill="#e8576b"/>`;
@@ -28,11 +28,11 @@ const SH = (el) => ({ o: el.replace('/>', ` fill="${K}" stroke="${K}" stroke-wid
 // einzeln umrandetes Teil (liegt sichtbar vorne, z. B. eingerollter Finger)
 const solo = (x1, y1, x2, y2, w) => `<path d="M${x1} ${y1} L${x2} ${y2}" stroke="${K}" stroke-width="${w + 12}" stroke-linecap="round"/><path d="M${x1} ${y1} L${x2} ${y2}" stroke="#fff" stroke-width="${w}" stroke-linecap="round"/>`;
 // Figur v8: Ballon-Körper, sichtbare Arme mit eigener Umrandung, Comic-Handschuhe (Micky-Stil) mit Bündchen.
-// Alle Umrandungen so dick wie beim Kopf (13 px).
-const LW = 13, GR = '#dbe3ea';
+// Alle Umrandungen so dick wie beim Kopf (11 px). Augen/Stil nach Vorlage (figur2b).
+const LW = 11, GR = '#dbe3ea';
 const TD = 'M458 562 Q372 574 364 662 Q352 800 362 1010 L718 1010 Q728 800 716 662 Q708 574 622 562 Z';
 const torso = { o: `<path d="${TD}" fill="${K}" stroke="${K}" stroke-width="${2 * LW}" stroke-linejoin="round"/>`, f: `<path d="${TD}" fill="#fff"/>` };
-const AW = 66;
+const AW = 58;
 const tube = (d) => ({ o: `<path d="${d}" fill="none" stroke="${K}" stroke-width="${AW + 2 * LW}" stroke-linecap="round" stroke-linejoin="round"/>`, f: `<path d="${d}" fill="none" stroke="#fff" stroke-width="${AW}" stroke-linecap="round" stroke-linejoin="round"/>` });
 const SHM = `<defs><radialGradient id="shg"><stop offset=".72" stop-color="#000"/><stop offset="1" stop-color="#fff"/></radialGradient><mask id="shm" maskUnits="userSpaceOnUse" x="-200" y="-200" width="1500" height="1500"><rect x="-200" y="-200" width="1500" height="1500" fill="#fff"/><circle cx="404" cy="652" r="115" fill="url(#shg)"/><circle cx="676" cy="652" r="115" fill="url(#shg)"/></mask></defs>`;
 const LS = [404, 652], RS = [676, 652], GS = 1.25;
