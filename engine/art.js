@@ -245,4 +245,32 @@ const cheap = p => `<g transform="translate(-20 0)"><rect x="-130" y="-380" widt
 Object.assign(ART, { gift, powerbank, tracker, speaker2, led, phones, cheap });
 Object.assign(DIM, { gift: [210, 520], powerbank: [150, 470], tracker: [290, 520], speaker2: [300, 380], led: [290, 430], phones: [300, 450], cheap: [230, 400] });
 Object.assign(COL, { gift: '#f2c94c', powerbank: '#6cc070', tracker: '#7ec8ff', speaker2: '#e88a8a', led: '#a98ad8', phones: '#6cc070', cheap: '#e88a8a' });
+
+// --- Geschenke-Video: Zusatzbilder ---
+const pbcharge = p => `<g transform="translate(-170 0) scale(.62)">${powerbank(p + 'x')}</g><path d="M-170 -20 Q-170 50 0 50 Q170 50 170 -20" stroke="#111" stroke-width="14" fill="none" stroke-linecap="round"/>
+ ${phone(`<g transform="translate(0 -215)"><rect x="-40" y="-66" width="80" height="132" rx="12" fill="#fff" stroke="#111" stroke-width="6"/><rect x="-16" y="-78" width="32" height="12" rx="4" fill="#111"/>
+ <g transform="translate(0 58)"><g id="${p}_lv" transform="scale(1 .15)"><rect x="-30" y="-112" width="60" height="112" rx="6" fill="#2fb34a"/></g></g>
+ <path d="M6 -30 L-14 4 L2 4 L-6 34 L16 -4 L0 -4 Z" fill="#ffd60a" stroke="#111" stroke-width="4"/></g>`, 170, 0, .9)}`;
+const backpack = p => `<path d="M-90 -470 Q0 -560 90 -470" stroke="#111" stroke-width="22" fill="none"/><path d="M-170 -40 L-170 -360 Q-170 -470 0 -470 Q170 -470 170 -360 L170 -40 Q170 -20 150 -20 L-150 -20 Q-170 -20 -170 -40 Z" fill="#2f7bff" ${OL}/>
+ <rect x="-120" y="-230" width="240" height="160" rx="30" fill="#1e5fd0" ${OL}/><path id="${p}_z" d="M-100 -200 L100 -200" stroke="#ffd60a" stroke-width="10" stroke-dasharray="14 8"/>
+ <path d="M-120 -330 Q0 -300 120 -330" stroke="#111" stroke-width="6" fill="none"/><g transform="translate(130 -200) scale(.28)"><circle cx="0" cy="-230" r="140" fill="#f4f4f4" ${OL} stroke-width="20"/></g>`;
+const keys = p => `<g id="${p}_k"><circle cx="0" cy="-400" r="60" fill="none" stroke="#9aa0a6" stroke-width="16"/>
+ ${[[-40, 200, '#f2c94c'], [10, 170, '#c0c4c8'], [55, 150, '#f2a65a']].map(([r, l, c]) => `<g transform="translate(0 -345) rotate(${r})"><rect x="-26" y="0" width="52" height="60" rx="16" fill="${c}" ${OL} stroke-width="6"/><path d="M0 60 L0 ${60 + l} M0 ${30 + l} l24 0 M0 ${50 + l} l18 0" stroke="#111" stroke-width="14" stroke-linecap="round"/><path d="M0 60 L0 ${60 + l}" stroke="${c}" stroke-width="7" stroke-linecap="round"/></g>`).join('')}
+ <g transform="translate(-150 -260)"><circle r="85" fill="#f4f4f4" ${OL}/><circle r="60" fill="#fff" stroke="#ccc" stroke-width="4"/></g></g>`;
+const mapphone = p => phone(`<g><rect x="-80" y="-380" width="160" height="340" rx="18" fill="#dff2d8"/>
+ <path d="M-80 -300 L80 -260 M-80 -150 L80 -200 M-30 -380 L10 -40 M40 -380 L60 -40" stroke="#fff" stroke-width="14"/>
+ <g transform="translate(10 -230)"><g id="${p}_pin"><path d="M0 0 Q-40 -50 -40 -80 A40 40 0 1 1 40 -80 Q40 -50 0 0 Z" fill="#e5312f" stroke="#111" stroke-width="6"/><circle cx="0" cy="-80" r="14" fill="#fff"/></g></g></g>`, 0, 0, 1.15);
+const android = p => phone(`<text x="0" y="-250" text-anchor="middle" font-family="AN" font-size="34" fill="#111">ANDROID</text><g transform="translate(0 -170)"><circle r="44" fill="#f4f4f4" stroke="#111" stroke-width="6"/><circle r="30" fill="#fff" stroke="#ccc" stroke-width="3"/></g>`, 0, 0, 1.15);
+const drops = p => `<g transform="scale(.8)">${speaker2(p + 'x')}</g>${[[-160, 0], [-40, .3], [90, .15], [190, .45]].map(([x, d], i) => `<g id="${p}_d${i}"><path transform="translate(${x} -480)" d="M0 -40 Q30 0 30 20 A30 30 0 1 1 -30 20 Q-30 0 0 -40 Z" fill="#7ec8ff" stroke="#111" stroke-width="6"/></g>`).join('')}`;
+const bag = p => `<path d="M-120 -420 Q-120 -520 0 -520 Q120 -520 120 -420" stroke="#111" stroke-width="18" fill="none"/>
+ <g transform="translate(0 -400) scale(.55)"><g transform="translate(0 240)">${speaker2(p + "x")}</g></g>
+ <path d="M-200 -380 L200 -380 L170 -20 L-170 -20 Z" fill="#e9d3b0" ${OL}/><path d="M-200 -380 L200 -380" stroke="#111" stroke-width="10"/>`;
+const appphone = p => phone(`<g transform="translate(0 -230)"><g id="${p}_w">${['#ff3ea5', '#ff8a00', '#ffd60a', '#3aff6a', '#2f7bff', '#a98ad8'].map((c, i) => `<path d="M0 0 L${Math.cos(i * Math.PI / 3) * 70} ${Math.sin(i * Math.PI / 3) * 70} A70 70 0 0 1 ${Math.cos((i + 1) * Math.PI / 3) * 70} ${Math.sin((i + 1) * Math.PI / 3) * 70} Z" fill="${c}"/>`).join('')}</g><circle r="70" fill="none" stroke="#111" stroke-width="6"/><circle r="16" fill="#fff" stroke="#111" stroke-width="5"/></g>
+ <rect x="-60" y="-110" width="120" height="40" rx="20" fill="#fff" stroke="#111" stroke-width="5"/><text x="0" y="-80" text-anchor="middle" font-family="AN" font-size="26" fill="#111">LED</text>`, 0, 0, 1.15);
+const cmp = p => `<g transform="translate(-140 -200) scale(.8)">${tag('300€', '#9aa0a6')}</g><g transform="translate(150 -230) scale(.85)">${tag('30€', '#2fb34a')}</g>
+ <g transform="translate(-140 -200)"><g id="${p}_x" transform="scale(0)"><path d="M-110 -60 L110 60 M110 -60 L-110 60" stroke="#e5312f" stroke-width="20" stroke-linecap="round"/></g></g>`;
+const fire = p => `<g transform="scale(.9)">${flame(p)}</g>`;
+Object.assign(ART, { pbcharge, backpack, keys, mapphone, android, drops, bag, appphone, cmp, fire });
+Object.assign(DIM, { pbcharge: [300, 420], backpack: [190, 560], keys: [240, 560], mapphone: [120, 470], android: [120, 470], drops: [260, 540], bag: [210, 540], appphone: [120, 470], cmp: [300, 300], fire: [160, 430] });
+Object.assign(COL, { pbcharge: '#6cc070', backpack: '#7ec8ff', keys: '#f2c94c', mapphone: '#6cc070', android: '#6cc070', drops: '#7ec8ff', bag: '#f2a65a', appphone: '#a98ad8', cmp: '#6cc070', fire: '#e88a8a' });
 module.exports = { ART, DIM, COL };
