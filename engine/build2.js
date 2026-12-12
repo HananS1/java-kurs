@@ -2,7 +2,7 @@
 const fs = require('fs');
 const DIR = process.argv[2];
 const D = '/tmp/claude-0/s/523204879055/scratchpad/';
-const { P, FIXED, FULL } = require(D + 'figur/figur9.js');
+const { P, FIXED, FULL } = require(D + 'figur/figur10.js');
 const PL = JSON.parse(fs.readFileSync(DIR + '/plan.json', 'utf8'));
 const MOUTH = JSON.parse(fs.readFileSync(DIR + '/visemes.json', 'utf8'));
 const VL = ['rest', 'A', 'E', 'I', 'O', 'U', 'F', 'M', 'C'];
