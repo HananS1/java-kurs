@@ -49,7 +49,7 @@ const MOUTH = {
   scream: `<path d="M470 370 Q540 350 610 370 Q620 470 540 480 Q460 470 470 370 Z" fill="${K}" ${S}/><path d="M500 455 Q540 430 580 455" fill="#e84a5f" stroke="none"/>`,
   wavy: `<path d="M470 410 q17 -18 35 0 t35 0 t35 0 t35 0" fill="none" ${S}/>`,
   // Zähne zusammengebissen
-  teeth: `<rect x="448" y="362" width="184" height="86" rx="34" fill="#fff" ${S}/><path d="M452 405 L628 405 M494 366 L494 444 M540 364 L540 446 M586 366 L586 444" stroke="${K}" stroke-width="8"/>`,
+  teeth: `<path d="M452 388 Q470 356 540 362 Q612 356 630 384 Q640 440 600 446 Q540 456 478 446 Q440 438 452 388 Z" fill="#fff" ${S}/><path d="M454 408 Q540 396 632 406 M492 364 L488 448 M540 362 L540 452 M588 362 L592 448" fill="none" stroke="${K}" stroke-width="8" stroke-linecap="round"/>`,
   // "Hä?!" – schiefer offener Mund mit Zähnen oben
   yell: `<path d="M452 392 Q540 352 632 378 Q624 462 548 458 Q470 454 452 392 Z" fill="${K}" ${S}/><path d="M462 392 Q540 362 622 384 L618 400 Q540 380 466 408 Z" fill="#fff"/><path d="M510 448 Q548 428 590 446" fill="#e84a5f"/>`,
   // großes Lachen
