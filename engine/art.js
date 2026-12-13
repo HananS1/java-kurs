@@ -275,4 +275,5 @@ Object.assign(DIM, { pbcharge: [300, 420], backpack: [190, 560], keys: [240, 560
 Object.assign(COL, { pbcharge: '#6cc070', backpack: '#7ec8ff', keys: '#f2c94c', mapphone: '#6cc070', android: '#6cc070', drops: '#7ec8ff', bag: '#f2a65a', appphone: '#a98ad8', cmp: '#6cc070', fire: '#e88a8a' });
 { const KI = require("./ki_art.js"); Object.assign(ART, KI.ART); Object.assign(DIM, KI.DIM); Object.assign(COL, KI.COL); }
 { const GA = require("./gta_art.js"); Object.assign(ART, GA.ART); Object.assign(DIM, GA.DIM); Object.assign(COL, GA.COL); }
+{ const SA = require("./sec_art.js"); Object.assign(ART, SA.ART); Object.assign(DIM, SA.DIM); Object.assign(COL, SA.COL); }
 module.exports = { ART, DIM, COL };
