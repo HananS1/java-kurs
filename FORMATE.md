@@ -20,3 +20,12 @@ Erlaubt:
 Gestrichen (nie verwenden): „Warum …?“, „So funktioniert …“, „Was passiert, wenn …?“
 
 Bisher benutzt: Kaufen oder warten (RAM), Ranking (Geschenke unter 50 €)
+
+## Hook-Regeln (nach Analyse der Konkurrenz-Videos, 13.12.2026)
+- KEINE Frage „Warum …?“, KEIN „Die Antwort kommt am Ende“.
+- Satz 1: sagen, was passiert („Ich bewerte jedes …“), ca. 2 s.
+- Optional Satz 2: ein konkreter Teaser auf einen Punkt im Video
+  („… und eins davon kostet 1000 € für fast nichts“), ca. 2–3 s.
+- Danach sofort Punkt 1. Hook gesamt max. ca. 3–4 s.
+- Pro Punkt: Name → Fakt/Preis → kurzes Urteil → Note x/10 als Stempel.
+- Ende: „Also, so machst du's: …“ (2–3 Empfehlungen) + Kommentar-Frage („Welche Note gibst du …? Schreib's unten“).
