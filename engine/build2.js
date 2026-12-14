@@ -49,8 +49,8 @@ const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
 const tagSvg = ([id, text, bg, fg, x, y, rot]) => { const fsz = 66, w = Math.round(text.length * fsz * 0.47 + 64);
   return `<g id="${id}" style="display:none"><g><g transform="rotate(${rot})"><rect x="${-w / 2 + 6}" y="-40" width="${w}" height="92" rx="16" fill="#000" opacity=".25"/><rect x="${-w / 2}" y="-48" width="${w}" height="92" rx="16" fill="${bg}" stroke="#111" stroke-width="7"/>
   <text text-anchor="middle" y="22" font-family="AN" font-size="${fsz}" fill="${fg}">${esc(text)}</text></g></g></g>`; };
-const rateSvg = ([id, text, bg]) => `<g id="${id}" style="display:none"><g><g transform="rotate(-6)"><rect x="-190" y="-95" width="380" height="190" rx="26" fill="${bg}" stroke="#111" stroke-width="10"/>
-  <text text-anchor="middle" y="56" font-family="AN" font-size="160" fill="#fff" stroke="#111" stroke-width="8" paint-order="stroke">${text}</text></g></g></g>`;
+const rateSvg = ([id, text, bg]) => { const fs = text.length <= 4 ? 160 : 110, w = Math.max(380, text.length * fs * .6 + 60); return `<g id="${id}" style="display:none"><g><g transform="rotate(-6)"><rect x="${-w / 2}" y="-95" width="${w}" height="190" rx="26" fill="${bg}" stroke="#111" stroke-width="10"/>
+  <text text-anchor="middle" y="${fs === 160 ? 56 : 40}" font-family="AN" font-size="${fs}" fill="#fff" stroke="#111" stroke-width="8" paint-order="stroke">${text}</text></g></g></g>`; };
 const ICON = {
   mute: `<g transform="scale(1.3)"><path d="M-70 -28 L-35 -28 L5 -65 L5 65 L-35 28 L-70 28 Z" fill="#fff" ${OL}/><path d="M28 -30 L80 30 M80 -30 L28 30" stroke="#e5312f" stroke-width="16" stroke-linecap="round"/></g>`,
   boom: `<g><polygon points="${Array.from({ length: 24 }, (_, i) => { const a = i * Math.PI / 12, r = i % 2 ? 80 : 150; return `${Math.cos(a) * r * 1.2},${Math.sin(a) * r}`; }).join(' ')}" fill="#ffb300" ${OL}/><text text-anchor="middle" y="24" font-family="AN" font-size="72" fill="#e5312f" stroke="#111" stroke-width="6" paint-order="stroke">BOOM</text></g>`,
