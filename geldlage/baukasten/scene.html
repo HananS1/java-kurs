@@ -243,12 +243,6 @@ function draw(t){
     band(t,12.54,'Grund: Tech-Aktien gefragt',540,1165,'#159a5e');
     band(t,14.89,'Nach harter Börsenwoche',560,1240,'#1f4fb8');
     header(t,1);
-    if(t>=16.55){const o=cl((t-16.55)/0.3);g.fillStyle=`rgba(5,10,22,${0.82*o})`;g.fillRect(0,0,1080,1920);
-      const p1=back((t-16.75)/0.4);if(t>16.75){g.save();g.translate(540,860);g.scale(p1,p1);g.textAlign='center';g.shadowColor='rgba(46,229,157,0.6)';g.shadowBlur=40;
-        g.font='900 150px MXB';g.fillStyle='#2EE59D';g.fillText('GELDLAGE',0,0);g.shadowBlur=0;g.font='800 46px MXE';g.fillStyle='#fff';g.fillText('Jeden Tag · Das Wichtigste aus 24 h',0,80);g.restore()}
-      const p2=back((t-17.9)/0.35);if(t>17.9){g.save();g.translate(540,1080);g.scale(p2,p2);g.fillStyle='#ff2d55';rrp(-210,-60,420,120,60);
-        g.fillStyle='#fff';g.font='900 64px MXB';g.textAlign='center';g.fillText('+ FOLGEN',0,22);g.restore()}
-    }
   } else {
     const p=eio((t-T3)/(T4-T3)),k=cl((t-T4)/4.5);
     CAM={lon:7.75,lat:51.5,z:8.05+0.22*eio(k),cx:540,cy:1090};
@@ -268,12 +262,30 @@ function draw(t){
     header(t,0);
   }
   subtitle(t);
-  for(const tt of [3.37,4.75,8.45,16.75]){const d=Math.abs(t-tt);if(d<0.08){g.fillStyle=`rgba(255,255,255,${0.25*(1-d/0.08)})`;g.fillRect(0,0,W,H)}}
+  followPop(t);
+  for(const tt of [3.37,4.75,8.45]){const d=Math.abs(t-tt);if(d<0.08){g.fillStyle=`rgba(255,255,255,${0.25*(1-d/0.08)})`;g.fillRect(0,0,W,H)}}
+}
+function followPop(t){
+  const T0=11.2,TT=12.05,T1=13.0;if(t<T0||t>T1+0.3)return;
+  const pin=back((t-T0)/0.35),pout=1-cl((t-T1)/0.25),x=540,y=1530,r=95;
+  g.save();g.translate(x,y);const sc=pin*pout*(Math.abs(t-TT)<0.1?0.93:1);g.scale(sc,sc);
+  g.shadowColor='rgba(0,0,0,0.6)';g.shadowBlur=30;g.fillStyle='#fff';g.beginPath();g.arc(0,0,r+7,0,7);g.fill();g.shadowBlur=0;
+  g.save();g.beginPath();g.arc(0,0,r,0,7);g.clip();if(IM.logo){g.imageSmoothingEnabled=true;g.imageSmoothingQuality='high';g.drawImage(IM.logo,-r,-r,2*r,2*r)}g.restore();
+  const done=t>=TT,bx=0,by=r+4,br=34;
+  if(!done){g.fillStyle='#fe2c55';g.beginPath();g.arc(bx,by,br,0,7);g.fill();g.strokeStyle='#fff';g.lineWidth=8;g.lineCap='round';
+    g.beginPath();g.moveTo(bx-15,by);g.lineTo(bx+15,by);g.moveTo(bx,by-15);g.lineTo(bx,by+15);g.stroke()}
+  else{const k=back((t-TT)/0.3);g.save();g.translate(bx,by);g.scale(k,k);g.fillStyle='#fff';g.beginPath();g.arc(0,0,br,0,7);g.fill();
+    g.strokeStyle='#fe2c55';g.lineWidth=8;g.lineCap='round';g.lineJoin='round';const c=cl((t-TT)/0.25);
+    g.beginPath();g.moveTo(-15,1);g.lineTo(-4,12);if(c>0.4)g.lineTo(-4+19*(c-0.4)/0.6,12-25*(c-0.4)/0.6);g.stroke();g.restore()}
+  const d=t-(TT-0.05);if(d>-0.3&&d<0.45){if(d<0){g.fillStyle='rgba(255,255,255,0.8)';g.beginPath();g.arc(bx+8,by+10,24,0,7);g.fill()}
+    else{g.strokeStyle=`rgba(255,255,255,${0.9*(1-d/0.45)})`;g.lineWidth=6;g.beginPath();g.arc(bx,by,br+d*150,0,7);g.stroke()}}
+  g.restore();
 }
 async function init(){
   MOS=await (await fetch('mos.json')).json();GEO=await (await fetch('geo.json')).json();
   const words=await (await fetch('words.json')).json();SUBS=words;
   for(const n of ['mos3','mos6','mos6j','mos9','mos8t']){IM[n]=new Image();IM[n].src=n+'.jpg';await IM[n].decode()}
+  IM.logo=new Image();IM.logo.src='logo_vid.png';try{await IM.logo.decode()}catch(e){IM.logo=null}
   await document.fonts.load('900 50px MXB');await document.fonts.load('800 50px MXE');await document.fonts.load('700 50px RB');
   window.READY=true;
 }

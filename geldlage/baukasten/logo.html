@@ -1,0 +1,20 @@
+<html><head><style>@font-face{font-family:MXB;src:url(Montserrat-Black.ttf)}body{margin:0;background:#000}</style></head><body><canvas id=c width=1024 height=1024></canvas><script>
+(async()=>{await document.fonts.load('900 100px MXB');const c=document.getElementById('c'),g=c.getContext('2d');
+const bg=g.createRadialGradient(512,420,60,512,512,720);bg.addColorStop(0,'#103a2b');bg.addColorStop(1,'#04110c');g.fillStyle=bg;g.fillRect(0,0,1024,1024);
+// globe wireframe
+g.save();g.translate(512,512);const R=420;g.strokeStyle='rgba(46,229,157,0.45)';g.lineWidth=7;
+g.beginPath();g.arc(0,0,R,0,7);g.stroke();
+for(const k of [-0.66,-0.33,0.33,0.66]){g.beginPath();g.ellipse(0,0,R*Math.abs(k)*1.0,R,0,0,7);g.stroke()}
+g.beginPath();g.moveTo(0,-R);g.lineTo(0,R);g.stroke();
+for(const la of [-60,-30,0,30,60]){const y=R*Math.sin(la*Math.PI/180),w=R*Math.cos(la*Math.PI/180);g.beginPath();g.ellipse(0,y,w,w*0.12,0,0,7);g.stroke()}
+const gl=g.createRadialGradient(-120,-140,40,0,0,R);gl.addColorStop(0,'rgba(46,229,157,0.18)');gl.addColorStop(1,'rgba(46,229,157,0)');g.fillStyle=gl;g.beginPath();g.arc(0,0,R,0,7);g.fill();
+g.restore();
+// big G
+g.font='900 600px MXB';g.textAlign='center';g.textBaseline='middle';g.shadowColor='rgba(46,229,157,0.55)';g.shadowBlur=60;g.fillStyle='#2EE59D';g.fillText('G',505,540);g.shadowBlur=0;
+// rising chart arrow through G
+const P=[[170,760],[360,610],[480,690],[730,390]];g.strokeStyle='#ffffff';g.lineWidth=46;g.lineJoin='round';g.lineCap='round';
+g.shadowColor='rgba(0,0,0,0.5)';g.shadowBlur=20;g.beginPath();P.forEach((p,i)=>i?g.lineTo(...p):g.moveTo(...p));g.stroke();
+// arrow head
+g.shadowBlur=0;g.fillStyle='#fff';g.beginPath();g.moveTo(860,250);g.lineTo(640,320);g.lineTo(790,470);g.closePath();g.fill();
+window.DONE=true})();
+</script></body></html>
