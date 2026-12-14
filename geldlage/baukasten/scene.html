@@ -194,7 +194,8 @@ function bigNum(t,t0,num,sub,x,y,col){
 }
 function band(t,t0,txt,x,y,col){
   if(t<t0)return;const p=eo((t-t0)/0.25);g.save();g.translate(x,y);g.rotate(-0.045);g.font='800 40px MXE';const w=g.measureText(txt).width+44;
-  g.beginPath();g.rect(-w/2,-34,w*p,56);g.clip();g.fillStyle=col;g.shadowColor='rgba(0,0,0,0.5)';g.shadowBlur=14;g.fillRect(-w/2,-34,w,56);g.shadowColor='transparent';g.fillStyle='#fff';g.textAlign='center';g.fillText(txt,0,8);g.restore();
+  g.beginPath();g.rect(-w/2,-34,w*p,56);g.clip();g.fillStyle=col;g.shadowColor='rgba(0,0,0,0.5)';g.shadowBlur=14;g.fillRect(-w/2,-34,w,56);g.shadowColor='transparent';g.fillStyle='#fff';g.textAlign='left';const n=Math.floor(txt.length*cl((t-t0-0.08)/0.6)),sub=txt.slice(0,n);g.fillText(sub,-w/2+22,8);
+  if(n<txt.length&&n>0){g.fillRect(-w/2+22+g.measureText(sub).width+3,-22,4,40)}g.restore();
 }
 // ---------- timeline ----------
 const ESP=[8.62,52.38],PAD=[8.75,51.72];
