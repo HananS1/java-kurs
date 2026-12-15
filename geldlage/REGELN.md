@@ -13,6 +13,7 @@
 - Jede Zahl braucht eine Quelle.
 
 ## Nach jedem Video: Beschreibung
-- 1–2 kurze Sätze zum Inhalt.
-- Genau 4 Hashtags: #geldlage #finanznews + 2 zum Thema des Tages.
+- 1–2 kurze Sätze zum Inhalt. NICHT „Das Wichtigste der letzten 24 Stunden“ schreiben.
+- Genau 4 Hashtags: fest #geld #finanz + 2 zum Thema des Tages.
+- #nachrichten (nicht #news, das ist englisch) nur, wenn es besser passt als ein Themen-Hashtag.
 - Kein #viral, #fyp, #tiktok oder Ähnliches.
