@@ -23,7 +23,7 @@ function rr(x,y,w,h,r){g.beginPath();g.moveTo(x+r,y);g.arcTo(x+w,y,x+w,y+h,r);g.
 // ---------- map ----------
 function drawMap(){
   g.fillStyle='#0b1d3a';g.fillRect(0,0,1080,1920);g.save();g.filter='saturate(1.35) contrast(1.1) brightness(0.92)';
-  for(const [k,zmin,zfull] of [['3',-9,-9],['6',3.6,4.4],['6j',3.6,4.4],['9',7.2,7.8],['8t',6.6,7.2]]){
+  for(const [k,zmin,zfull] of [['3',-9,-9],['6',3.6,4.4],['6j',3.6,4.4],['6u',3.6,4.4],['8d',5.4,6.0],['8k',5.4,6.0],['8u',5.4,6.0]]){
     const m=MOS[k];if(!m||CAM.z<zmin)continue;const z=m.z,img=IM['mos'+k],s=Math.pow(2,CAM.z-z);
     const ox=CAM.cx-(MX(CAM.lon,z)-m.x0*256)*s, oy=CAM.cy-(MY(CAM.lat,z)-m.y0*256)*s;
     g.globalAlpha=zfull>zmin?cl((CAM.z-zmin)/(zfull-zmin)):1;
@@ -475,7 +475,7 @@ function followPop(t){
 async function init(){
   MOS=await (await fetch('mos.json')).json();GEO=await (await fetch('geo.json')).json();
   const words=await (await fetch('words.json')).json();SUBS=words;SUBS_OLD=words;SUBS_EUR=await (await fetch('words_eur.json')).json();SUBS_B=await (await fetch('words_b.json')).json();
-  for(const n of ['mos3','mos6','mos6j','mos9','mos8t']){IM[n]=new Image();IM[n].src=n+'.jpg';await IM[n].decode()}
+  for(const n of ['mos3','mos6','mos6j','mos6u','mos8d','mos8k','mos8u']){IM[n]=new Image();IM[n].src=n+'.jpg';await IM[n].decode()}
   IM.logo=new Image();IM.logo.src='logo_vid.png';try{await IM.logo.decode()}catch(e){IM.logo=null}
   await document.fonts.load('900 50px MXB');await document.fonts.load('800 50px MXE');await document.fonts.load('700 50px RB');
   window.READY=true;
