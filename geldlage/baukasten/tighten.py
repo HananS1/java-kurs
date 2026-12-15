@@ -18,7 +18,9 @@ cuts=[]
 for s,e2 in segs:
     if s==0: cuts.append((0,e2));continue
     if e2>=len(a)/sr-0.02: cuts.append((s+0.08,len(a)/sr));continue
-    cuts.append((s+keep/2,e2-keep/2))
+    W0=json.load(open('w_raw.json'));end_sent=any(w['text'][-1] in '.!?:' and s-0.15<=w['end']<=e2+0.05 for w in W0)
+    k=0.16 if end_sent else 0.06
+    if e2-s>k: cuts.append((s+k*0.6,e2-k*0.4))
 print('cuts',[(round(x,2),round(y,2)) for x,y in cuts])
 # build output and mapping
 out=[];pos=0.0;mp=[]  # list of (orig_start, orig_end, new_start)
