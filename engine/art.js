@@ -277,4 +277,5 @@ Object.assign(COL, { pbcharge: '#6cc070', backpack: '#7ec8ff', keys: '#f2c94c', 
 { const GA = require("./gta_art.js"); Object.assign(ART, GA.ART); Object.assign(DIM, GA.DIM); Object.assign(COL, GA.COL); }
 { const SA = require("./sec_art.js"); Object.assign(ART, SA.ART); Object.assign(DIM, SA.DIM); Object.assign(COL, SA.COL); }
 { const CA = require("./cloud_art.js"); Object.assign(ART, CA.ART); Object.assign(DIM, CA.DIM); Object.assign(COL, CA.COL); }
+{ const HZ = require("./hz_art.js"); Object.assign(ART, HZ.ART); Object.assign(DIM, HZ.DIM); Object.assign(COL, HZ.COL); }
 module.exports = { ART, DIM, COL };

@@ -19,7 +19,7 @@ Erlaubt:
 
 Gestrichen (nie verwenden): „Warum …?“, „So funktioniert …“, „Was passiert, wenn …?“
 
-Bisher benutzt: Kaufen oder warten (RAM), Ranking (Geschenke), Lohnt sich + Noten (KI-Abos), A vs B (GTA 5 vs 6), X Fehler (Passwörter/Obi), Mythos oder Wahrheit (GTA 6 ohne Konsole)
+Bisher benutzt: Kaufen oder warten (RAM), Ranking (Geschenke), Lohnt sich + Noten (KI-Abos), A vs B (GTA 5 vs 6), X Fehler (Passwörter/Obi), Mythos oder Wahrheit (GTA 6 ohne Konsole), Lohnt sich + Noten (Monitor-Hz)
 
 ## Hook-Regeln (nach Analyse der Konkurrenz-Videos, 13.12.2026)
 - KEINE Frage „Warum …?“, KEIN „Die Antwort kommt am Ende“.
