@@ -67,7 +67,7 @@ const ctaSvg = `<g id="cta" style="display:none">
   <g stroke="#111" stroke-width="7" stroke-linecap="round" fill="none"><path d="M118 150 l-38 -30"/><path d="M100 215 l-50 -4"/><path d="M420 150 l38 -30"/><path d="M440 215 l50 -4"/></g></g>
  <g id="cta_t" transform="translate(735 300)"><g><text text-anchor="middle" font-family="LG" font-size="168" fill="#000" opacity=".28" x="8" y="12">FOLGEN</text>
   <text text-anchor="middle" font-family="LG" font-size="168" fill="#fff" stroke="#111" stroke-width="20" stroke-linejoin="round" paint-order="stroke">FOLGEN</text></g></g>
- <g id="cta_s" transform="translate(735 420)"><g><text text-anchor="middle" font-family="GH" font-size="92" fill="#111" transform="rotate(-3)">für mehr Tech!</text>
+ <g id="cta_s" transform="translate(735 420)"><g><text text-anchor="middle" font-family="GH" font-size="92" fill="#111" transform="rotate(-3)">für mehr ${PL.CTA_TXT || "Tech"}!</text>
   <path id="cta_u" d="M-230 40 Q-60 18 120 30 Q200 36 245 24" stroke="#e5312f" stroke-width="11" stroke-linecap="round" fill="none" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100"/></g></g>
  <g id="cta_l" transform="translate(905 545)"><g transform="rotate(-8)"><rect x="-70" y="-52" width="140" height="88" rx="10" fill="#fff" ${OL}/><rect x="-54" y="-38" width="108" height="60" rx="4" fill="#8fd3ff" stroke="#111" stroke-width="5"/>
   <path d="M-92 36 L92 36 L80 58 L-80 58 Z" fill="#ddd" ${OL}/><path d="M-30 -18 l14 12 -14 12 M0 6 l26 0" stroke="#111" stroke-width="6" fill="none" stroke-linecap="round"/></g></g>
