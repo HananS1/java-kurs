@@ -12,6 +12,10 @@
 - Jede Meldung bekommt einen kurzen Grund („Warum?“).
 - Jede Zahl braucht eine Quelle.
 
+## Hook (immer gleich)
+- Jedes Video beginnt mit: „Finanz-Update: Das Wichtigste der letzten 24 Stunden!“
+- Diesen Satz nur gesprochen und im Bild, NICHT in die Beschreibung.
+
 ## Nach jedem Video: Beschreibung
 - 1–2 kurze Sätze zum Inhalt. NICHT „Das Wichtigste der letzten 24 Stunden“ schreiben.
 - Genau 4 Hashtags: fest #geld #finanz + 2 zum Thema des Tages.
