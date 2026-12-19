@@ -10,9 +10,9 @@ while True:
     ok,fr=cap.read()
     if not ok: break
     t=i/fps; i+=1
-    if t<2.4:
+    if t<2.7:
         hsv=cv2.cvtColor(fr,cv2.COLOR_BGR2HSV)
-        r=(((hsv[...,0]<8)|(hsv[...,0]>172))&(hsv[...,1]>140)&(hsv[...,2]>150)).astype(np.uint8)*255
+        r=(((hsv[...,0]<8)|(hsv[...,0]>172))&(hsv[...,1]>80)&(hsv[...,2]>160)).astype(np.uint8)*255
         reg=np.zeros_like(r); reg[230:760,330:930]=1; r=r*reg
         r=cv2.dilate(r,np.ones((37,37),np.uint8))
         if r.any(): fr=cv2.inpaint(fr,r,9,cv2.INPAINT_NS)

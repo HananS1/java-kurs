@@ -231,6 +231,10 @@ Analysiert aus dem Referenzvideo „Das Letzte schockiert alle Deutschen“ (24,
 - **Kein hflip bei Szenen mit Text/Logos** (Webseiten, Markennamen, Bildschirmaufnahmen) – sonst Spiegelschrift.
 
 - **KEINE PAUSEN in der Stimme (Nutzer-Regel, immer):** Stimme nie mehr blockweise mit place_voice legen.
-  Immer: `tools/tighten.py roh.mp3 words.json voice.wav sentences.json script.txt 1.15 0.04` (script.txt = ein Satzteil pro Zeile),
-  danach `tools/depause.py` (im Arbeitsordner, schneidet jede Stille >0,12 s auf 0,06 s und verschiebt die Wortzeiten).
+  NICHT tighten.py/depause.py (schneidet an Wortgrenzen -> Stimme haengt, Nutzer-Beschwerde Video 29).
+  Immer: TTS-Prompt mit [excited, fast-paced, no pauses], dann `tools/cleanvoice.py roh.mp3 words.json script.txt 1.12`
+  (Stimme am Stueck, nur atempo, kuerzt NUR echte Stille >0,12 s mit weichen Blenden; schreibt voice.wav + sentences.json).
   Erst DANN die Shots an die Satzanfänge aus sentences.json legen (Video passt sich der Stimme an, nicht umgekehrt).
+
+- **Pfeil-Position wie im Original:** Zeigt der Original-Pfeil auf jemanden (z. B. den Läufer), kommt unser Pfeil auf GENAU diese Person.
+- **arrow_swing folgt nur mit `track`:** keys allein reichen nicht, immer `"track": [x, y, 150]` dazu, sonst steht der Pfeil still.
