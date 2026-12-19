@@ -1,0 +1,858 @@
+{
+ "clip": "clip_edit.mp4",
+ "clip_audio": 0.0,
+ "voice": "voice.wav",
+ "out": "video29_zielband.mp4",
+ "caption_mode": "chunk",
+ "font": "MontserratXB",
+ "font_size": 92,
+ "caption_y": 1252,
+ "max_words": 2,
+ "actions": [],
+ "sfx_lib": "/home/user/java-kurs/shorts/sfx_lib",
+ "sfx_gain": 0.65,
+ "captions": [
+  {
+   "text": "Dieser Läufer ist seit vier Stunden Marathon gelaufen und ist kurz vor dem Ziel,",
+   "start": 0.013,
+   "end": 3.564,
+   "words": [
+    [
+     "Dieser",
+     0.013,
+     0.223
+    ],
+    [
+     "Läufer",
+     0.283,
+     0.528
+    ],
+    [
+     "ist",
+     0.589,
+     0.659
+    ],
+    [
+     "seit",
+     0.72,
+     0.964
+    ],
+    [
+     "vier",
+     1.025,
+     1.165
+    ],
+    [
+     "Stunden",
+     1.226,
+     1.505
+    ],
+    [
+     "Marathon",
+     1.566,
+     1.915
+    ],
+    [
+     "gelaufen",
+     1.976,
+     2.29
+    ],
+    [
+     "und",
+     2.35,
+     2.421
+    ],
+    [
+     "ist",
+     2.482,
+     2.587
+    ],
+    [
+     "kurz",
+     2.648,
+     2.788
+    ],
+    [
+     "vor",
+     2.849,
+     2.884
+    ],
+    [
+     "dem",
+     2.945,
+     3.085
+    ],
+    [
+     "Ziel,",
+     3.146,
+     3.564
+    ]
+   ],
+   "highlight": [
+    "vier",
+    "Stunden",
+    "Marathon",
+    "Ziel,",
+    "Junge",
+    "Zielband",
+    "Weg.",
+    "Chaos.",
+    "sauberes",
+    "Zielfoto.",
+    "zweites",
+    "fallen,",
+    "stolpert",
+    "drittes",
+    "endlich",
+    "sauber",
+    "drei",
+    "Zieleinläufe."
+   ]
+  },
+  {
+   "text": "doch dann läuft ihm dieser Junge mit dem Zielband direkt in den Weg.",
+   "start": 3.625,
+   "end": 6.515,
+   "words": [
+    [
+     "doch",
+     3.625,
+     3.765
+    ],
+    [
+     "dann",
+     3.826,
+     3.966
+    ],
+    [
+     "läuft",
+     4.027,
+     4.132
+    ],
+    [
+     "ihm",
+     4.193,
+     4.333
+    ],
+    [
+     "dieser",
+     4.394,
+     4.603
+    ],
+    [
+     "Junge",
+     4.664,
+     4.761
+    ],
+    [
+     "mit",
+     4.822,
+     4.892
+    ],
+    [
+     "dem",
+     4.953,
+     5.023
+    ],
+    [
+     "Zielband",
+     5.084,
+     5.433
+    ],
+    [
+     "direkt",
+     5.494,
+     5.773
+    ],
+    [
+     "in",
+     5.834,
+     5.87
+    ],
+    [
+     "den",
+     5.93,
+     6.001
+    ],
+    [
+     "Weg.",
+     6.062,
+     6.515
+    ]
+   ],
+   "highlight": [
+    "vier",
+    "Stunden",
+    "Marathon",
+    "Ziel,",
+    "Junge",
+    "Zielband",
+    "Weg.",
+    "Chaos.",
+    "sauberes",
+    "Zielfoto.",
+    "zweites",
+    "fallen,",
+    "stolpert",
+    "drittes",
+    "endlich",
+    "sauber",
+    "drei",
+    "Zieleinläufe."
+   ]
+  },
+  {
+   "text": "Alles reißt, totales Chaos.",
+   "start": 6.576,
+   "end": 8.356,
+   "words": [
+    [
+     "Alles",
+     6.576,
+     6.785
+    ],
+    [
+     "reißt,",
+     6.846,
+     7.31
+    ],
+    [
+     "totales",
+     7.371,
+     7.703
+    ],
+    [
+     "Chaos.",
+     7.763,
+     8.356
+    ]
+   ],
+   "highlight": [
+    "vier",
+    "Stunden",
+    "Marathon",
+    "Ziel,",
+    "Junge",
+    "Zielband",
+    "Weg.",
+    "Chaos.",
+    "sauberes",
+    "Zielfoto.",
+    "zweites",
+    "fallen,",
+    "stolpert",
+    "drittes",
+    "endlich",
+    "sauber",
+    "drei",
+    "Zieleinläufe."
+   ]
+  },
+  {
+   "text": "Die Offiziellen sagen ihm: Nochmal zurück, für ein sauberes Zielfoto.",
+   "start": 8.417,
+   "end": 11.617,
+   "words": [
+    [
+     "Die",
+     8.417,
+     8.487
+    ],
+    [
+     "Offiziellen",
+     8.548,
+     8.966
+    ],
+    [
+     "sagen",
+     9.027,
+     9.202
+    ],
+    [
+     "ihm:",
+     9.263,
+     9.565
+    ],
+    [
+     "Nochmal",
+     9.626,
+     9.862
+    ],
+    [
+     "zurück,",
+     9.923,
+     10.321
+    ],
+    [
+     "für",
+     10.382,
+     10.409
+    ],
+    [
+     "ein",
+     10.47,
+     10.54
+    ],
+    [
+     "sauberes",
+     10.601,
+     10.915
+    ],
+    [
+     "Zielfoto.",
+     10.976,
+     11.617
+    ]
+   ],
+   "highlight": [
+    "vier",
+    "Stunden",
+    "Marathon",
+    "Ziel,",
+    "Junge",
+    "Zielband",
+    "Weg.",
+    "Chaos.",
+    "sauberes",
+    "Zielfoto.",
+    "zweites",
+    "fallen,",
+    "stolpert",
+    "drittes",
+    "endlich",
+    "sauber",
+    "drei",
+    "Zieleinläufe."
+   ]
+  },
+  {
+   "text": "Also dreht er um und läuft ein zweites Mal an.",
+   "start": 11.677,
+   "end": 13.834,
+   "words": [
+    [
+     "Also",
+     11.677,
+     11.887
+    ],
+    [
+     "dreht",
+     11.948,
+     12.088
+    ],
+    [
+     "er",
+     12.149,
+     12.184
+    ],
+    [
+     "um",
+     12.245,
+     12.455
+    ],
+    [
+     "und",
+     12.516,
+     12.586
+    ],
+    [
+     "läuft",
+     12.647,
+     12.752
+    ],
+    [
+     "ein",
+     12.813,
+     12.883
+    ],
+    [
+     "zweites",
+     12.944,
+     13.258
+    ],
+    [
+     "Mal",
+     13.319,
+     13.39
+    ],
+    [
+     "an.",
+     13.45,
+     13.834
+    ]
+   ],
+   "highlight": [
+    "vier",
+    "Stunden",
+    "Marathon",
+    "Ziel,",
+    "Junge",
+    "Zielband",
+    "Weg.",
+    "Chaos.",
+    "sauberes",
+    "Zielfoto.",
+    "zweites",
+    "fallen,",
+    "stolpert",
+    "drittes",
+    "endlich",
+    "sauber",
+    "drei",
+    "Zieleinläufe."
+   ]
+  },
+  {
+   "text": "Und diesmal lässt der Junge das Band einfach fallen,",
+   "start": 13.895,
+   "end": 16.083,
+   "words": [
+    [
+     "Und",
+     13.895,
+     14.035
+    ],
+    [
+     "diesmal",
+     14.096,
+     14.41
+    ],
+    [
+     "lässt",
+     14.47,
+     14.61
+    ],
+    [
+     "der",
+     14.671,
+     14.707
+    ],
+    [
+     "Junge",
+     14.768,
+     14.943
+    ],
+    [
+     "das",
+     15.003,
+     15.074
+    ],
+    [
+     "Band",
+     15.135,
+     15.24
+    ],
+    [
+     "einfach",
+     15.301,
+     15.58
+    ],
+    [
+     "fallen,",
+     15.641,
+     16.083
+    ]
+   ],
+   "highlight": [
+    "vier",
+    "Stunden",
+    "Marathon",
+    "Ziel,",
+    "Junge",
+    "Zielband",
+    "Weg.",
+    "Chaos.",
+    "sauberes",
+    "Zielfoto.",
+    "zweites",
+    "fallen,",
+    "stolpert",
+    "drittes",
+    "endlich",
+    "sauber",
+    "drei",
+    "Zieleinläufe."
+   ]
+  },
+  {
+   "text": "und der Läufer stolpert fast darüber.",
+   "start": 16.143,
+   "end": 17.827,
+   "words": [
+    [
+     "und",
+     16.143,
+     16.17
+    ],
+    [
+     "der",
+     16.231,
+     16.302
+    ],
+    [
+     "Läufer",
+     16.363,
+     16.677
+    ],
+    [
+     "stolpert",
+     16.737,
+     17.077
+    ],
+    [
+     "fast",
+     17.138,
+     17.209
+    ],
+    [
+     "darüber.",
+     17.27,
+     17.827
+    ]
+   ],
+   "highlight": [
+    "vier",
+    "Stunden",
+    "Marathon",
+    "Ziel,",
+    "Junge",
+    "Zielband",
+    "Weg.",
+    "Chaos.",
+    "sauberes",
+    "Zielfoto.",
+    "zweites",
+    "fallen,",
+    "stolpert",
+    "drittes",
+    "endlich",
+    "sauber",
+    "drei",
+    "Zieleinläufe."
+   ]
+  },
+  {
+   "text": "Also das Ganze ein drittes Mal.",
+   "start": 17.888,
+   "end": 19.231,
+   "words": [
+    [
+     "Also",
+     17.888,
+     17.993
+    ],
+    [
+     "das",
+     18.054,
+     18.124
+    ],
+    [
+     "Ganze",
+     18.185,
+     18.43
+    ],
+    [
+     "ein",
+     18.49,
+     18.561
+    ],
+    [
+     "drittes",
+     18.622,
+     18.936
+    ],
+    [
+     "Mal.",
+     18.997,
+     19.231
+    ]
+   ],
+   "highlight": [
+    "vier",
+    "Stunden",
+    "Marathon",
+    "Ziel,",
+    "Junge",
+    "Zielband",
+    "Weg.",
+    "Chaos.",
+    "sauberes",
+    "Zielfoto.",
+    "zweites",
+    "fallen,",
+    "stolpert",
+    "drittes",
+    "endlich",
+    "sauber",
+    "drei",
+    "Zieleinläufe."
+   ]
+  },
+  {
+   "text": "Und endlich läuft er sauber durchs Ziel.",
+   "start": 19.292,
+   "end": 21.238,
+   "words": [
+    [
+     "Und",
+     19.292,
+     19.502
+    ],
+    [
+     "endlich",
+     19.563,
+     19.842
+    ],
+    [
+     "läuft",
+     19.903,
+     20.043
+    ],
+    [
+     "er",
+     20.103,
+     20.243
+    ],
+    [
+     "sauber",
+     20.304,
+     20.514
+    ],
+    [
+     "durchs",
+     20.575,
+     20.819
+    ],
+    [
+     "Ziel.",
+     20.88,
+     21.238
+    ]
+   ],
+   "highlight": [
+    "vier",
+    "Stunden",
+    "Marathon",
+    "Ziel,",
+    "Junge",
+    "Zielband",
+    "Weg.",
+    "Chaos.",
+    "sauberes",
+    "Zielfoto.",
+    "zweites",
+    "fallen,",
+    "stolpert",
+    "drittes",
+    "endlich",
+    "sauber",
+    "drei",
+    "Zieleinläufe."
+   ]
+  },
+  {
+   "text": "Vier Stunden Marathon, drei Zieleinläufe.",
+   "start": 21.299,
+   "end": 23.333,
+   "words": [
+    [
+     "Vier",
+     21.299,
+     21.439
+    ],
+    [
+     "Stunden",
+     21.5,
+     21.744
+    ],
+    [
+     "Marathon,",
+     21.805,
+     22.297
+    ],
+    [
+     "drei",
+     22.358,
+     22.637
+    ],
+    [
+     "Zieleinläufe.",
+     22.698,
+     23.333
+    ]
+   ],
+   "highlight": [
+    "vier",
+    "Stunden",
+    "Marathon",
+    "Ziel,",
+    "Junge",
+    "Zielband",
+    "Weg.",
+    "Chaos.",
+    "sauberes",
+    "Zielfoto.",
+    "zweites",
+    "fallen,",
+    "stolpert",
+    "drittes",
+    "endlich",
+    "sauber",
+    "drei",
+    "Zieleinläufe."
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "time": 0.1,
+   "sound": "iphone_ping",
+   "gain": 1.2
+  },
+  {
+   "time": 16.3,
+   "sound": "boing",
+   "gain": 0.7
+  },
+  {
+   "time": 6.6,
+   "sound": "bonk",
+   "gain": 0.6
+  },
+  {
+   "time": 21.3,
+   "sound": "zoom_hit",
+   "gain": 0.6
+  },
+  {
+   "time": 3.62,
+   "sound": "swish_soft",
+   "gain": 0.3
+  },
+  {
+   "time": 6.58,
+   "sound": "swish_soft",
+   "gain": 0.3
+  },
+  {
+   "time": 8.42,
+   "sound": "swish_soft",
+   "gain": 0.3
+  },
+  {
+   "time": 11.68,
+   "sound": "swish_soft",
+   "gain": 0.3
+  },
+  {
+   "time": 13.89,
+   "sound": "swish_soft",
+   "gain": 0.3
+  },
+  {
+   "time": 16.14,
+   "sound": "swish_soft",
+   "gain": 0.3
+  },
+  {
+   "time": 17.89,
+   "sound": "swish_soft",
+   "gain": 0.3
+  },
+  {
+   "time": 19.29,
+   "sound": "swish_soft",
+   "gain": 0.3
+  },
+  {
+   "time": 21.3,
+   "sound": "swish_soft",
+   "gain": 0.3
+  }
+ ],
+ "overlays": [
+  {
+   "style": "arrow_swing",
+   "start": 0.1,
+   "end": 3.4,
+   "x": 530,
+   "y": 940,
+   "angle": 125,
+   "angle_from": 70,
+   "size": 190,
+   "keys": [
+    [
+     0.1,
+     530,
+     940,
+     1.0
+    ],
+    [
+     0.9,
+     555,
+     950,
+     1.0
+    ],
+    [
+     1.7,
+     525,
+     945,
+     1.0
+    ],
+    [
+     2.1,
+     545,
+     1075,
+     1.0
+    ],
+    [
+     2.5,
+     550,
+     1075,
+     1.0
+    ],
+    [
+     2.9,
+     450,
+     1100,
+     1.0
+    ],
+    [
+     3.4,
+     410,
+     1050,
+     1.0
+    ]
+   ]
+  },
+  {
+   "style": "circle_red",
+   "start": 16.3,
+   "end": 17.4,
+   "x": 480,
+   "y": 1620,
+   "size": 340,
+   "follow": false
+  },
+  {
+   "style": "emoji",
+   "char": "😂",
+   "start": 21.3,
+   "end": 23.8,
+   "x": 880,
+   "y": 680,
+   "size": 180
+  }
+ ],
+ "zooms": [],
+ "tail": 0.5,
+ "music": {
+  "path": "music.mp3",
+  "start": 2.38,
+  "gain_db": -24.5,
+  "fade_in": 0.2,
+  "fade_out": 0.8,
+  "duck_threshold": 0.02,
+  "duck_ratio": 3
+ }
+}
